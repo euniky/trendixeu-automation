@@ -1,0 +1,52 @@
+{
+ "checked": "2026-12-12T01:12:10+02:00",
+ "ok": true,
+ "scheduled": [
+  {
+   "num": 218,
+   "when": "2026-12-12T12:00:00+02:00",
+   "title": "Robot inteligent automat de curățare a ferestrelor cu aspirație puternică de 5600 Pa",
+   "type": "carusel"
+  },
+  {
+   "num": 219,
+   "when": "2026-12-12T14:00:00+02:00",
+   "title": "Cameră auto DDPAI N4T Pro N4Q cu 3/4 canale, HDR dublu, 4K+1K+1K, față-spate",
+   "type": "carusel"
+  }
+ ],
+ "log": [
+  "Conturi Instagram conectate: niciunul",
+  "Conturi Pinterest conectate: nkmgrandetrade",
+  "Conturi TikTok conectate: @trendixeu",
+  "Clipul #217 trimis ca SCHITA in inboxul TikTok (pune-i un sunet trending si posteaza-l)",
+  "Melodii in trend disponibile: final wish (dreem), Take Me (To The Moon) (Ian Asher & D A N N Y), Red Room (Hiatus Kaiyote), AKON'S BEAUTIFUL DAY (Akon), Double Apple (David Cutter Music), I Think I Love You (Antonio Thomas)",
+  "Carusel #218 (6 poze) programat pe TikTok pentru 12.12 12:00, cu melodia I Think I Love You",
+  "Carusel #219 (6 poze) programat pe TikTok pentru 12.12 14:00, cu melodia Sunrise",
+  "Pinterest 12.12 12:00: #217 (video) -> board Auto & Moto",
+  "Pinterest 12.12 19:00: #218 (collage) -> board Curățenie inteligentă",
+  "Pinterest 12.12 20:30: #219 (collage) -> board Auto & Moto"
+ ],
+ "accounts": [
+  {
+   "id": "6abf38c791fc8bcbb436a883",
+   "username": "trendixeu"
+  }
+ ],
+ "extra_accounts": {
+  "instagram": [],
+  "pinterest": [
+   {
+    "id": "6ad1b1934c4e8fa98187612f",
+    "username": "nkmgrandetrade"
+   }
+  ]
+ },
+ "drafts": [
+  {
+   "num": 217,
+   "title": "THINKCAR Thinkscan Plus S7 S6 S4 Scaner OBD2 Instrumente de diagnosticare auto"
+  }
+ ],
+ "pinterest_pins": 3
+}

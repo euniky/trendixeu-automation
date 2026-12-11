@@ -1,0 +1,1710 @@
+{
+ "updated": "2026-12-11T23:11:58+00:00",
+ "started": "2026-12-11T23:07:10+00:00",
+ "run_number": "147",
+ "run_id": "48895017917",
+ "commit": "6cb9101",
+ "featured": 9,
+ "hot": 10,
+ "rates": {
+  "RON": 5.3491,
+  "USD": 1.082,
+  "GBP": 0.83505,
+  "PLN": 4.4675
+ },
+ "filters": {
+  "min_rating_percent": 90,
+  "min_orders": 300,
+  "max_hot": 10,
+  "ship_to": "RO",
+  "keywords": [
+   "home gadget",
+   "cleaning",
+   "kitchen",
+   "phone accessories",
+   "car accessories",
+   "beauty tools",
+   "pet supplies",
+   "carpet cleaner",
+   "cordless vacuum cleaner",
+   "window cleaning robot",
+   "steam cleaner",
+   "wet dry vacuum cleaner mop",
+   "robot vacuum cleaner mop",
+   "professional slingshot",
+   "motorcycle bike phone holder",
+   "dash cam",
+   "electric pizza oven",
+   "professional OBD2 scanner",
+   "wall chaser slotting machine",
+   "4000W power inverter",
+   "high pressure steam cleaner 2500W"
+  ]
+ },
+ "featured_items": [
+  {
+   "id": "_EwLFEe2",
+   "num": 1,
+   "title": "Robot curățat geamuri PuRuiKai, cu telecomandă",
+   "titles": {
+    "ro": "Robot curățat geamuri PuRuiKai, cu telecomandă",
+    "en": "PuRuiKai window cleaning robot with remote control",
+    "it": "Robot lavavetri PuRuiKai con telecomando",
+    "de": "PuRuiKai Fensterputzroboter mit Fernbedienung",
+    "fr": "Robot laveur de vitres PuRuiKai avec télécommande",
+    "es": "Robot limpiacristales PuRuiKai con mando a distancia"
+   },
+   "cur": "EUR",
+   "amount": 72.69,
+   "link": "https://s.click.aliexpress.com/e/_EwLFEe2",
+   "image": "img/1.jpg"
+  },
+  {
+   "id": "_c3YrxXEV",
+   "num": 2,
+   "title": "Aparat spălat covoare Lubluelu V8, apă caldă 60°C",
+   "titles": {
+    "ro": "Aparat spălat covoare Lubluelu V8, apă caldă 60°C",
+    "en": "Lubluelu V8 carpet cleaner, 60°C hot water",
+    "it": "Lavatappeti Lubluelu V8, acqua calda a 60°C",
+    "de": "Lubluelu V8 Teppichreiniger, 60°C heißes Wasser",
+    "fr": "Nettoyeur de tapis Lubluelu V8, eau chaude 60°C",
+    "es": "Limpiador de alfombras Lubluelu V8, agua caliente a 60°C"
+   },
+   "cur": "EUR",
+   "amount": 105.99,
+   "link": "https://s.click.aliexpress.com/e/_c3YrxXEV",
+   "image": "img/2.jpg"
+  },
+  {
+   "id": "_c3SRksGz",
+   "num": 3,
+   "title": "Aspirator fără fir Laresar V7, 50.000Pa",
+   "titles": {
+    "ro": "Aspirator fără fir Laresar V7, 50.000Pa",
+    "en": "Laresar V7 cordless vacuum cleaner, 50,000 Pa",
+    "it": "Aspirapolvere senza filo Laresar V7, 50.000 Pa",
+    "de": "Laresar V7 Akku-Staubsauger, 50.000 Pa",
+    "fr": "Aspirateur sans fil Laresar V7, 50 000 Pa",
+    "es": "Aspiradora inalámbrica Laresar V7, 50.000 Pa"
+   },
+   "cur": "EUR",
+   "amount": 119.28,
+   "link": "https://s.click.aliexpress.com/e/_c3SRksGz",
+   "image": "img/3.jpg"
+  },
+  {
+   "id": "_c4r4L1Mh",
+   "num": 4,
+   "title": "Folie sticlă Joyroom iPhone 15–18 Pro Max",
+   "titles": {
+    "ro": "Folie sticlă Joyroom iPhone 15–18 Pro Max",
+    "en": "Joyroom tempered glass, iPhone 15–18 Pro Max",
+    "it": "Vetro temperato Joyroom per iPhone 15–18 Pro Max",
+    "de": "Joyroom Panzerglas für iPhone 15–18 Pro Max",
+    "fr": "Verre trempé Joyroom pour iPhone 15–18 Pro Max",
+    "es": "Cristal templado Joyroom para iPhone 15–18 Pro Max"
+   },
+   "cur": "EUR",
+   "amount": 8.79,
+   "link": "https://s.click.aliexpress.com/e/_c4r4L1Mh",
+   "image": "img/4.jpg"
+  },
+  {
+   "id": "_c4oBGiev",
+   "num": 5,
+   "title": "Încărcător rapid 65W GaN, USB-C + USB-A",
+   "titles": {
+    "ro": "Încărcător rapid 65W GaN, USB-C + USB-A",
+    "en": "65W GaN fast charger, USB-C + USB-A",
+    "it": "Caricatore rapido GaN 65W, USB-C + USB-A",
+    "de": "65W GaN Schnellladegerät, USB-C + USB-A",
+    "fr": "Chargeur rapide GaN 65W, USB-C + USB-A",
+    "es": "Cargador rápido GaN 65W, USB-C + USB-A"
+   },
+   "cur": "RON",
+   "amount": 23.2,
+   "link": "https://s.click.aliexpress.com/e/_c4oBGiev",
+   "image": "img/5.jpg"
+  },
+  {
+   "id": "_c3XsG9WN",
+   "num": 6,
+   "title": "Lampă solară cu senzor de mișcare, impermeabilă",
+   "titles": {
+    "ro": "Lampă solară cu senzor de mișcare, impermeabilă",
+    "en": "Waterproof solar light with motion sensor",
+    "it": "Lampada solare impermeabile con sensore di movimento",
+    "de": "Wasserdichte Solarlampe mit Bewegungsmelder",
+    "fr": "Lampe solaire étanche avec détecteur de mouvement",
+    "es": "Lámpara solar impermeable con sensor de movimiento"
+   },
+   "cur": "EUR",
+   "amount": 6.41,
+   "link": "https://s.click.aliexpress.com/e/_c3XsG9WN",
+   "image": "img/6.jpg"
+  },
+  {
+   "id": "_c4433IYV",
+   "num": 7,
+   "title": "Mănuși nitril rezistente, grip texturat",
+   "titles": {
+    "ro": "Mănuși nitril rezistente, grip texturat",
+    "en": "Durable nitrile gloves with textured grip",
+    "it": "Guanti in nitrile resistenti con presa ruvida",
+    "de": "Robuste Nitrilhandschuhe mit strukturiertem Griff",
+    "fr": "Gants en nitrile résistants à prise texturée",
+    "es": "Guantes de nitrilo resistentes con agarre texturizado"
+   },
+   "cur": "EUR",
+   "amount": 5.52,
+   "link": "https://s.click.aliexpress.com/e/_c4433IYV",
+   "image": "img/7.jpg"
+  },
+  {
+   "id": "_c3Ax29Rf",
+   "num": 8,
+   "title": "Sac spălat încălțăminte în mașina de spălat",
+   "titles": {
+    "ro": "Sac spălat încălțăminte în mașina de spălat",
+    "en": "Shoe washing bag for the washing machine",
+    "it": "Sacchetto per lavare le scarpe in lavatrice",
+    "de": "Schuhwaschbeutel für die Waschmaschine",
+    "fr": "Sac de lavage pour chaussures en machine",
+    "es": "Bolsa para lavar zapatillas en la lavadora"
+   },
+   "cur": "EUR",
+   "amount": 11.99,
+   "link": "https://s.click.aliexpress.com/e/_c3Ax29Rf",
+   "image": "img/8.jpg"
+  },
+  {
+   "id": "pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLt",
+   "num": 95,
+   "title": "Praștie automată din aluminiu cu încărcător (G5+)",
+   "titles": {
+    "ro": "Praștie automată din aluminiu cu încărcător (G5+)",
+    "en": "Automatic aluminium slingshot with magazine (G5+)",
+    "it": "Fionda automatica in alluminio con caricatore (G5+)",
+    "de": "Automatische Aluminium-Schleuder mit Magazin (G5+)",
+    "fr": "Lance-pierre automatique en aluminium avec chargeur (G5+)",
+    "es": "Tirachinas automático de aluminio con cargador (G5+)"
+   },
+   "cur": "EUR",
+   "amount": 96.99,
+   "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLe5mOF3ZxRkgXTxDel4NhdR1WLVYSoygR9Mm1fajL9UmwmCVRVHwLPp0N3CoftevA07nn6Mxoc6AsjNx5fAiuftToMUgcExdVL93bzv0BkzETIP8Ky5fmToFoXwSfcJ6qq9O2lCfUVrSA5xszTdu1UUN4IaoFlwkNvRHL3ONQyz5qsGeUUCsLWUuvFyETALWhMmC2fSAQufVsk3BfdqTZQSzxHcgADxWfBiYxZq6z1AolblaC7OEwgSTOI3zJ6xV55GHUoqSYptazmYWyGMobBzfGI6eoLPtCf0Io5vz33rhqZVTVKFdsOWehIws2lJpCoOOE7xuIbhyByDRyTQihmSKf7yC9TtWtAGLtmYJ20feergYeELiqUcTKCVMUmNLezmJHR867r5sP5aAUPMhwzMMaX3XdBlVIM3TSh2STqsGkEU9cnnzfniFdKASnUfPEPZvLTNapIMeq8ZhWsprqD6KcOvyQNfbLwYrrRjnE6hO6QhPFmoiIMtzTaZY2bWqAtUYQ85wNDrkBEejpezbiiWlRBQfPB4345irT8jokj2bXWMnZAENiHvOo3LxWo0ac28hCAhpb7bucUM95FOSInBWMOG43p1M1ucijM0I0jzKmYnnS9t7iwGTpZNMwZgDR2Fg4DWKSZVEKG7UXlNX5NQ3LAGRMG7kN7RPTzi9xGs2kif2531SYofWwfKJsedBCltqblsxmZa17THR5J81Bzp0f68A6wn1dBl2XvDLIeBPLZwfxxZrQ323o0fIBSOygFFgqCDS",
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/S765d6a3ad0e94c06a4f97e9f1dbd12fcL.jpg"
+  }
+ ],
+ "hot_items": [
+  {
+   "id": "p1005007470073935",
+   "title": "Eyebrow Trimmer Set, Curved Eyebrow Razor, Eyebrow Scissors With Comb, Convenient Easy Bea",
+   "titles": {
+    "en": "Eyebrow Trimmer Set",
+    "ro": "Set trimmer pentru sprâncene",
+    "it": "Trimmer per sopracciglia",
+    "de": "Augenbrauen-Trimmer-Set",
+    "fr": "Taille sourcils",
+    "es": "Set de recorte de cejas"
+   },
+   "cur": "EUR",
+   "amount": 4.98,
+   "link": "https://s.click.aliexpress.com/s/NdpwztbAIgDMmxGbP8fFks7yUFfsHjzlImSYmA68h7xlMRgzueFsRgokQ9f9hcpVKttxtQE2VzIoqkXJXrpOr6uR3zv7mP4CDO9CddoFf4t0QE5DXPy8Pgjhz4irfQSEjEGUmy5yF3A5gJ9h3NYjLMgqIMqa3zcpq5E2BC3W5EbV40Dm9buQxWpZzw1lbX8Zm2kZtNIa4KyDieNjsH7IU6Yv8StELKVvT9r4eFAaXPGhwHsgaDqdNcmY116r3GC2YvsOopeiiZPhJrV0cwgOQDSkW93v7gVKDqPkXyZF1oSWa6wSAOeznMFVlVZemrU1mY4EczB1hfyxNQwmYgy1rkTYA4DCn0D3uSjscydebxEKaWunXiTLXi912tEreTRhpJZQ0N6t9hwJGy4tlWRsViz67BEgxgP9L3g4PoOKcWXTFOMnV7w8zopnbkXlm6H8rF0XczcZXiBxABsLNwSlM2DDuHeigyNSLEcoAyeZmtEcPrTpNEx5b5JZ0dHcgAprumc4b6lqJUiddOyzjasHAMw1riIf9hQyuO4arJxTZKGe2VU7atQ2lK8EWP5KJlVFEEi0Lh5s6R8aleXhM4cmrbpiUziHol2RZnn3RQcYivOiS2s2fThsNl1VkdienG74zTJh8rnsM7rEj5xWO1l9QyDaVgCZEVQF9tirhIZR9m6cveNl62syR1zLRSKSRiekq7lzmszQ1QxWqoHneEMXRzZmqYjGP4OZ7xsN6WbjYZLM7szPjyJu8EbdKiO8hNQga1rgqusU1DWFxeqyrPsedRyMTTNebCiT6WpFhhHv5cAzm7qoazuCKIL8ic1RokoS2xxjOFU5J6kZj2K7tKDtZq8aWjROi1tyMgkdD9Di4aSu2CRPC1pkumnncWShrSGMzIsezfAcozFgm796DoVVX7Woh2Y8RAVjlzsBz4wl82NG8szfubEAX9cJsV1CgNv0PbzsJxhN0mwHoiscqkBew1zHCBoxJcHCRipzTQb4hyIF1",
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sedc73d76126f4016b36bc78b044aa940w.jpg",
+   "meta": "90% recenzii pozitive · 9351+ comenzi",
+   "orders": 9351,
+   "rating": 90.5
+  },
+  {
+   "id": "p1005013071997736",
+   "title": "100Pcs Double-Ended Cotton Swabs Fine Pointed Tips for Nail Art Makeup Eyeliner Correction",
+   "titles": {
+    "en": "100Pcs Double-Ended Cotton Swabs Fine Pointed Tips for Nail Art",
+    "ro": "Tampoane de bumbac cu două capete, cu vârfuri fin ascuțite, pentru arta unghiilor, 100 de bucăți",
+    "it": "100pz Tamponi di cotone a doppia estremità a punta fine per nail art",
+    "de": "100 Stück doppelseitige Wattestäbchen, feine, spitze Spitzen für Nagelkunst",
+    "fr": "100 pièces coton-tige à double extrémité pointes fines pour l'art des ongles",
+    "es": "100 piezas de hisopos de algodón de doble punta puntas finas para el arte de uñas"
+   },
+   "cur": "EUR",
+   "amount": 16.89,
+   "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4mkUeBZiWBHAn28OBDx1pgvhwrW4yRK8k8gOHEQPoVLjHuBPyrM388YgaoVT8SfgCIov7McXmh2l0QpdKtuc3cDcEmTrCPPnY7Sjfjk14np5lt24vqCceXwz6dTLBhB3iW7LzAb7Epp4bTt6zkg6VgpSjZdrxoe5XwWlVIH9NUfeD4lpjCpi7yYL5W0pvOBvizUZFosBEgVKYZ73R5B45KBnjicnV8ttjSo9jJDlCMDldjqUF1qNFPqAnit3QKSMU8iF8BJQ6KVQUEw2bMF16GdXVh4eNFfnYo7tZPKX3KRp28qH6gFShgGhjDKQRFvVABpdyjgQnPNzFzy1DUfqU9TmPof5EIwluQMAr22XbQl4VSMKGu0XzuGd4GTSLzTp7RYARpqKdjNUHkQMPrBCIZ5B6om3BKfBxuKTTKJuXXNpr4jteGZARVOW2w0UWmrkjMVWUfVHwDEa7p43meCoXXrtm6e7NiA07uGKBhLnDL22qng1qEK95YsSxDSs2SGrsjYRDjOmOav6Unk8fHFAC473nWiiWKhD9m0IpPwFcvyrLNPfBENYGXAf37W8ZjjMky7g30LusmdPJfn6v7cvGXvpSwLGUDEdhNVrsMxy7qUvdf8eX6TcyOYBRKAJGTBF9iFWbHsaMdIBh4SSKGkb4fIprsZGsWceoWGeLZRNoMfJsKXRezkm9iBhwZF3PHj1TdY2VNInlfWdWU",
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/Se07f2e07e34740019a9797280d827234Z.jpg",
+   "meta": "98% recenzii pozitive · 16434+ comenzi",
+   "orders": 16434,
+   "rating": 98.0
+  },
+  {
+   "id": "p1005007169773527",
+   "title": "4 Color Luxury Powder for Women Face Foundation Banana Powder Bottle Loose Powder Authenti",
+   "titles": {
+    "en": "4 Color Luxury Powder for Women Face Foundation Banana Powder Bottle",
+    "ro": "4 Color Luxury Powder pentru femei Fond de ten Banana Powder Bottle",
+    "it": "4 Color Luxury Powder for Women Face Foundation Bottiglia di Banana in Polvere",
+    "de": "4-Farben-Luxus-Puder für Frauen Gesichtsstiftung Bananenpulverflasche",
+    "fr": "Poudre de luxe 4 couleurs pour femmes Fond de teint Banane Bouteille de poudre",
+    "es": "Polvo de lujo de 4 colores para la cara de la mujer Botella de polvo de plátano"
+   },
+   "cur": "EUR",
+   "amount": 3.6,
+   "link": "https://s.click.aliexpress.com/s/NdpwztbAIgDMmxGbP8fFks7yUFfsHjzlImSYmA68h7xlMRgzueFsRgokQ9f9hcpVKttxtQE2VzIoqkXJXrpOr6uR3zv7mP4CDO9CddoFf4t0QE5DXPy8Pgjhz4irfQSEjEGUmy5yF3A5gJ9h3NYjLMgqIMqa3zcpq5E2BC3W5EbV40Dm9buQxWpZzw1lbX8Zm2kZtNIa4KyDieNjsH7IU6Yv8StELKVvT9r4eFAaXPGhwHsgaDqdNcmY116r3GC2YvsOopeiiZPhJrV0cwgOQDSkW93v7gVKDqPkXyZF1oSWa6wSAOeznMFVlVYQISLyqADVvAqerfOB1bhpDxnqliYtjdJabR3KAKybXCQ5X3BJdXvMAMOS6CH4dAG78kgjlQAw0NNu3s8XzSy7HjsRVKAVYYs2AWqYxxm3nxrbGYozYGR3hYhduwi7Jag2JG0pK9AHSe3cqNHCYCfYx0f1U9qFfvju0tFidO4ADWShReiFx6VcRVmfGHObuX8GoOcZquEX39oIklneyT3TvIoUu0LXO8T2f9kS8e3DIrvGXtsrMefkCxmZCVbggELK94zg16wcknYei1lA55irgxpikgt3e04HfZ9SJEHpp8ZSMrdb35FiO13DaXvRcj6VMrC5NNFut5dGob51Mty191VDZD5ytlCTYZG5jAju7XChsInvB57Lkq85QZ5muoOxDVhdADpXp5gzNxrTfh76uY4O0P2JwFX3AAA900DtdaImdOKAkdUOQKqMbY87wAwBRtMPjW3jOHF3APM1CRcRYFOokby9iocjY9kSQBg7DMmq5ZSBLnmNIXIcr42bx0oQiROD1Uq1w9ZN1ZCagxwnLsrxqiud4nUh9g6b4o4x35FPRFZ3xLzReffTQe7UPOEm5TYimYMYXgSYYT6MY2FIL7mCChUxKhnSS3TejGYsHoPez8Y6jS8juQAxnAxcr4KsN4HS1ICF6SzldAVn6JjBHCGDgqkgt5VeGqLgMURUmKtBJt2G7",
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/S7c7f5d9c6ec94f6da04fa31e90d7e39eU.jpg",
+   "meta": "98% recenzii pozitive · 8577+ comenzi",
+   "orders": 8577,
+   "rating": 98.0
+  },
+  {
+   "id": "p1005005866435877",
+   "title": "Professional Pet Deshedding Brush Dog Hair Remover Pet Fur Knot Cutter Puppy Cat Comb Brus",
+   "titles": {
+    "en": "Professional Pet Deshedding Brush Dog Hair Remover Pet Fur Knot",
+    "ro": "Perie profesională pentru desprinderea părului câinelui Nod de blană pentru animale de companie",
+    "it": "Professional Pet Deshedding Brush Dog Hair Remover Pet Fur Knot",
+    "de": "Professionelle Haustier Deshedding Bürste Hundehaarentferner Haustier Pelz Knoten",
+    "fr": "Brosse professionnelle pour animaux de compagnie Brosse pour chien Épilateur Nœud en fourrure d'animal de compagnie",
+    "es": "Cepillo Deshedding profesional para mascotas Removedor de pelo para perros Nudo de piel para mascotas"
+   },
+   "cur": "EUR",
+   "amount": 5.39,
+   "link": "https://s.click.aliexpress.com/s/NdpwztbAIgDMmxGbP8fFks7yUFfsHjzlImSYmA68h7xlMRgzueFsRgokQ9f9hcpVKttxtQE2VzIoqkXJXrpOr6uR3zv7mP4CDO9CddoFf4t0QE5DXPy8Pgjhz4irfQSEjEGUmy5yF3A5gJ9h3NYjLMgqIMqa3zcpq5E2BC3W5EbV40Dm9buQxWpZzw1lbX8Zm2kZtNIa4KyDieNjsH7IU6Yv8StELKVvT9r4eFAaXPGhwHsgaDqdNcmY116r3GC2YvsOopeiiZPhJrV0cwgOQDSkW93v7gVKDqPkXyZF1oSWa6wSAOeznMFVlVZeF1ZmB4Sr0zrdjias7r7XSUQZPWeQon4CGT9BX7PwBnG5r3i3gz4W69qxXcGEC8aQGQaQlhZSFuWHY20evOZQinrFKMT7dDOod5QZi2X0SRua70sddvnL4SkwoP350bqHORcOSMjZccdIQ8WCiwXJEBTtqzmsbCwKCowwP8MmzmsuRCCRra1olG9Wwbn2h40gOLU2R3WH9oekTxCuITzKaIcj1cm1ggGFY6OoIDoCX4a6Q1tIF4CFye1y4zt1ymhAFh9LGC9OQ7xaZGaw9egNyRcqFTQYJtopEg9XZjSqOxqiVdUldRhD9YV8xvLUVmcXSMbgbxlR7hf7eLZUZ572BtZr7BJ2jU45TExu4AyEZH9ntzBbzEdKiAHFaHrFaDztt9Q5J6m3YWLFz3rS3LAF0wK2ZEmwqFJht0H11KFvenhtXZyCB1MtfZSMPgsR16RVv3HqBqkyK6pOLHBlMuR28eedJ90EG05hhxMXBiJkN5Ddtj4bmIlPEtj2aPaDCrtA27jAJPaKGP7qNoSkeVH9p5he6KqgfRyNwJFJppC0ujOCZ75DLMJx90AyUj4izszBCX3dUJqhYvMz7UKvWxRoLrzkx9Xm6c6DwXtbynmnFShMUSQLquYyeN3SLjx9lHjADEdSEKwjiJNvo5QY4JDBLQhUg3fAvnPeXXAWrPjC9sHUemZPz",
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sd643895728da4634acde27269e91dd415.jpg",
+   "meta": "96% recenzii pozitive · 5624+ comenzi",
+   "orders": 5624,
+   "rating": 95.6
+  },
+  {
+   "id": "p1005005719017071",
+   "title": "1pc/3pcs 3m 5m Dog Leash for Small Dogs Cat Automatic Retractable Nylon Lead Puppy Outdoor",
+   "titles": {
+    "en": "1pc/3pcs 3m 5m Dog Leash for Small Dogs Cat Automatic Retractable",
+    "ro": "1 buc./3 buc. Leagăn de câine de 3 m și 5 m pentru câini de talie mică Pisică Retractabil automat",
+    "it": "1 pz/3 pz 3 m 5 m guinzaglio per cani di piccola taglia gatto retrattile automatico",
+    "de": "1 Stück/3 Stück 3 m 5 m Hundeleine für kleine Hunde Katze automatisch einziehbar",
+    "fr": "1 pièce/3 pièces 3 m 5 m Laisse pour Chien pour Petit Chien Chat Rétractable Automatiquement",
+    "es": "1pc/3pcs 3m 5m Perro Correa para Perros Pequeños Gato Retráctil Automático"
+   },
+   "cur": "EUR",
+   "amount": 6.32,
+   "link": "https://s.click.aliexpress.com/s/NdpwztbAIgDMmxGbP8fFks7yUFfsHjzlImSYmA68h7xlMRgzueFsRgokQ9f9hcpVKttxtQE2VzIoqkXJXrpOr6uR3zv7mP4CDO9CddoFf4t0QE5DXPy8Pgjhz4irfQSEjEGUmy5yF3A5gJ9h3NYjLMgqIMqa3zcpq5E2BC3W5EbV40Dm9buQxWpZzw1lbX8Zm2kZtNIa4KyDieNjsH7IU6Yv8StELKVvT9r4eFAaXPGhwHsgaDqdNcmY116r3GC2YvsOopeiiZPhJrV0cwgOQDSkW93v7gVKDqPkXyZF1oSWa6wSAOeznMFVlVYQziSouppqwazMDNvJEUkuyTOzjYWg7rti7rTn6gsyN0ihJ5nRrbPvujdtu7v6TpqFAgUNPbMnGoGPXEya6RUYvLvUaHzTelybIN66dAufabwmuaMRDoD2GO1G73GLl0gydrJilliaISDImGZgS3c1sdzSJP3WO2DSLd0SdPgBRgaYiMGCfypFr34vxrbBXBrgwHsqRu3GIy4TWkdRCDlMagizRK1pBqHSM5Txj6Icu0aGfn637E6ukgTtdka9nni8ZK6z2zVjmDzNLmw7VWGFyM5ej0tSbC5EhHLWmCQR6XjEWMvsQL7NpI64NAunNIaiB6XRL8qgQzsZmlf7MAIk8dARFPoGVTullhjXjBNXZ2ouI0mYDf5N6apoW2vOvYyOA2EEQHLZxVfh17awZZ9b7EVmLr1Yrsv5lXsT1cAekAFGLPJSngfY0izGTrjHJSVm1Z1Z9a27LHfaJIByu2SvrxNN9CV7rceuoZNCWG5jcDuCWnGMG94fZm1uvt3dIQbt05Vv5gNX4fpWdNRPiWa6gzZTU5WDdmj2o75bgm5SUxQQn4ebdkPv0qCpzu0u1MFNNprSqBpEBJPBTt95wrONfrYFwshAAhztGizjxB6VtDF332jAvGpK7QDOhfIdPCa1PQHU3F3OpBFsRcQ4yHoJLLYG10e8SriieLjTzHmtqH3VS2oef",
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sa816c29ed2674d3b9de9a0881455b1a3s.jpg",
+   "meta": "93% recenzii pozitive · 4810+ comenzi",
+   "orders": 4810,
+   "rating": 93.3
+  },
+  {
+   "id": "p1005010044020388",
+   "title": "Funny Cat Toy Interactive Launch Pet Training Toy For Kitten Mini Flying Disc Shooting Gun",
+   "titles": {
+    "en": "Funny Cat Toy Interactive Launch Pet Training Toy For Kitten Mini",
+    "ro": "Jucărie amuzantă pentru pisici Jucărie interactivă de lansare pentru dresajul pisicuțelor Mini",
+    "it": "Divertente giocattolo interattivo per gatti Giocattolo per l'addestramento dei gattini Mini",
+    "de": "Lustiges Katzenspielzeug Interaktives Wurfspielzeug für Kätzchen Mini",
+    "fr": "Jouet interactif amusant pour chat – Jouet d’entraînement pour chaton – Mini",
+    "es": "Juguete interactivo divertido para gatos, juguete de lanzamiento para entrenar a mascotas, para gatitos, tamaño mini"
+   },
+   "cur": "EUR",
+   "amount": 3.18,
+   "link": "https://s.click.aliexpress.com/s/NdpwztbAIgDMmxGbP8fFks7yUFfsHjzlImSYmA68h7xlMRgzueFsRgokQ9f9hcpVKttxtQE2VzIoqkXJXrpOr6uR3zv7mP4CDO9CddoFf4t0QE5DXPy8Pgjhz4irfQSEjEGUmy5yF3A5gJ9h3NYjLMgqIMqa3zcpq5E2BC3W5EbV40Dm9buQxWpZzw1lbX8Zm2kZtNIa4KyDieNjsH7IU6Yv8StELKVvT9r4eFAaXPGhwHsgaDqdNcmY116r3GC2YvsOopeiiZPhJrV0cwgOQDSkW93v7gVKDqPkXyZF1oSWa6wSAOeznMFVlVZD31txIphzT4U8aO8wQuYHj2AhSqZpZuZrHTMgDlN7OHkTvgGjDHa3tlPTAUpDZbEvMoHRfnP7W1Wfm49Z4VLqOvBWXWTbuZuIGPNVggNTsavSxjZJzcfbhQmUA6oJDs8eZCYaZfEWjxyyA3fu9Pyet1AYJky40ZfWm5Br9dy9S5e2Eb7itiriWJ4xLEqocFuIk6V6MyKaApLLWznDeNSze1QMd6wfbGmpxxjWb4dCSsrdUlt9AqYeMJJGrSFlwNU7NmmQWqKK1X0RhuxxlJLuBllqOIBmXuiYmSPjzwdmrgMjvV0SxQuhKefpJpNyxflDFADacKLaqufY5fa1MWYBO8p8kespVMqhBJL6BTFCYawMLZMUgnPhNF0ow9RlrUWb3PlCPSsHeDnGslRogR85b6lyANkPFGngSuGXVkFu1iphpeXvgvxt40OuhY3C80IpihasIYyR770e5BkinBBlpuumXgucgYHe8wCnXE21D1TRb9aeL10C5jFdj5MbwlN3ByKTXZVXj9hWTsQB3W3KV9uYuQqU1yZGHPpwz9V7wMFbaOklc7hc1MPxTH6VX4Hwq2uBbwKeEpzc2HMUMWb6WYbE6IDzfIdiHbayNr6EfITXxr6u1l4byJ9o4whGb0vYlWjax3xKFVCURAQ6sQ5iBvN62iQEtnhLMhDrSIY9V9nKBiJlh",
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sdc70d281d1194e11bac8019d8f386b38m.png",
+   "meta": "98% recenzii pozitive · 4288+ comenzi",
+   "orders": 4288,
+   "rating": 98.0
+  },
+  {
+   "id": "p1005006527690815",
+   "title": "ABIR VC205 Cordless Handheld Vacuum Cleaner,27000PA,Touch Screen,Smart Dust Sensor,Auto Sp",
+   "titles": {
+    "en": "ABIR VC205 Cordless Handheld Vacuum Cleaner",
+    "ro": "Aspirator portabil fără fir ABIR VC205",
+    "it": "Aspirapolvere portatile senza fili ABIR VC205",
+    "de": "ABIR VC205 Akku-Handstaubsauger",
+    "fr": "Aspirateur portatif sans fil ABIR VC205",
+    "es": "Aspiradora de mano inalámbrica ABIR VC205"
+   },
+   "cur": "EUR",
+   "amount": 122.53,
+   "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4otC1wBTlwJDj3liJVOt8KytmlmjzZsbibh4yagUOmz99CVywjmm474E8UvzhLmkfpoJjD6DyBQQXKCkbFs6ZW9GO6GXQSGV4sWWR3Q7kq40ne0nrWc8NXJIFqnHfRn0xvMitPSW8aVoOEkhUZDaATMtRYdYc96TCSJXHGhTtMgt6oEfDbR9mvBYKfZxDv2BehXS7ZUMQAYoBCqq1zIkxKazBO8Jgc4jaCawTuKihWrwN7zkmaXUZuYANXZAkRKABrQVWCSa6WsrgrqhN9dLJsWpvawxK4vk2vFpCC0BmHqQlwtCQ9rVgjtqmsWclROrVLc8Qna3GAE42xcyWaLy0RAu1wejw7CdtDozfLpKHJqRiaNddvkCoabBXuG3QSg5yTNVZ2GqP6eiYu7nA2GuAlQiCXRYJgWWymCJdthpi94KpfNZQ7KBrr0Uqs7DGbeNIkaweU2Oz3Ko96m0hE65BzgoRN0Q2FwX3NEBB0FxDFkVTxG4qYyFy3cuDnJKts5e5WCRYFFAVo9oz4lH6LAOq3n2LocsXpUodZduC7DCSS31w0kBbEVgI8yqPnwYSHE3Duc0cQvMsMqaH5y6Yjqqh3Xg40oHMctJI14PizOd9LBjaqb1nBxYKxtLZIaR7WPaDPGQMNRTX5FfbsLyY8GgU8K9d9wY2VHGsk778TJhLl48ef0jaCK2YXImeqpb8gJz7LxoBgYtbhBXuj",
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sc70ad7de55f54368b492d344df65206bV.jpg",
+   "meta": "96% recenzii pozitive · 1704+ comenzi",
+   "orders": 1704,
+   "rating": 96.0
+  },
+  {
+   "id": "p1005009984118747",
+   "title": "Lubluelu V8 800W Hot Water Carpet Cleaner  60°C Deep Clean Pet Stains 15kPa Strong Suction",
+   "titles": {
+    "en": "Lubluelu V8 800W Hot Water Carpet Cleaner 60°C Deep Clean Pet Stains",
+    "ro": "Lubluelu V8 800W Apă caldă pentru curățarea covoarelor 60°C Pete adânci pentru animale de companie",
+    "it": "Lubluelu V8 800W Detergente per tappeti ad acqua calda 60°C Pulizia profonda Macchie per animali domestici",
+    "de": "Lubluelu V8 800W Heißwasser-Teppichreiniger 60°C Tiefenreinigung Haustierflecken",
+    "fr": "Lubluelu V8 800W Nettoyant pour tapis à eau chaude 60°C Nettoyage en profondeur Taches pour animaux",
+    "es": "Limpiador de alfombras con agua caliente Lubluelu V8 800W 60 °C Manchas de mascotas limpias en profundidad"
+   },
+   "cur": "EUR",
+   "amount": 105.99,
+   "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4kICRiZnTyRZTZSXruV13IKYBCHg7CmYakflvqAWYotikYbNrakCcIBrHewluQJS8x53j0lhzYkKIVVSHbpYJ0Sebe5nLw2e4lB2i7NgAenYbPdPMyNeJk3peNzSr0otXxDDiyKX8Dl2vyypfPv1h8jHXtgvwHvmihjhumtbrbGKTu8dK0F6gKZmiLzWvcLYRpn9ocMZAPkqHZQOE97oxZpvsEqLNVBwbVGNx2tlGteSHrH0NqPPqGAlNKGX82Vy1eEvxd4oFn5wHndFYHiAuocma06zCCslLA8trJ66w1cJObr7PBGV3f9OQjjdkBFo7hcqGw3CoAzWeSDprO0tOhoMekbRbi861Cb434vi2TNF6wMxySG4z3w7BRMEQZNx2igaDpfZerSLKNbShIHkVXdqYDwVaZerfGqey5cEIewaukFbw8yT6LwdiBvKayRI8CSCOKc95UiktEjMAhPbRvbooeCkMaXLcRz6iGP8jPgUYiho3bzcuW3hlRAXFIIQdcVviXoEERTOWwIizM69Du95IAkT9mSQPZSroonTsbEnm8WU7zZi7efzrWZRibQJwl3niLWQt0hDdbnP70tuRwvwXkV6c1sOk8NI6GT7sZ7NTbmXWKpRRjWEA0YfkKhxCfd8kb4gjSu49Fc6QzVwJRqamWncLQHRegx9QmdEgf00PdwdX3tnsQ6wipkEXY2jIiDDM33kyHoB6h",
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sc6fddbe3e1cc4b06a3854fddfceee0a18.jpg",
+   "meta": "96% recenzii pozitive · 6801+ comenzi",
+   "orders": 6801,
+   "rating": 95.5
+  },
+  {
+   "id": "p1005007634879962",
+   "title": "Direct Drive Brush Head For Dyson V7 V8 V10 V11 V15  Electric Brush Vacuum Cleaner Motoriz",
+   "titles": {
+    "en": "Direct Drive Brush Head For Dyson V7 V8 V10 V11 V15 Electric Brush",
+    "ro": "Cap de periere cu acționare directă pentru peria electrică Dyson V7 V8 V10 V11 V15",
+    "it": "Spazzola a trasmissione diretta per Dyson V7 V8 V10 V11 V15 Spazzola elettrica",
+    "de": "Direct Drive-Bürstenkopf für Dyson V7 V8 V10 V11 V15 Elektrische Bürste",
+    "fr": "Brosse motorisée pour aspirateurs Dyson V7, V8, V10, V11 et V15",
+    "es": "Cepillo motorizado para Dyson V7 V8 V10 V11 V15"
+   },
+   "cur": "EUR",
+   "amount": 47.59,
+   "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4odiCr2PW6nSXzkFiF2vNkrDvhsx9B7HFveenlF3VkkiW3oMk9rW2O2Ylox5xZRuiK0X1y5RZQTsSBDQidqhphAylZPkMaWSO2OYr3vTQ0LLCBAImIsZvpWDJwLI1OWQvmVMazl50A8kf4KjhGv4VlU2g2z8uw5b6kN1sFGzferRw2cCRDvjPpe99uWUJuRt0JrKlsh9BKipxCVjuwvNqNmbHeQ0rk0GXPIAnlPmvtWszomk2M4kWtegRuIhq7b8XIeATNtYY1GTOEKHG6riy8JZdopFAjBXhr1cqnrf0oHn6uW4nTBnciHKlo25oT0qU8NSrcoJ56jWsSLAJrEAyoydiRA0KtV6i2e2Fg5b1hciKJlKcJrWSruomCNIx6SrbRHks8C9q455Lxwz5wSEb7ChUbzlKpUcIYPe2steqN7aIOvP5gTdRmECAIXdjefpJpvrCaswDDA3zGUl4ewsYSXGPhxhmyMszGLXOmz3onGHZ2N6bV4UxNBDyVMQDoPk6ZTn3qDN2CVv6icpFxlE8IrHadL3GJ2zIo5en2lguep4rULtl6AAFDatSe8VLx383FAhaq6k2SfO9WK3nz1qkXmiWoBkR45h9BEDUDH72ro2597qFkhtufp6LFFpYEl04WP5eNMQMXMwBAhve9frgWx0NeT1qgcaOUOvBWAEqrWFnNPptWmHc9v5IbVCS3vH97iXQ4XcCSteRK",
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/S6dbf832b9da64d969ddb4e2fc66c17c4P.jpg",
+   "meta": "98% recenzii pozitive · 3332+ comenzi",
+   "orders": 3332,
+   "rating": 98.0
+  },
+  {
+   "id": "p1005009893071349",
+   "title": "Laresar V11 NEW 650W 75000PA Ultra-Strong Cordless Vacuum Cleaner,90 Min Long Runtime,Remo",
+   "titles": {
+    "en": "Laresar V11 NEW 650W 75000PA Ultra-Strong Cordless Vacuum Cleaner",
+    "ro": "Aspirator fără fir Laresar V11 NOU 650W 75000PA Ultra-Strong",
+    "it": "Laresar V11 NUOVO 650W 75000PA Aspirapolvere senza fili ultraresistente",
+    "de": "Laresar V11 NEUER 650W 75000PA Ultra-starker Akku-Staubsauger",
+    "fr": "Aspirateur sans fil Laresar V11 NEUF 650W 75000PA ultra-résistant",
+    "es": "Aspiradora inalámbrica ultrafuerte Laresar v11 NUEVA 650W 75000PA"
+   },
+   "cur": "EUR",
+   "amount": 169.99,
+   "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4mlLn59CGANLjrojja9W1w92K3t5m7orxyULdrEJmadpLmmUzEEu8bumX9brxN7PS4wWNf9N5D8b6vp8I8P9IAH8iC4YbYpbHlYoUfLtVJe7n3hYEb7KNcx8JbjwrDg2gnzHbvBYikRG3A96db9vQbnGu5yM5aaAMc7co9v47ZGsh8E3gXphYonOQfWxCs7DNgLsZqzAI1n8u3EC3kMLtJkAfKBoOqVqXK9Ytg0aRa8nQxNz7tNXogRnUXTy2Ar4YyMfJupYj4hvYklypoCQ9qRYvQUTxbNrufVeUERCJWFFO74OltucMheO0Dgz2j4ATdAYKUaH1BzBX7OhDLjpPJtM5eKm0tMW6Z259wgfUvTSDkdZwNITqLPZRCLBS1goaHxwEiVJHcPmzkCRGMBKIO7yEdcoVjv9qz8ctTDwoUkfdF1zbhqbnj3Fx8eHAuST9CZKewjrcT8JtV5XPRIGmey4C1ppxmMHjrsb8W5NVql2RbVEmWLycnNEHw4WBMkecFtdbwqT78arTTXtPm5W9hPRXbvVuZMPsiRQuJZlQdEsp0Kkg7trtRxAro5EkLZ4ZdSELFsuGC0WBZL5EHJMDRDxClJa5cDD30a3noib7giVMk2wGn0m1aTt7KWC0JwBGwQb0bzNA056DdIMFsknvh7xo4bJ9smtQJzogp2He02GBwlBbJDAWiIQpXXtgRP6m26LyFgoTQKMvJ",
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sf5dbf03fc3d946c7a2cc2a65ce3c8c148.png",
+   "meta": "97% recenzii pozitive · 18935+ comenzi",
+   "orders": 18935,
+   "rating": 97.0
+  }
+ ],
+ "orders": {
+  "days": 30,
+  "items": [],
+  "error": null
+ },
+ "clips": [
+  {
+   "hook": "Uite-l în acțiune",
+   "kicker": "GADGETUL ZILEI",
+   "name": "Thinkcar Thinkscan Plus S7 S6 S4 Scaner Obd2",
+   "cards": [
+    "Livrare în România"
+   ],
+   "orders": 349,
+   "rating": 95.4,
+   "price_text": "642 lei",
+   "num": 217,
+   "end_sub": "Salvează clipul ca să nu-l pierzi",
+   "benefit": "",
+   "show_proof": true,
+   "description_ro": "Uite-l în acțiune 🔥\nThinkcar Thinkscan Plus S7 S6 S4 Scaner Obd2\n✅ Livrare în România\n⭐ 95% recenzii pozitive · 349+ comenzi\n💰 Preț: ~642 lei\n👉 Link în bio · caută produsul nr. 217\nSalvează pentru mai târziu 📌\n🎵 Airport Lounge – Kevin MacLeod (incompetech.com) · CC BY 4.0",
+   "description_en": "Watch what it does 😱\nThinkcar Thinkscan Plus S7 S6 S4 Obd2 Scanner\n⭐ 95% positive reviews · 349+ orders\n💰 Price: ~642 lei\n👉 Link in bio · find product #217\n🎵 Airport Lounge – Kevin MacLeod (incompetech.com) · CC BY 4.0",
+   "hashtags": [
+    "masina",
+    "caraccessories",
+    "cartok",
+    "romania",
+    "oferte",
+    "aliexpressfinds",
+    "fyp",
+    "reduceri",
+    "tiktokmademebuyit"
+   ],
+   "bullets": [
+    "Livrare în România"
+   ],
+   "duration": 15.1,
+   "used_seller_video": true,
+   "voiced": false,
+   "voice": null,
+   "voice_error": null,
+   "with_music": true,
+   "script": [
+    "Uite-l în acțiune!",
+    "Thinkcar Thinkscan Plus S7 S6 S4 Scaner Obd2.",
+    "Peste 300 de oameni l-au comandat, cu 95 la sută recenzii pozitive.",
+    "Linkul e în bio. Caută produsul numărul 217!"
+   ],
+   "music": "Airport Lounge",
+   "file": "clips/trendixeu-217.mp4",
+   "poster": "clips/trendixeu-217.jpg",
+   "created": "2026-12-11",
+   "id": "p1005007809396043",
+   "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4mOn2D63tVgRPxgXBXyoeBfmius63160ywSqVDUYawUoYZZre9TPsNBADTvNDbJjYpS5zIPQQUciuafTzp9YRtMYD0ctrmrNNMd3SzPEiUPDUfgLXBpQxq9cpwm0ojtxjrt9rjelcZAr6KiS9OS4cypJa2BteAOqk0zsSaOfpMx4h1YuQlJrBl7DN3LaaWePdNWfaoMVKjWjXxiADeaAj10N3XmS0hpherSGJyCkn6aiN33QhR7QB8pJzCh0Lklj0oaLQ9G7Y6wKlLkLdvIWSE79kypwNns3eJE6fgNz6fKBNrScMa83H8PYjv0M3iT9hAkEzftrgNpxkYyleJkkGron1kq5haafLhwbhH10Sx5d3XLs9NR4If7MXDpqAXjFHBRbsHKxrDfGve4LbTY5zrN1lLWAxGZ7Vx8mpopzSjT64rvDCQ7mDo3jFxRF0tV9OxDQlS4HmevXe1p2zh6w71s9FL5scufBdBXiNkHfYT28mDoK6oQWDv4rlehvNKcRhqBmrsI52nqWoIGKWoLID3qB3UCNhaSPZsOOAuSqsHAbxtriFV3VM2UpEeqzALDapXAPYCtTyLEzg0Owrag68j3y5g7FkFAwGGHCIUyJM3Avy4394W8XxbgL3oS06oAtkbFMtiDUHQPL05b51PcaQG55VMiePxJgg9dBa481OGQ7krntXMXFVmNjPLxeoMvzKuu47WHUQjAEKT",
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sfc4f566b82e84c3eafb0b16fd46c47b2t.jpg",
+   "title_ro": "THINKCAR Thinkscan Plus S7 S6 S4 Scaner OBD2 Instrumente de diagnosticare auto"
+  },
+  {
+   "hook": "Dovada video dacă te lovește cineva",
+   "kicker": "MERITĂ VĂZUT",
+   "name": "Cameră de bord auto",
+   "cards": [
+    "Livrare în România"
+   ],
+   "orders": 525,
+   "rating": 96.7,
+   "price_text": "221 lei",
+   "num": 210,
+   "end_sub": "Prețul poate crește oricând",
+   "benefit": "ai dovada video în caz de accident",
+   "show_proof": true,
+   "description_ro": "Dovada video dacă te lovește cineva 🤯\nCameră de bord auto – ai dovada video în caz de accident\n✅ Livrare în România\n⭐ 97% recenzii pozitive · 525+ comenzi\n💰 Preț: ~221 lei\n🔗 Linkul e în bio → produsul nr. 210\nTu l-ai lua? 👇\n🎵 AcidJazz – Kevin MacLeod (incompetech.com) · CC BY 4.0",
+   "description_en": "Watch what it does 😱\nPlug and Play Car DVR for Audi a3\n⭐ 97% positive reviews · 525+ orders\n💰 Price: ~221 lei\n👉 Link in bio · find product #210\n🎵 AcidJazz – Kevin MacLeod (incompetech.com) · CC BY 4.0",
+   "hashtags": [
+    "masina",
+    "caraccessories",
+    "cartok",
+    "aliexpressfinds",
+    "oferte",
+    "romania",
+    "tiktokmademebuyit",
+    "fyp",
+    "reduceri"
+   ],
+   "bullets": [
+    "Livrare în România"
+   ],
+   "duration": 16.1,
+   "used_seller_video": true,
+   "voiced": false,
+   "voice": null,
+   "voice_error": null,
+   "with_music": true,
+   "script": [
+    "Dovada video dacă te lovește cineva!",
+    "Cameră de bord auto. Ai dovada video în caz de accident.",
+    "Peste 500 de oameni l-au comandat, cu 97 la sută recenzii pozitive.",
+    "Îl găsești în bio, la numărul 210!"
+   ],
+   "music": "AcidJazz",
+   "file": "clips/trendixeu-210.mp4",
+   "poster": "clips/trendixeu-210.jpg",
+   "created": "2026-12-07",
+   "id": "p1005005605470645",
+   "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4mrOEzj6BYhMWlCQZNgQdSggZceZFqHMTSYtGH1CzabLnHOZ9H5qbtuFOK7PDJHaGqKa3H0W8S7QXcJ37VEsPoKMsoAzl2N0bMXRC2jAd8vH5wwYDemCkghdg1plAmImmGxoyiO8kTWnVZ35sExIxEdcBVSPiHJsrBVVJY4q2hK4Kk3FYIRYDNIatDIVcvUVEIPx7wK3harns8qglIOfRbP2IpyklPr1WlQsYtLTyzB69yPGYv13q16w3babKlgrdPakAHoUhyOpActEoT3zqGcggzRZ7R8A9QZVi3KFjYt1iYCp82uz9f3wAuOWqkJSEYeNYCd2d2vZ5nR4G8WnJbA1UwpfeuQzJuVNWAoqSi9ogPJTeHMseNsXIa8gtJ5f53aaQthp1YYzb8MjzlaZhblfcAktFPQ3HnbOHyd7JTaOUI68qm62fkhWIZS0V0Q44ty92j7EudCcOGnIkDhaZPpCF3OpxkL4nR5krnHSDcsHQFyIir6HPnK5qmTtE40rO1kpJKNLDKqeWdmfdBUFsx9njPPC1r3xeAokaoQ4m9myzg2vZoYeMdqTNYOoJaN9w2vyaUGxDM51GvbKKW3IHXyp4HdW2dygqhVfD829F5TfLp3H0BlxmYXQe5Bdei5n6OjrG0YGCkVG1n7KLRf4owUgDyDVO7P5ZQStUILYNU84KmbFOYpEsVPk4gQrrm28zpKIMGNTTrQBjf",
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/S718ed82c7f8a4078a803d938a2873a46c.jpg",
+   "title_ro": "DVR auto Plug and Play pentru Audi a3 8v 8p a4 b8 b9 a5 a6 c7 a7 a8 Dash"
+  },
+  {
+   "hook": "Nu-mi venea să cred până n-am văzut",
+   "kicker": "NOU PE TRENDIXEU",
+   "name": "Invertor solar Moexsiac cu undă sinusoidală pură 4000",
+   "cards": [
+    "Putere 4000W"
+   ],
+   "orders": 512,
+   "rating": 96.3,
+   "price_text": "624 lei",
+   "num": 207,
+   "end_sub": "Prețul poate crește oricând",
+   "benefit": "",
+   "show_proof": true,
+   "description_ro": "Nu-mi venea să cred până n-am văzut 🤯\nInvertor solar Moexsiac cu undă sinusoidală pură 4000\n✅ Putere 4000W\n⭐ 96% recenzii pozitive · 512+ comenzi\n💰 Preț: ~624 lei\n👉 Link în bio · caută produsul nr. 207\nAi nevoie de el? Scrie DA 👇\n🎵 Ambiment – Kevin MacLeod (incompetech.com) · CC BY 4.0",
+   "description_en": "Watch what it does 😱\nMoexsiac Pure Sine Wave Solar Inverter 4000w 5000w\n✅ 4000W power\n⭐ 96% positive reviews · 512+ orders\n💰 Price: ~624 lei\n👉 Link in bio · find product #207\n🎵 Ambiment – Kevin MacLeod (incompetech.com) · CC BY 4.0",
+   "hashtags": [
+    "gadgets",
+    "homehacks",
+    "fyp",
+    "romania",
+    "oferte",
+    "reduceri",
+    "aliexpressfinds",
+    "tiktokmademebuyit"
+   ],
+   "bullets": [
+    "Putere 4000W"
+   ],
+   "duration": 19.4,
+   "used_seller_video": true,
+   "voiced": false,
+   "voice": null,
+   "voice_error": null,
+   "with_music": true,
+   "script": [
+    "Nu-mi venea să cred până n-am văzut!",
+    "Invertor solar Moexsiac cu undă sinusoidală pură 4000.",
+    "Are o putere de 4000 de wați.",
+    "Peste 500 de oameni l-au comandat, cu 96 la sută recenzii pozitive.",
+    "Îl găsești în bio, la numărul 207!"
+   ],
+   "music": "Ambiment",
+   "file": "clips/trendixeu-207.mp4",
+   "poster": "clips/trendixeu-207.jpg",
+   "created": "2026-12-06",
+   "id": "p1005006439179907",
+   "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4kwgWsONntoNay2mCyy5rD4hCMeiRNp8y5oCM9jpgwX4SxcvTOOXtZCOwlMPE5P5ly6PbHDzyZV4zaRp8W7byTNJ0cTq8IIpQknqsayGDKEhzLx0QMDZFNrrTwLUipOwZB2Fufw4wRXwAFlANqMxmhitJhKGUBQ7zPQ8Z9HTL1L26b2F7f33lnn1FWTKTNr9jOCm3DTURvEQ0vREfByZFyT0PbXEVNjIt6C82c4S9escZMUPCdq9pB4X4GYq4u6M3rmL6cImdg7Q3ss3bHRoV7gVXqS8movid4CQNQub5nDXNCe80knYnV4MusHwhNlYHBLkoflWsxuBUHoztayvQKNt50YC2CDK2DIhTZuasOZJpo06a7ows8aJBXCuP4Ek3jp0UssUFVHjcYXA6f6L3HEXr0eaGvbINm0xbd17R4M2vmYQtVZads4LY5vYa9lQYmWRSYcTBQnEx9nd2EamrZEIgDkBPRp4Vy55VTccMyRJy4b8iZSuPHFz7SX02h9NYhbVlBvYg3UTSvzhdVF6FXnXJrvHkztlfz7PAtf8yd2OyrVK0gTiHReLJrWDSApQedpfuaXjuyCGuANRb54taptDyv3dykJ9T14kL0prNjZlKKchmedUWequ88p4fgpGkLpoyHgmASm8XG57dYbpmfKU2BtDVYSI5xTWFu3cPhCIO2JQT2FUR7gXUFoTqndRQP9Ww2jkPmQ1Mx",
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/S68827cdfed6e43ea953fcc8475938aadd.jpg",
+   "title_ro": "Invertor solar Moexsiac cu undă sinusoidală pură 4000 W 5000 W 6000 W dublu UE"
+  },
+  {
+   "hook": "Așa arată în realitate",
+   "kicker": "MERITĂ VĂZUT",
+   "name": "Căști wireless",
+   "cards": [
+    "Conectare WiFi"
+   ],
+   "orders": 550,
+   "rating": 98.0,
+   "price_text": "644 lei",
+   "num": 206,
+   "end_sub": "Stocul se termină repede",
+   "benefit": "muzică fără fire, oriunde",
+   "show_proof": true,
+   "description_ro": "Așa arată în realitate ✨\nCăști wireless – muzică fără fire, oriunde\n✅ Conectare WiFi\n⭐ 98% recenzii pozitive · 550+ comenzi\n💰 Preț: ~644 lei\n👉 Link în bio · caută produsul nr. 206\nAi nevoie de el? Scrie DA 👇\n🎵 Almost in F – Kevin MacLeod (incompetech.com) · CC BY 4.0",
+   "description_en": "Watch what it does 😱\nFreedconn R1 Pro Bluetooth Motorcycle Intercom Helmet Headset\n✅ WiFi app\n⭐ 98% positive reviews · 550+ orders\n💰 Price: ~644 lei\n👉 Link in bio · find product #206\n🎵 Almost in F – Kevin MacLeod (incompetech.com) · CC BY 4.0",
+   "hashtags": [
+    "gadgets",
+    "telefon",
+    "techtok",
+    "accesoriitelefon",
+    "reduceri",
+    "aliexpressfinds",
+    "romania",
+    "fyp",
+    "oferte",
+    "tiktokmademebuyit"
+   ],
+   "bullets": [
+    "Conectare WiFi"
+   ],
+   "duration": 18.1,
+   "used_seller_video": true,
+   "voiced": false,
+   "voice": null,
+   "voice_error": null,
+   "with_music": true,
+   "script": [
+    "Așa arată în realitate!",
+    "Căști wireless. Muzică fără fire, oriunde.",
+    "Se conectează prin WiFi la telefon.",
+    "Peste 500 de oameni l-au comandat, cu 98 la sută recenzii pozitive.",
+    "Numărul 206, pe pagina din bio!"
+   ],
+   "music": "Almost in F",
+   "file": "clips/trendixeu-206.mp4",
+   "poster": "clips/trendixeu-206.jpg",
+   "created": "2026-12-06",
+   "id": "p1005006860877406",
+   "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4oqUAibKxsnZ5qTDyD5xKQ28lpbvH7FxQVL7AIseyqq4XgTUHUmIr2FNRovkz3qxyO2YuYfYGmAQ0U9JD2avOQF7HBUbR2ulZfTNGdqCei5dEPidseCxRNA02J44Rw7AyWFhFm2UMsxgUGov3AVw376AZAWrWwUrO3PbBbL4hIntYdTl6iDsfAi8d3mkR5hGKaYKe6plNH7R34IKrqTKv7LqUYH94ve67gNkQpTIH4wU0TY9nOFpafmn3QTdGsRkTRpCnjjJScP1qEAI5iNuIDkDmnYh9gWTg3mLxzfY3KnUSW4H88EyA19ZTqpPlmRGtql5mxG556j5J3xY3kCi48f3guVhbNpYrmIkCxZYfurSY4sfOXDK9XFYLmvCAf4tnVBqkG91MZurSTYXYi37dvsKS2y7JUJNIzHPviksfklbpBWsASITucLVGqG4pSRfuuaBLvP0Y8enWgE6hIehahU4z6eS6iiCRT63qFNZswPFhQLu0fVoje0AC7lcVpy5qN9uZbJdHvfrhjBkpPSq0k8eaq10h5rwJDwmxM3k9oYnhKMiLXa5zGgxbBbNoo5LRLDOrhbiR7zFNAT0s2FGw74U1KQhAMAWuDcEbCzAp02Ebn8eMHu2M4aQeInvgfSVkP1Yu1WKDf1hhKlbDojUderTuirU1uMR6CabdtoCeNAtWI8KoUKRht4BggISw92FvDPAi2rDqoZW0v",
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sea0f1964912b4ad6a58d4016068600143.jpg",
+   "title_ro": "Căști interfon pentru cască de motocicletă Freedconn R1 Pro Bluetooth, pentru grup"
+  },
+  {
+   "hook": "Recenzii aproape perfecte",
+   "kicker": "DESCOPERIREA ZILEI",
+   "name": "Invertor de putere 4000 W CC 12 V",
+   "cards": [
+    "Lumină LED",
+    "Putere 4000W"
+   ],
+   "orders": 1684,
+   "rating": 98.0,
+   "price_text": "203 lei",
+   "num": 205,
+   "end_sub": "Caută numărul pe pagina mea",
+   "benefit": "",
+   "show_proof": true,
+   "description_ro": "Recenzii aproape perfecte 🤯\nInvertor de putere 4000 W CC 12 V\n✅ Lumină LED\n✅ Putere 4000W\n⭐ 98% recenzii pozitive · 1.684+ comenzi\n💰 Preț: ~203 lei\n🔗 Linkul e în bio → produsul nr. 205\nCui i-ar trebui? Dă-i tag 👇\n🎵 Airport Lounge – Kevin MacLeod (incompetech.com) · CC BY 4.0",
+   "description_en": "Nobody complained about it 😱\n4000w Power Inverter DC 12V to AC 220v\n✅ 4000W power\n✅ LED light\n⭐ 98% positive reviews · 1.684+ orders\n💰 Price: ~203 lei\n👉 Link in bio · find product #205\n🎵 Airport Lounge – Kevin MacLeod (incompetech.com) · CC BY 4.0",
+   "hashtags": [
+    "gadgets",
+    "homehacks",
+    "oferte",
+    "tiktokmademebuyit",
+    "romania",
+    "aliexpressfinds",
+    "reduceri",
+    "fyp"
+   ],
+   "bullets": [
+    "Lumină LED",
+    "Putere 4000W"
+   ],
+   "duration": 20.8,
+   "used_seller_video": false,
+   "voiced": false,
+   "voice": null,
+   "voice_error": null,
+   "with_music": true,
+   "script": [
+    "Recenzii aproape perfecte!",
+    "Invertor de putere 4000 W CC 12 V.",
+    "Are o putere de 4000 de wați și are lumină LED.",
+    "Peste 1600 de oameni l-au comandat, cu 98 la sută recenzii pozitive.",
+    "Linkul e în bio. Caută produsul numărul 205!"
+   ],
+   "music": "Airport Lounge",
+   "file": "clips/trendixeu-205.mp4",
+   "poster": "clips/trendixeu-205.jpg",
+   "created": "2026-12-06",
+   "id": "p1005012541074150",
+   "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4Evd7HDGivVZ3tZ5Njwcz5c9Eh7eqfNPO9tuFh21lTqgJz6LHAeEmnoWzAdQc6EWtCWcoSSONlapJtZfzUSZ3sZquwPFbzaHlUkoCLbtFvGWNWTaSTY4LDdg1vKs59Tlt2ixfygkU3R4yuCFxITMuGDXfQ2TXLKKvHq2xWgFZKBAn92qrMwXuiwNtPELh4FgA2xkVNVgHz9fxNXTaUfKqIkcAuGmLORBbLK8Ax3twYT2X39iZWtySvmwXmavt9vQBdEvC2bgDCqcuS5n5X1Htt4Zvb2UUqlp5DlmfXfuHTORHPmuHGdp1l9QkwG3SwEFD3XrAoXbdqvlc1oDQZmsFSCWpxLUps7Q4bxV750t3DcDdv9lNA9A6jdJ88u0YX6p5QVTQZPkE5cx6jN0nwSvOxkVPLzsNhs9Po2HoDFPzZuzrlnwjajtLOVtQpEealyOElryH6ThRklF1LebMi5IXalxn7QRiNr7kSM1SMkf4WyOlX6Wvamnaa9fQEhoQeLLghAThnFrg8svw424gNOf85y98F97WcIbkj5FCi22IYxQeI3wRaQq8o6H5frcPIDhFF0c2QWAFIT90FtSBr6iNsStvjzfAz6nXZxA9sclzHvZNZ9DLCtcluq6daUWxp3fAoct37Co3vywtbNcf2FdNxP0f2sryeigB4wUkvuyJVyr8FSsjj7jETKXiweKrpF5XbIjLp3TffYd9q",
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/A6164300d624d4411810c2b63887b0cd31.jpg",
+   "title_ro": "Invertor de putere 4000 W CC 12 V la CA 220 V 230 V Convertor 4 porturi USB UE"
+  },
+  {
+   "hook": "Hota curată în 2 minute",
+   "kicker": "MERITĂ VĂZUT",
+   "name": "Aparat de curățat cu abur",
+   "cards": [
+    "Compact",
+    "Putere 2500W",
+    "Presiune mare"
+   ],
+   "orders": 857,
+   "rating": 94.8,
+   "price_text": "234 lei",
+   "num": 204,
+   "end_sub": "Stocul se termină repede",
+   "benefit": "curăță și dezinfectează cu abur, fără detergenți",
+   "show_proof": true,
+   "description_ro": "Hota curată în 2 minute 👀\nAparat de curățat cu abur – curăță și dezinfectează cu abur, fără detergenți\n✅ Compact\n✅ Putere 2500W\n✅ Presiune mare\n⭐ 95% recenzii pozitive · 857+ comenzi\n💰 Preț: ~234 lei\n👉 Link în bio · caută produsul nr. 204\nMerită sau nu? 👇\n🎵 AcidJazz – Kevin MacLeod (incompetech.com) · CC BY 4.0",
+   "description_en": "The gadget you didn't know you wanted 😱\nPortable Handheld Steam Cleaner 2500w High Pressure 3Bar\n✅ 2500W power\n✅ High pressure\n✅ Compact\n⭐ 95% positive reviews · 857+ orders\n💰 Price: ~234 lei\n👉 Link in bio · find product #204\n🎵 AcidJazz – Kevin MacLeod (incompetech.com) · CC BY 4.0",
+   "hashtags": [
+    "cleantok",
+    "curatenie",
+    "cleaninghacks",
+    "tiktokmademebuyit",
+    "oferte",
+    "reduceri",
+    "fyp",
+    "aliexpressfinds",
+    "romania"
+   ],
+   "bullets": [
+    "Compact",
+    "Putere 2500W",
+    "Presiune mare"
+   ],
+   "duration": 21.7,
+   "used_seller_video": false,
+   "voiced": false,
+   "voice": null,
+   "voice_error": null,
+   "with_music": true,
+   "script": [
+    "Hota curată în 2 minute!",
+    "Aparat de curățat cu abur. Curăță și dezinfectează cu abur, fără detergenți.",
+    "Are o putere de 2500 de wați, are presiune mare și e mic și îl iei oriunde.",
+    "Peste 800 de oameni l-au comandat, cu 95 la sută recenzii pozitive.",
+    "Îl găsești în bio, la numărul 204!"
+   ],
+   "music": "AcidJazz",
+   "file": "clips/trendixeu-204.mp4",
+   "poster": "clips/trendixeu-204.jpg",
+   "created": "2026-12-06",
+   "id": "p1005013072054314",
+   "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4k1E9vuE1ngwdI9WC0ZJLOtdzMbfOxxI5LuIAHLLkSpUgTrn1QQtSBObumWdhB6F3sM8o1mt8qtLzuq0Jk6SFyHGzeTTolkZXsvB0zvQ7UdSZeyc9vaRjddr3MKnyj649SEpblt6lfghEK0uv2LPouKNdLlcTnfHWyRK07nJtdXgPWFACryCpfVwSmAyoNdUR2opmfOE4Ia8jj16XMHiJcNp8D7fZ0DvVw95mBsnyoMksDMwsFVqFlirOKBJIrpb794zKRmJ53pNsKTPrDtQFg8K9iDRvTmlMlbPZkyhR1g2pZYcFwmexfpmWV8PfnNLnwyDLQJ7HXDieaHQxuwwHsUrkqvVHqysDm7Nke3L25uaTYZvyZTroufNrneNbPH1yJidNENjfZeZtznRskmjT2TcGvtrc3b8WPwck8lOi9zlAboVE3iiMkzttinrKEVUdXZRmnBWOQdnTA2WRB8X6F4vrTLZPRYyzPhxvSCUFjjUkYDHk8khukMngPumB9gw9O7pLBvhk4f290IfVtI6E8yqPQJcu8dlCLXFnEdj1QetgjK48BOpKZvqh8j0Eu9U1I1vylqettjJhgKKnZGmDfn3YY18LiauwiLt7gtUu6m6gQYD4WI1e8YflLY5DIOV4VPIyta55BNfmp2EypUWgPR2bSczYOdvef22kvm81iB5odDMwOhViJZ3PqXT5l6JkMReTiPwCgDQWy",
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sbc092ee636214db5910e5530587dba1ca.jpg",
+   "title_ro": "Aparat portabil de curățat cu abur 2500 W, presiune ridicată 3 bari, abur fierbinte"
+  }
+ ],
+ "voice_demo": null,
+ "clip_products": [
+  {
+   "num": 219,
+   "id": "p1005004986939798",
+   "title": "DDPAI N4T Pro N4Q Dash Cam 3/4 Channel Dual HDR 4K+1K+1K Front Rear Interior Night Vision ",
+   "titles": {
+    "en": "DDPAI N4T Pro N4Q Dash Cam 3/4 Channel Dual HDR 4K+1K+1K Front Rear",
+    "ro": "Cameră auto DDPAI N4T Pro N4Q cu 3/4 canale, HDR dublu, 4K+1K+1K, față-spate",
+    "it": "Dash Cam DDPAI N4T Pro N4Q a 3/4 canali Dual HDR 4K+1K+1K anteriore posteriore",
+    "de": "DDPAI N4T Pro N4Q Dashcam 3/4-Kanal Dual-HDR 4K+1K+1K vorne/hinten",
+    "fr": "Caméra embarquée DDPAI N4T Pro N4Q 3/4 canaux Double HDR 4K+1K+1K Avant Arrière",
+    "es": "Dashcam DDPAI N4T Pro N4Q de 3/4 canales con doble HDR 4K+1K+1K delantera y trasera"
+   },
+   "created": "2026-12-11",
+   "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4mmFnNXwP3ymUjmV3BW06fCkx6ySV8DTSREeoCkYNwOQLQxXhY6mIi99fFw0deSHw8MXHIRKWY13SJi9PH5HQ6uautWm4bJwKxhH9TKvRiUeDerTXPFZPb3H2rz7WOSKXfXeArHPWKCySS8FQn3YpDraMfCGuFyJg3S7jEALstelNib0WdPxGmeXu5Zx14ovW1hhBKOjyLnG0HgPbbHDUm0FHDIlpBd4EZW5GSr5RvFFGFpTlTaQA2WFfte7SJUgblVmVAABvParaJt4tOpbtVAIIrc4H9SVO5NI4CoxKNHGh796fd0dUKBFGxYaJxFRsAQyxUjG6txxchsQX1wDmLgwx7GLQvtIGmyHeVPYEw5VHEDZC2HEbDMWwMHvjXCYjKAhW5VlHBoUtSlT6WWcJmzZ27Ww6jEblUAzGbLpMRNquOBC4oQL65ANFrtBfoaOqA6mC2sAjBGxWIuciL79qhsuGFMMB3DwDeBZfAqUtZCOlHGoKgwgPMWkWtwjN0qFeH7Ld5KjtaJ7vCb0S8lnisYkUsB8LrKsJa8whg8qrZuJhnZRzeGvWjY48W5kc1rQkxm5iD32WzacwkYuWql41TWjYN2yEXjX235ZvQJnRQeu5n8cCodS3gmrBKd8IwyB7vf234tAf8HT8IAYfMb7RAMNZl3h2InDDhcevS6hlFH65ccgAwu2ip0xVO6CZBRIJ2NWk2kPeXJow3",
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/S54242273c57348658e06909a65a44df21.png"
+  },
+  {
+   "num": 218,
+   "id": "p1005012959221863",
+   "title": "5600Pa Hurricane Suction Automatic Window Cleaning Robot Smart Electric Household Glass Cl",
+   "titles": {
+    "en": "5600Pa Hurricane Suction Automatic Window Cleaning Robot Smart",
+    "ro": "Robot inteligent automat de curățare a ferestrelor cu aspirație puternică de 5600 Pa",
+    "it": "Robot intelligente per la pulizia automatica delle finestre con aspirazione a forza di uragano da 5600 Pa",
+    "de": "Automatischer Fensterreinigungsroboter mit intelligenter Steuerung und Orkan-Saugkraft von 5.600 Pa",
+    "fr": "Robot nettoyeur de vitres intelligent automatique avec aspiration puissante de 5 600 Pa",
+    "es": "Robot inteligente de limpieza de cristales automático con succión tipo huracán de 5600 Pa"
+   },
+   "created": "2026-12-11",
+   "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4kGB0iC9DSOhgmaOAwr2ymTtseLdSsCzuKHLAJeB9q6nUNNj1h4TITGdnljRRT7RLjotGM6ku3djewLfgdbSGUAqmvsnoDLdwkHAkIxMTHsWjfdj2PLll74QLSks1pXvzNKSuzOATeHQeTMtkcYGvrOy3rXFpEShvISCZ6YUl4Jyulh27HmJX20JIfXU18wS5qQG9AuETvbnQsUKTFOvEgVA9EZyEBD6IXH54OJ9b6Uu6J1WNhKdXzfgQC3GKU3dvbKknJ6frvXMvz3r6bQUT3q6J87S3phFPBGgu58yp213MKlL51ppIw5ow6nCKJu5e9r2joK17mhUq8WkdVogfXfHznxhBmA5GlDMjOu1yi2GcSnjoqUDaxzywUzwGjwkx0UmEl9LQBIP4DbN8Z9AeDeJB9ogupGjm1Yb1XjuXx1QCl7A0Sv4KNa9hoMxwnTs30PS38at24SpMIjjMPGdSC11WEqvJVHxUG6Os1pxFfJdMCgH6V5imL18og91k6OzUCb2ncpJSqa32IGdugQnwO9VgdYnhVpkXBSVADqrEovHLpxfzeNhuuEX1EkSVNYLHofImaB7qm8Q9BzRUXlqiTfsEAn3A58ufEYNCVMCVS4Fu4lVTKyAlFZDLrHJ2ixapyUxALDGWjM2MbR5VCXL4OcemzUz4XPpbLJ8gbHU7wmWjSpGqsAk0GxTNgq9ueUTHOawfrxKb7wCRQ",
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/Ac3c3886702d543c1b9eb025475877cf1Z.jpg"
+  },
+  {
+   "num": 217,
+   "id": "p1005007809396043",
+   "title": "THINKCAR Thinkscan Plus S7 S6 S4 Obd2 Scanner Car Diagnostic Tools Automotivo Scanner Auto",
+   "titles": {
+    "en": "THINKCAR Thinkscan Plus S7 S6 S4 Obd2 Scanner Car Diagnostic Tools",
+    "ro": "THINKCAR Thinkscan Plus S7 S6 S4 Scaner OBD2 Instrumente de diagnosticare auto",
+    "it": "THINKCAR Thinkscan Plus S7 S6 S4 Scanner Obd2 Strumenti di diagnostica per auto",
+    "de": "THINKCAR Thinkscan Plus S7 S6 S4 OBD2-Scanner – Diagnosegeräte für Autos",
+    "fr": "Outils de diagnostic automobile THINKCAR Thinkscan Plus S7 S6 S4 Scanner OBD2",
+    "es": "THINKCAR Thinkscan Plus S7 S6 S4 Escáner OBD2 Herramientas de diagnóstico para automóviles"
+   },
+   "created": "2026-12-11",
+   "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4mOn2D63tVgRPxgXBXyoeBfmius63160ywSqVDUYawUoYZZre9TPsNBADTvNDbJjYpS5zIPQQUciuafTzp9YRtMYD0ctrmrNNMd3SzPEiUPDUfgLXBpQxq9cpwm0ojtxjrt9rjelcZAr6KiS9OS4cypJa2BteAOqk0zsSaOfpMx4h1YuQlJrBl7DN3LaaWePdNWfaoMVKjWjXxiADeaAj10N3XmS0hpherSGJyCkn6aiN33QhR7QB8pJzCh0Lklj0oaLQ9G7Y6wKlLkLdvIWSE79kypwNns3eJE6fgNz6fKBNrScMa83H8PYjv0M3iT9hAkEzftrgNpxkYyleJkkGron1kq5haafLhwbhH10Sx5d3XLs9NR4If7MXDpqAXjFHBRbsHKxrDfGve4LbTY5zrN1lLWAxGZ7Vx8mpopzSjT64rvDCQ7mDo3jFxRF0tV9OxDQlS4HmevXe1p2zh6w71s9FL5scufBdBXiNkHfYT28mDoK6oQWDv4rlehvNKcRhqBmrsI52nqWoIGKWoLID3qB3UCNhaSPZsOOAuSqsHAbxtriFV3VM2UpEeqzALDapXAPYCtTyLEzg0Owrag68j3y5g7FkFAwGGHCIUyJM3Avy4394W8XxbgL3oS06oAtkbFMtiDUHQPL05b51PcaQG55VMiePxJgg9dBa481OGQ7krntXMXFVmNjPLxeoMvzKuu47WHUQjAEKT",
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sfc4f566b82e84c3eafb0b16fd46c47b2t.jpg"
+  },
+  {
+   "num": 216,
+   "id": "p1005011584796122",
+   "title": "VD500 OBD 2 Scanner Professional VAG Car Code Reader Check Engine Light ABS Oil EPB Reset ",
+   "titles": {
+    "en": "VD500 OBD 2 Scanner Professional VAG Car Code Reader Check Engine",
+    "ro": "Scaner OBD 2 VD500 Cititor profesional de coduri auto VAG Verificare motor",
+    "it": "Scanner OBD 2 VD500 Lettore di codici professionale per auto VAG Controllo motore",
+    "de": "VD500 OBD-2-Scanner Professioneller VAG-Fahrzeug-Codeleser Motorprüfung",
+    "fr": "Scanner OBD 2 professionnel VD500 Lecteur de codes pour voitures VAG Contrôle du moteur",
+    "es": "Escáner OBD2 VD500 profesional para coches VAG, lector de códigos, comprobación del motor"
+   },
+   "created": "2026-12-09",
+   "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4mo3u2SoJLP90m1VgOaNZ9mqw4o8gE24hankVaQA2Tpk3Oxbn7LCvW4bxChkHeUNDixf7oH9FQNC1JFM95AgYqTrqXjamIEYIpymhDdm3aMtOCXsTfKayrehcckV56rtsD1VRiSjP5RTvQMwfj7VHIRnPwtGxNeNTHENHkkE5UQdLXree25h8glBdsHWEcTlhE89dwFWMHgwhIYVte2tl38itrpStmVEE7HWwiwDArEQHCtLgtyhOCd8JC9eN79f3XegXrQFszUAAFtskiPwyspHu2Bcriq1KewVLUB5dcoVeElMdPqM931aNpYp4HRVYSExW2Uh3zFeXFic2sNwAWiHiem742IITTQ4sEciKiUYmGlNRn6SllRNTeUI3HQMZEQJjH80Cvcaki1M7X1ATcuStULcqKGR5aiTUQLE8eeQl3p4Ts0UH6TrPpD70FCOgUwTXAUNmKzMqLHdBJJicNEHQFMdp8ZTdffRqUplCR2aejDWD8UMRQ5rWVcIQcG9qBhXG0vdetxe1m3QnxHaRTH5Xfgn72zXICWK6zeCdJk03TuO9vkbkFF67LStyacFWnnUWqrYNbKWtcQRVjrjpuHnr40kkPdY5mS712kFNNBDONxxhs6VHFOzieRL48Gq4ltFBQtsgBle1TtpqDCctEWyDEHHc1YMBO6D3jITVUbFAgbUgZcn6M2M3LOONqILzEvaGAKqTRg4Nw",
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sfbac54e21fe048e586f544a1102ea083f.png"
+  },
+  {
+   "num": 215,
+   "id": "p1005012939895479",
+   "title": "SOG 18 in 1 PowerPint Multi-tool Stainless Steel Folding Pliers Mini Multifunctional Hand ",
+   "titles": {
+    "en": "SOG 18 in 1 PowerPint Multi-tool Stainless Steel Folding Pliers Mini",
+    "ro": "Mini-clește pliabil din oțel inoxidabil SOG 18 în 1 PowerPint Multi-tool",
+    "it": "SOG 18 in 1 PowerPint Multiutensile Pinza pieghevole in acciaio inossidabile Mini",
+    "de": "SOG 18-in-1-PowerPint-Multitool aus Edelstahl, klappbare Mini-Zange",
+    "fr": "Mini-pince pliable en acier inoxydable multi-outils PowerPint 18 en 1 de SOG",
+    "es": "SOG 18 en 1 PowerPint Multitool Alicates plegables de acero inoxidable Mini"
+   },
+   "created": "2026-12-09",
+   "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4mOVIjJ0yYdNX1TROtypc4ahAVSLC3H1En65d48NPIY96o63vAV6Gm3TaWphdJHY9Stkot7MbPmdLlDsph7pnz5x2dg0ZirbjJAfOeBMkcZAyvcq8KEuJz70FbDiQVhm7s1RrHMVR5OzgKWW7dfNinGmJO3GEk1cOBXmv6QURFfsCQ441z6wOd4MKyhWpIBkDnY4NxMHChSlxfgrxQtvFlRfW17uOt2I5KNGzovueBKQb28xwcEPBbVcjRfOkQEpEWlD6v3PfsZURVBbez98TlqAWywekFlwFDGamXqxrXBWARA0X8CbtMp4fdpE0g6st4jAGExWruhIH15OsD5P8Vvc9iLfdWDsKXLoGSd2fYFDaTj1W6wshFz0widTOCr7UKMwiUL9V6cCv5j0gMgJwVlDYIVOMYpEsjDHaIP8DeVEyIDWvpeukRbjI8q3ofxcHi4sjYFSiDLwdVOhz1VGJo1Dd7II2heF7FBASMzgryySZjkmY4GqHw75zSfGRwGqZwDT1yXBWmKajA9cGLKd9KQZIvF60gsRMfF8iprF7PB6PsVzEDHTkWxQwZU6PqhQC5PWCIEjcE5j8VwHH50GMv8NWIxBw1KgHAuQTMdilzwZsksERqwxUFcw348DA6inz0EIOlho0GzPVCkP9GmjPuZkwfyruSk8ep3XPoEkArSLod5bxBoCA7tvdhmjc9wSGmyMAoGbTY0xjW",
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/S18966215fb4f470abc32d7a2b985cea1b.jpg"
+  },
+  {
+   "num": 214,
+   "id": "p1005010585527424",
+   "title": "CENRR Car Vacuum Cleaner High Suction 210000PA Wireless Vacuum Cleaner Cordless Vacuum Cle",
+   "titles": {
+    "en": "CENRR Car Vacuum Cleaner High Suction 210000PA Wireless Vacuum",
+    "ro": "Aspirator auto CENRR cu putere mare de aspirare 210000 PA Aspirator fără fir",
+    "it": "CENRR Aspirapolvere per auto ad alta aspirazione 210000PA Aspirapolvere senza fili",
+    "de": "CENRR Auto-Staubsauger mit hoher Saugleistung 210.000 PA Kabelloser Staubsauger",
+    "fr": "Aspirateur pour voiture CENRR à forte aspiration 210 000 Pa Aspirateur sans fil",
+    "es": "Aspiradora para coche CENRR de alta succión 210 000 Pa inalámbrica"
+   },
+   "created": "2026-12-08",
+   "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4mtysaucJ7ajf1PtlryC4oQI6DdAXRZYHwEoZVZUdoYYETpoI89udKRb6OwKsuvcJMz1u7JDr7kHhlcg78h9yWnrCWM6K1LjtVU37xbTpOzvT3r5k35M7OLFQKnnMB4RB3bgBzh4rI7pPxLU2aNVKSuRQsLSXhDCjkVELPHAaNqyfWPnLTc2lnnnoIRsZgAgYE0IS1yyroTmslxhuPoIBbvWhwNzGyhtKcsts2h5cZuElQrZH1MuhpvXZYUNxelRtTdsB5oxI2v6AeRtIxJwTwz5h8ea53VPhchVCmPbTL8Rb8h2uC0ujBxO62NEHd6w5NNWxkQS36gjdtQviUa2RnY9j9Tqz6rWXDzBRrE2aDWF4igfomEDNCgZiZia594vhS2YaPOVh1A4JtfNQbubILpSCFCWgXu0KLjrZiJPvs1YdlhT3WkK29TnIiJh60Uk9gfJPClQ355x5rziIQeO4KxNm2eJxlfiDO8sBSpozE8WuwCxhnW8GFML912tFANPpgwab5CLBpg49hvHQEPUe6Xu0hf5B4RwvFwfsNJn6DU3pgnEdOfFUp3dOpHEvS9jcUvCJpchVubmp3ONfacj4E1PjSBOWZT999XQZ03gw6XynJgpKrjkuGEouUpjxXppyl32ndtSUmCFt4HXTBzq8WiNNewQpGL3pSCuIVJtQ14fKK0CaA4Mg33zjiue4kF1mNbVuI7sUJOTti",
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/S88002fa343974f38b8799b80d98edabdS.jpg"
+  },
+  {
+   "num": 213,
+   "id": "p1005012705422692",
+   "title": "SmartAI V15PRO 75Mins Cordless Vacuum Cleaner 2026 New Upgraded Dual-Bin Dust Powerful Suc",
+   "titles": {
+    "en": "SmartAI V15PRO 75Mins Cordless Vacuum Cleaner 2026 New Upgraded",
+    "ro": "Aspirator fără fir SmartAI V15PRO 75 min 2026 Nou îmbunătățit",
+    "it": "SmartAI V15PRO Aspirapolvere senza fili 75 minuti 2026 Nuovo modello migliorato",
+    "de": "SmartAI V15PRO 75 Min. Akku-Staubsauger 2026 Neu und verbessert",
+    "fr": "Aspirateur sans fil SmartAI V15PRO 75 minutes 2026 : nouvelle version améliorée",
+    "es": "Aspiradora inalámbrica SmartAI V15PRO 75 min 2026 Nueva versión mejorada"
+   },
+   "created": "2026-12-08",
+   "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4moqX7V6Ot4LOUSPUZMsZI65BTktbWBgYIFARIf4huCYlRCVgqjkOswl3D9eqzXCJ9gWznKZ4sAlCHDg1GFhcWuD5PLI8HSK5tgIhXlbjbpI3ozE3wxSeQvVJKuBNNCLz13N6yYAlIXYobfNKJgugqUKNre6l6rkTv57KNbYFNaPiYzxQkXdevWRCIiMZJvoMtVpIG1yshGEcyVbAvvmwvAczfY8HtPaXELwFa1EywCujbl4UIo4HakCywYLm4MslP7pXU8py8X6a99RMmpcuv3wjs6Q7rBeQZUNr5ihCn4KYWPKDdvhLXemupo4zm0kHiJsnXMRmyPyGZOtIcQ6CWj87YmJSZK8eosWkH4epzVLJv9cFoQzRHXkTZhDEI97bGaW8ePZrzhfiCrCOl7FZZ0GRxR24zi5bL58KMWEnsICUnSLubtjcN7fjfdQPXLmOahBcgUy3hJiLi4KJ0oX2ofi8CGxthbwV5KLuWdoxwHGqUgptWoIYr93PNaHOtoEJzldjU2g8TlNgZlCPKj81my4L1EA5Mb0a63AngNvvAwidRdGnFuu35DAGP7wfe2uMlXpgiU80SYmW9ReggMN2TGdlMHtyOEbJ2PvqnYXCaXEtLsxPPnSBIYPNPYfgygEHtv6Ugt7fwAEFWkreVwalIhbdTltPc0xgB0e9p3TWVvyM0DUDVyms1RDUZzlgjXwVnyi2PtlyhzvYU",
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/S3ce8a1ff05124264b4c55be1596e24f5X.png"
+  },
+  {
+   "num": 212,
+   "id": "p1005011692444661",
+   "title": "Deexi Professional V519 OBD2 Scanner Diagnostic Tool Real-Time Code Reader Check Engine Li",
+   "titles": {
+    "en": "Deexi Professional V519 OBD2 Scanner Diagnostic Tool Real-Time Code",
+    "ro": "Scaner OBD2 Deexi Professional V519 Instrument de diagnosticare Cod în timp real",
+    "it": "Scanner diagnostico OBD2 Deexi Professional V519 con codice in tempo reale",
+    "de": "Deexi Professional V519 OBD2-Scanner Diagnosegerät Echtzeit-Code",
+    "fr": "Outil de diagnostic Deexi Professional V519 OBD2 Scanner Code en temps réel",
+    "es": "Escáner OBD2 Deexi Professional V519 Herramienta de diagnóstico Código en tiempo real"
+   },
+   "created": "2026-12-07",
+   "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4EvekJwSkrcqQE9vsWOPgrmzsYa6MMGKX1chFuGC7QmsSyYMrry32SMMBKlT2LOU1Ux4INnQyzsn2NJGabKIKKP8dzc2ukaTpSWomTxg2P3C9BfySDmnVY9x7aPxlVBjlGElrDsfn4RhnOiNOIfqnMGkp8Cx3rThIMyaSDVNkXoNKYIRrKqy4z4Te6vyvPRZFmo4QoMuQwuc3PnqJWBeG134YNPTMebdsB4lUkGnYGByaC1j5TosPWBi17WfBElYUrsHkh5nQ4O4SxbaF7AgUC9OEHKgVFuqNMLUQnfrXYGEWp3xxZLaDKOxTObF0MYM9uNQy0myzCDL9i7NKcLgi6kahTDhBQWFiBjTNMS5kJJ7llfiC0SoueQwSPuTS9PYQO28ABF1eq5mZAoFWQf6y63LvJvVEnYog3yOzb2ag47zB8O3nAMKMR4axkerc1KXsx8DE93QHJfvkqrXbxNG3qNaWOxFFmDYNQCTc2ja17O6IZ7xcMdow3nok0xLD4JX19ljSePM3U9ntFpiRDzOmsThvmxLr0yIMUKdRdCnf6yEkG7KtG461tSLbIcwq74v573bEbxf0oS5f36VLJK2dTlB0D80UQq3SSYNWQ6kGO9M6nmPmkVvhvH9JtvmOchQt1H2ZEOhgWqVTewAQ13dXWxytgcw3IOHvsv2AAYCqXDhv4akdCnQTGUORa6riUy6buHfgywCRDzfuu",
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/S67bc84adf3434870999273d7fc45248fz.jpg"
+  },
+  {
+   "num": 211,
+   "id": "p1005006685523112",
+   "title": "SucceBuy Max 4800W Wall Chaser Concrete Cutter Electric Laser Aiming Groove Slotting Machi",
+   "titles": {
+    "en": "SucceBuy Max 4800W Wall Chaser Concrete Cutter Electric Laser Aiming",
+    "ro": "SucceBuy Max 4800W Căutător de pereți Tăietor de beton cu laser electric",
+    "it": "SucceBuy Max 4800W Taglierina per calcestruzzo con mirino laser elettrico",
+    "de": "SucceBuy Max 4800W Wandfräser Betonschneider Elektro Laser Zielerfassung",
+    "fr": "SucceBuy Chasseur Murale Max 4800W Couteau à Béton Laser Électrique Visée",
+    "es": "Cortador láser eléctrico SucceBuy Max 4800W Wall Chaser"
+   },
+   "created": "2026-12-07",
+   "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4ku31oCBG6CjbODW5lIGaKppYdQZjnLX4xqfaYxd8AjcAueV5V3cRKbAI2YNxGLylyvQtQdbvslmoF97WZfG2XONqO7LpluBUmU2TRIWSytE4q7wwiAflouxWls1nkdhTAxnE4sKD6IZ1xzmuetNlgmyuwr6GqEYqT8zO9EYL5tUR4pHd7GkesX9miEmiwfrpvMhkMLRdKajUO3dkeM1uJnmL8zmbE0javOvVKa3gT1SryYyiVYcwxj8SBuGqceOFNKf5t1Lb6L6tuqzxA2DnYBoMBxIXVqBkrMDjYY4ZQKzZXAmQQJ6PZmhBVf3b1nU7KGCJdni0q5TWGZOjaAadgWUQZNHw3GwPsvMGEuFOZy9biJ7bVFULzveeZqCLsg6B1HuNt7xeisoZYQkpfJuQHhdYC8i5UOMt8gdvI4odLrIoJTDRAQNFWW4dPAn4WlUqKIrROssCnB0yZvUwvZ8wLtv3L0eusidVT2vVomlcNlBbhg6jANEYY6orlZShdbBlKIbhIprDBpU90SSBY8rcYoIVCcKs0lrV8ok9RNMIPWMK2rFWkGx8LaukW523pNq0CSG6ZfecnSfwnnKJ3IZ8R3krXhRteMtdTPdp3JQUjfFbBSAcVmHgBEDqVX9PEhPXch3KJlPJX4cE9ig8bft31YO1WtMYlP4cHrwVFaB0YUzx3gCSRML1pSyoA4uxdVydtO9rRCGWbsN01",
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sad6bb922d3d04f81bba544f4937e2af0K.jpg"
+  },
+  {
+   "num": 210,
+   "id": "p1005005605470645",
+   "title": "Plug and Play Car DVR for Audi a3 8v 8p a4 b8 b9 a5 a6 c7 a7 a8 Dash Cam Camera for Audi q",
+   "titles": {
+    "en": "Plug and Play Car DVR for Audi a3 8v 8p a4 b8 b9 a5 a6 c7 a7 a8 Dash",
+    "ro": "DVR auto Plug and Play pentru Audi a3 8v 8p a4 b8 b9 a5 a6 c7 a7 a8 Dash",
+    "it": "DVR per auto Plug and Play per Audi a3 8v 8p a4 b8 b9 a5 a6 c7 a7 a8 Dash",
+    "de": "Plug-and-Play-Auto-DVR für Audi A3 8V 8P A4 B8 B9 A5 A6 C7 A7 A8 Armaturenbrett",
+    "fr": "DVR de voiture Plug and Play pour Audi A3 8V 8P, A4 B8 B9, A5, A6 C7, A7, A8 Dash",
+    "es": "DVR para coche Plug and Play para Audi A3 8V 8P, A4 B8 B9, A5, A6 C7, A7, A8, salpicadero"
+   },
+   "created": "2026-12-07",
+   "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4mrOEzj6BYhMWlCQZNgQdSggZceZFqHMTSYtGH1CzabLnHOZ9H5qbtuFOK7PDJHaGqKa3H0W8S7QXcJ37VEsPoKMsoAzl2N0bMXRC2jAd8vH5wwYDemCkghdg1plAmImmGxoyiO8kTWnVZ35sExIxEdcBVSPiHJsrBVVJY4q2hK4Kk3FYIRYDNIatDIVcvUVEIPx7wK3harns8qglIOfRbP2IpyklPr1WlQsYtLTyzB69yPGYv13q16w3babKlgrdPakAHoUhyOpActEoT3zqGcggzRZ7R8A9QZVi3KFjYt1iYCp82uz9f3wAuOWqkJSEYeNYCd2d2vZ5nR4G8WnJbA1UwpfeuQzJuVNWAoqSi9ogPJTeHMseNsXIa8gtJ5f53aaQthp1YYzb8MjzlaZhblfcAktFPQ3HnbOHyd7JTaOUI68qm62fkhWIZS0V0Q44ty92j7EudCcOGnIkDhaZPpCF3OpxkL4nR5krnHSDcsHQFyIir6HPnK5qmTtE40rO1kpJKNLDKqeWdmfdBUFsx9njPPC1r3xeAokaoQ4m9myzg2vZoYeMdqTNYOoJaN9w2vyaUGxDM51GvbKKW3IHXyp4HdW2dygqhVfD829F5TfLp3H0BlxmYXQe5Bdei5n6OjrG0YGCkVG1n7KLRf4owUgDyDVO7P5ZQStUILYNU84KmbFOYpEsVPk4gQrrm28zpKIMGNTTrQBjf",
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/S718ed82c7f8a4078a803d938a2873a46c.jpg"
+  },
+  {
+   "num": 209,
+   "id": "p1005010109682211",
+   "title": "HOMEFISH 2-in-1 Cordless Window Vacuum Cleaner 3500mAh Rechargeable Squeegee with Microfib",
+   "titles": {
+    "en": "HOMEFISH 2-in-1 Cordless Window Vacuum Cleaner 3500mAh Rechargeable",
+    "ro": "Aspirator fără fir 2 în 1 pentru geamuri HOMEFISH, 3500 mAh, reîncărcabil",
+    "it": "HOMEFISH Lavavetri elettrico senza fili 2 in 1 3500 mAh ricaricabile",
+    "de": "HOMEFISH 2-in-1 Akku-Fenstersauger 3500 mAh Wiederaufladbar",
+    "fr": "Aspirateur de vitres sans fil 2-en-1 HOMEFISH 3 500 mAh rechargeable",
+    "es": "Limpiacristales inalámbrico 2 en 1 HOMEFISH con batería recargable de 3500 mAh"
+   },
+   "created": "2026-12-06",
+   "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4FEUW5Jt4Fjs54RjrV8eMuQ1y2JvA14nZhhU6o2p4qFzmCPteWjeRFJPYiI3sAQw54u7m8R1MX1BSJ201FfeLLPngZO6eiiAQMnEVZJNQNuhQE4iYrj9HLssGDNv8FSDXwhGOwp216MmxzgeRur6D0y9TcDIdPAh5N9qf6phIxQh1L0qJENiLQa3BKziF5tsbreDPYB6gfrAgz8aimKTSw9NhBZ9AwTN5CgJ1yzRj7ifMwLPUFrD2sm54WKFYLtiMJ76KVRg2Sd740XVaHjggTfAhoRMdEmNSHJ27Not19yP1CG8mL1ZB0Y8Nb1b2EpAYBdEMPK4yCWYYSvCS0CkJDscIm2K1KkXE9CMiYOs9vruvdfPY1KHpfqtw6jSN6SHdPwoCOQWtYcfNpPifaxTVSEzLiUYGtdmRCvECwb6XKexlJR9qIgvw9nK8gAkOTAv5fENRTPmMCEFsD7CC5l3zuVMRH7teFt4YnH0wJpNbkuEhK7U3QwU4fs48yqC2koJ1h8FwMi2e38T2HjJQSq4mRC8WbOjqKKwmqKlJmpR3JwmelOxvhu1Uz3D4QVebz9DoZlW1vOiTe6neosLLO2FStGVZgis98ZlnmdR3NqKhYJkXV5ZU8OFN73fDZ21frXkBX5VoG5B2dEQEBpPGFlkEZ64norV1A4rzVS54khJiRsaZcp9xVzdE0NwAxRtRLJV7N8Nn1lhzigmCf",
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/Scb5b53da33954ed9af91923bb07310caP.jpeg"
+  },
+  {
+   "num": 208,
+   "id": "p1005011559655491",
+   "title": "2026NEW Auto Water Spray Window Cleaning Robot, 5600Pa Strong Suction Smart Window Washer,",
+   "titles": {
+    "en": "2026NEW Auto Water Spray Window Cleaning Robot",
+    "ro": "2026 NOU Robot de curățare a geamurilor cu pulverizare automată a apei",
+    "it": "2026NUOVO Robot per la pulizia delle finestre con spruzzatura automatica dell'acqua",
+    "de": "2026 NEUER Fensterreinigungsroboter mit automatischem Wasserspray",
+    "fr": "2026 NOUVEAU Robot nettoyeur de vitres à pulvérisation d’eau automatique",
+    "es": "2026NUEVO Robot limpiacristales automático con pulverizador de agua"
+   },
+   "created": "2026-12-06",
+   "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4ERa02LgllHIvRiH3vYqEDbrApoDKrX8ecH67V1GMvCbsgxjmJccuU0Sf93A5XQwdmdDBRYc8uOwMlytB7Tose5Sjyy1gtC0zggzcSNN5r4n8h0oTH6MZ3E1gL1hM7Sa09ukjsg9CKimlhkjgFH96HMJ8mtQT9DcD2SBIdMAjFr50tUVlTExvbTnSkbKrhOMIomsO8lvwxDe6Hrwia6dbE9u2m92UL4Q8xfEZk3DkwlEvuOJlJ7KnS23IC1WDBpJdcm1BLxmr2QVPwqhxj4HGiXpo2oIA2xjUZ7yYVYFMsRvX3mb39lS5JvDdwVDDPYrBiV8eUoQ6JbO8N280V2X4FYzNUrHoCULm2yFBXtmkwxUkQAy97AzWvdmIVFPqBGenZlWGtoTmacDj0bAsQ8ZT5Fyw56shB30eHd4CoSjw0Tkp4eQdJgDp9vbIvCvOzMaKWTIUGNOZVaEJTezGvIHNjfCL2DTA5SudMAf3ZjNZjLGkaymPQYE1HtoJ0MW1BhbKUibf7g715KsIChZPsRXYDHGiZcFiHJWwDfiGZXXv5zPjpwGNt3CJpzKOtUVxwx4Pv4lBliSYNAWN7VeNkNupe7hilmRYFsVAbVG532ezAqX7ofJOG42P0s8CQ88YSiNIjgqk6T0aVnMwoQbNoXsGQKI300fY2DSQ4jRu3ZUNZ1vHJO22gKUE9ALDV5TPX3oybBu1ahP5WWo12",
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/Aeb1daea61b5c49c29c31d0370abf60feZ.png"
+  },
+  {
+   "num": 207,
+   "id": "p1005006439179907",
+   "title": "Moexsiac Pure Sine Wave Solar Inverter 4000W 5000W 6000W Double EU Socket DC 12V 24V 48V T",
+   "titles": {
+    "en": "Moexsiac Pure Sine Wave Solar Inverter 4000W 5000W 6000W Double EU",
+    "ro": "Invertor solar Moexsiac cu undă sinusoidală pură 4000 W 5000 W 6000 W dublu UE",
+    "it": "Inverter solare Moexsiac ad onda sinusoidale pura 4000 W 5000 W 6000 W Doppio EU",
+    "de": "Moexsiac Solar-Wechselrichter mit reiner Sinuswelle 4.000 W 5.000 W 6.000 W Doppel-EU",
+    "fr": "Onduleur solaire à onde sinusoïdale pure Moexsiac 4 000 W 5 000 W 6 000 W Double UE",
+    "es": "Inversor solar Moexsiac de onda sinusoidal pura 4000 W 5000 W 6000 W doble UE"
+   },
+   "created": "2026-12-06",
+   "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4kwgWsONntoNay2mCyy5rD4hCMeiRNp8y5oCM9jpgwX4SxcvTOOXtZCOwlMPE5P5ly6PbHDzyZV4zaRp8W7byTNJ0cTq8IIpQknqsayGDKEhzLx0QMDZFNrrTwLUipOwZB2Fufw4wRXwAFlANqMxmhitJhKGUBQ7zPQ8Z9HTL1L26b2F7f33lnn1FWTKTNr9jOCm3DTURvEQ0vREfByZFyT0PbXEVNjIt6C82c4S9escZMUPCdq9pB4X4GYq4u6M3rmL6cImdg7Q3ss3bHRoV7gVXqS8movid4CQNQub5nDXNCe80knYnV4MusHwhNlYHBLkoflWsxuBUHoztayvQKNt50YC2CDK2DIhTZuasOZJpo06a7ows8aJBXCuP4Ek3jp0UssUFVHjcYXA6f6L3HEXr0eaGvbINm0xbd17R4M2vmYQtVZads4LY5vYa9lQYmWRSYcTBQnEx9nd2EamrZEIgDkBPRp4Vy55VTccMyRJy4b8iZSuPHFz7SX02h9NYhbVlBvYg3UTSvzhdVF6FXnXJrvHkztlfz7PAtf8yd2OyrVK0gTiHReLJrWDSApQedpfuaXjuyCGuANRb54taptDyv3dykJ9T14kL0prNjZlKKchmedUWequ88p4fgpGkLpoyHgmASm8XG57dYbpmfKU2BtDVYSI5xTWFu3cPhCIO2JQT2FUR7gXUFoTqndRQP9Ww2jkPmQ1Mx",
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/S68827cdfed6e43ea953fcc8475938aadd.jpg"
+  },
+  {
+   "num": 206,
+   "id": "p1005006860877406",
+   "title": "Freedconn R1 Pro Bluetooth Motorcycle Intercom Helmet Headset Group Speaker Headphone WiFi",
+   "titles": {
+    "en": "Freedconn R1 Pro Bluetooth Motorcycle Intercom Helmet Headset Group",
+    "ro": "Căști interfon pentru cască de motocicletă Freedconn R1 Pro Bluetooth, pentru grup",
+    "it": "Interfono per casco da moto Freedconn R1 Pro Bluetooth per gruppi",
+    "de": "Freedconn R1 Pro Bluetooth-Motorrad-Gegensprechanlage Helm-Headset Gruppe",
+    "fr": "Intercom Bluetooth Freedconn R1 Pro pour casque de moto, communication de groupe",
+    "es": "Intercomunicador Bluetooth para casco de moto Freedconn R1 Pro para grupos"
+   },
+   "created": "2026-12-06",
+   "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4oqUAibKxsnZ5qTDyD5xKQ28lpbvH7FxQVL7AIseyqq4XgTUHUmIr2FNRovkz3qxyO2YuYfYGmAQ0U9JD2avOQF7HBUbR2ulZfTNGdqCei5dEPidseCxRNA02J44Rw7AyWFhFm2UMsxgUGov3AVw376AZAWrWwUrO3PbBbL4hIntYdTl6iDsfAi8d3mkR5hGKaYKe6plNH7R34IKrqTKv7LqUYH94ve67gNkQpTIH4wU0TY9nOFpafmn3QTdGsRkTRpCnjjJScP1qEAI5iNuIDkDmnYh9gWTg3mLxzfY3KnUSW4H88EyA19ZTqpPlmRGtql5mxG556j5J3xY3kCi48f3guVhbNpYrmIkCxZYfurSY4sfOXDK9XFYLmvCAf4tnVBqkG91MZurSTYXYi37dvsKS2y7JUJNIzHPviksfklbpBWsASITucLVGqG4pSRfuuaBLvP0Y8enWgE6hIehahU4z6eS6iiCRT63qFNZswPFhQLu0fVoje0AC7lcVpy5qN9uZbJdHvfrhjBkpPSq0k8eaq10h5rwJDwmxM3k9oYnhKMiLXa5zGgxbBbNoo5LRLDOrhbiR7zFNAT0s2FGw74U1KQhAMAWuDcEbCzAp02Ebn8eMHu2M4aQeInvgfSVkP1Yu1WKDf1hhKlbDojUderTuirU1uMR6CabdtoCeNAtWI8KoUKRht4BggISw92FvDPAi2rDqoZW0v",
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sea0f1964912b4ad6a58d4016068600143.jpg"
+  },
+  {
+   "num": 205,
+   "id": "p1005012541074150",
+   "title": "4000W Power Inverter DC 12V to AC 220V 230V Converter 4 USB Ports EU Socket With LED Displ",
+   "titles": {
+    "en": "4000W Power Inverter DC 12V to AC 220V 230V Converter 4 USB Ports EU",
+    "ro": "Invertor de putere 4000 W CC 12 V la CA 220 V 230 V Convertor 4 porturi USB UE",
+    "it": "Inverter di potenza 4000W da 12V CC a 220V CA 230V Convertitore 4 porte USB UE",
+    "de": "4000 W Spannungswandler DC 12 V auf AC 220 V 230 V Konverter 4 USB-Anschlüsse EU",
+    "fr": "Onduleur 4 000 W Convertisseur CC 12 V vers CA 220 V 230 V 4 ports USB UE",
+    "es": "Inversor de corriente de 4000 W de CC 12 V a CA 220 V 230 V Convertidor 4 puertos USB UE"
+   },
+   "created": "2026-12-06",
+   "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4Evd7HDGivVZ3tZ5Njwcz5c9Eh7eqfNPO9tuFh21lTqgJz6LHAeEmnoWzAdQc6EWtCWcoSSONlapJtZfzUSZ3sZquwPFbzaHlUkoCLbtFvGWNWTaSTY4LDdg1vKs59Tlt2ixfygkU3R4yuCFxITMuGDXfQ2TXLKKvHq2xWgFZKBAn92qrMwXuiwNtPELh4FgA2xkVNVgHz9fxNXTaUfKqIkcAuGmLORBbLK8Ax3twYT2X39iZWtySvmwXmavt9vQBdEvC2bgDCqcuS5n5X1Htt4Zvb2UUqlp5DlmfXfuHTORHPmuHGdp1l9QkwG3SwEFD3XrAoXbdqvlc1oDQZmsFSCWpxLUps7Q4bxV750t3DcDdv9lNA9A6jdJ88u0YX6p5QVTQZPkE5cx6jN0nwSvOxkVPLzsNhs9Po2HoDFPzZuzrlnwjajtLOVtQpEealyOElryH6ThRklF1LebMi5IXalxn7QRiNr7kSM1SMkf4WyOlX6Wvamnaa9fQEhoQeLLghAThnFrg8svw424gNOf85y98F97WcIbkj5FCi22IYxQeI3wRaQq8o6H5frcPIDhFF0c2QWAFIT90FtSBr6iNsStvjzfAz6nXZxA9sclzHvZNZ9DLCtcluq6daUWxp3fAoct37Co3vywtbNcf2FdNxP0f2sryeigB4wUkvuyJVyr8FSsjj7jETKXiweKrpF5XbIjLp3TffYd9q",
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/A6164300d624d4411810c2b63887b0cd31.jpg"
+  },
+  {
+   "num": 204,
+   "id": "p1005013072054314",
+   "title": "Portable Handheld Steam Cleaner 2500W High Pressure 3Bar Hot Steam 105 ℃   Fast Heating 15",
+   "titles": {
+    "en": "Portable Handheld Steam Cleaner 2500W High Pressure 3Bar Hot Steam",
+    "ro": "Aparat portabil de curățat cu abur 2500 W, presiune ridicată 3 bari, abur fierbinte",
+    "it": "Pulitore a vapore portatile 2500W ad alta pressione 3 bar vapore caldo",
+    "de": "Tragbarer Handdampfreiniger 2500 W Hochdruck 3 bar Heißdampf",
+    "fr": "Nettoyeur vapeur portable 2 500 W haute pression 3 bars vapeur chaude",
+    "es": "Limpiador de vapor portátil de mano de 2500 W de alta presión y 3 bares de vapor caliente"
+   },
+   "created": "2026-12-06",
+   "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4k1E9vuE1ngwdI9WC0ZJLOtdzMbfOxxI5LuIAHLLkSpUgTrn1QQtSBObumWdhB6F3sM8o1mt8qtLzuq0Jk6SFyHGzeTTolkZXsvB0zvQ7UdSZeyc9vaRjddr3MKnyj649SEpblt6lfghEK0uv2LPouKNdLlcTnfHWyRK07nJtdXgPWFACryCpfVwSmAyoNdUR2opmfOE4Ia8jj16XMHiJcNp8D7fZ0DvVw95mBsnyoMksDMwsFVqFlirOKBJIrpb794zKRmJ53pNsKTPrDtQFg8K9iDRvTmlMlbPZkyhR1g2pZYcFwmexfpmWV8PfnNLnwyDLQJ7HXDieaHQxuwwHsUrkqvVHqysDm7Nke3L25uaTYZvyZTroufNrneNbPH1yJidNENjfZeZtznRskmjT2TcGvtrc3b8WPwck8lOi9zlAboVE3iiMkzttinrKEVUdXZRmnBWOQdnTA2WRB8X6F4vrTLZPRYyzPhxvSCUFjjUkYDHk8khukMngPumB9gw9O7pLBvhk4f290IfVtI6E8yqPQJcu8dlCLXFnEdj1QetgjK48BOpKZvqh8j0Eu9U1I1vylqettjJhgKKnZGmDfn3YY18LiauwiLt7gtUu6m6gQYD4WI1e8YflLY5DIOV4VPIyta55BNfmp2EypUWgPR2bSczYOdvef22kvm81iB5odDMwOhViJZ3PqXT5l6JkMReTiPwCgDQWy",
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sbc092ee636214db5910e5530587dba1ca.jpg"
+  },
+  {
+   "num": 203,
+   "id": "p1005012655766076",
+   "title": "SZUK New Super Powerful Car Vacuum Cleaner Mini Blower Handheld Cleaner with LED Light Por",
+   "titles": {
+    "en": "SZUK New Super Powerful Car Vacuum Cleaner Mini Blower Handheld",
+    "ro": "SZUK Aspirator auto nou super-puternic Mini Suflantă portabilă",
+    "it": "SZUK Nuovo aspirapolvere per auto super potente Mini soffiatore portatile",
+    "de": "SZUK Neuer superleistungsstarker Mini-Staubsauger für das Auto, tragbar",
+    "fr": "SZUK Nouvel aspirateur de voiture super puissant Mini souffleur portatif",
+    "es": "Nueva aspiradora de coche superpotente SZUK Mini soplador de mano"
+   },
+   "created": "2026-12-04",
+   "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4oEPdv3BCBKADxUHVhyJQDGe3R8GwtfV7OgZAc9xE53UQSx2hG23u5jQsOE3h05SCmcn8Lw46bsABorXsOycDktYZjkeg8bbcGpK3qV5ex6dPYGJ1mZiP7uIG5JtquQAgRXfO2KApRjxe8YPMd6CpC272xj4R5o5Ic4MIBDtavzT5lhZO3gTR6qCuWzEuukjhLG19eXnOdB3dxU3K7sMkvd7NeNvPxcsqLksdlfYzrgiMeUoT2tpGMqGdiaGEz8hMQcKHdzXZTgIeD3NGpMCNDvoHgr5CUkDmhYhXZAZVHPZ4lmEH4GCKVG4gQJ37QYgJgROlYePJq8XegzokhtgAhkQzxKfYjaN0x9c6OnKnvp5TT052mRabCaFlMwXmKpniG0IDUQMBoYU7eaHMdQYq1tMss4wmZHygjdJEhGmJjnTaI5zNadvp1mPBkqf3NYQMOPycTMOM0bXQunVqiObsJSAtAaouIzxOF48OG4dvSGmhuKVOpbRzT301jyRSc46VjdUI35YtvknVTK3OltZOsdhUCM8tJlMtDL4b5vNCO7XX6JG36bF0YE2R6BF91s2YA1wTjmVIQq3L2q8tCL4DBAHqfREBd4JANqTQYdvrSqtsZMPFVpb71OYTkIID0WebJhmPKSJjukyejfDlHkB01HP9Bkei73K2MgjcE1Ozy5V965djg5j2hYrq9BUVYimBkAT5TeV8yn77A",
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/A92612475277240b4a504f12fa317f07cT.png"
+  },
+  {
+   "num": 202,
+   "id": "p1005012374584202",
+   "title": "Laresar V12 Fast Charge 600W 65000PA Powerful Cordless Vacuum Cleaner 2H Fast Charging Rem",
+   "titles": {
+    "en": "Laresar V12 Fast Charge 600W 65000PA Powerful Cordless Vacuum Cleaner",
+    "ro": "Aspirator puternic fără fir Laresar V12 cu încărcare rapidă, 600 W, 65000 PA",
+    "it": "Laresar V12 Aspirapolvere potente senza fili con ricarica rapida da 600 W e 65000 PA",
+    "de": "Laresar V12 Schnellladefunktion 600 W 65.000 PA Leistungsstarker kabelloser Staubsauger",
+    "fr": "Aspirateur sans fil puissant Laresar V12 Fast Charge 600 W 65 000 PA",
+    "es": "Aspiradora inalámbrica potente Laresar V12 de carga rápida 600 W 65 000 PA"
+   },
+   "created": "2026-12-04",
+   "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4m76YDDDOkj68Rdq18nY5RyDFgFisostolRkB5PNlrSo9jnXLn1Zo1Lbj6QzUvchfoiJcQC7heZ5JepbmiJ4pBQD3bY5Rh0hYj3ST9BebG4XrGKR7o4lJJt52CqIwVBFwLm80xpPYAEnYL0L4coZVKo9KprTHdhiKNwPXGlcDIRY9UpEbj7Qd8vLUx3LuUsJcveU0QOqHrdLTsMrzMWAr8LSOUsQZvwnDcNOhcvk1Z08ip6OwHeeAbm3JcNykiRQWxYP5Ge33z8Ogm8xJkCFgYsmf57GajoUgfIwlbojz6vd7QtIqs6uT9CVPkbInnMoZKgoeWoFxlgCEKDdM3vWXeLywwZBd4SAPL9v8wmqGTniqzsRQnAXlIYYK3TrrjpdcZWqlHzGRSoTsIe2PJrcXTpPVKZZoCbo3lvkFphnrqT2TYudoSS6Ofh9Gq5B8CVCGgGIM90DgVo2yrB3o0pp99qLYxVYZoIu7KcFus0xoqzpMaYU0awLZ4uTiPC2HXxb5x953DI84atZABrfMfJ0A4nwWftperjZiAlEn3WnR5hJTlDt1FzXshTQ9cWnEOF4RHP8lD9iOi7t4mZPNwMI6qSytStPdMcCLn9wRZCdXkhmmgvqLNFHsfC3VWbglTlSmIvZRx4KAhA9yEYWubqybMIPjlgmYvqllD5o4bxWP4ROXnOdidh51lcpktBrX8c2BRtmIVjNYPUZ0h",
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sc31c21447922498ba0d02fef942ea77bA.jpg"
+  },
+  {
+   "num": 201,
+   "id": "p1005009522193567",
+   "title": "DDPAI 4K Dash Cam Z60 Pro HDR Support Front and Rear Interior Car Camera SONY STARVIS2 678",
+   "titles": {
+    "en": "DDPAI 4K Dash Cam Z60 Pro HDR Support Front and Rear Interior Car",
+    "ro": "Cameră auto DDPAI 4K Z60 Pro cu suport HDR pentru față și spate, interiorul mașinii",
+    "it": "Dash Cam DDPAI 4K Z60 Pro con supporto HDR per auto, anteriore e posteriore, interno",
+    "de": "DDPAI 4K-Dashcam Z60 Pro HDR-Unterstützung vorne und hinten Innenraum Auto",
+    "fr": "Caméra embarquée DDPAI 4K Z60 Pro HDR Prise en charge des caméras avant et arrière Intérieur de la voiture",
+    "es": "Dashcam DDPAI 4K Z60 Pro con HDR para el interior del coche, con cámara delantera y trasera"
+   },
+   "created": "2026-12-03",
+   "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4EycfYhmmkQKViH6Y5gzscjQVz3PKSYTwCd0TkTDV7VjxBTxEtldpHxp1gzIJOrRNBRJmSiXSVezTEKLgw03smvFttyPB1xr6Ho7dVEQEW0CvevidSnVOx9WGbIWNw1vpXaRIKvhmojqZMrJGyQuBFj374zzrUIZa4JhjqB95SRrbRskznBgtZP61luVilviM2WJSnKD03lst0eaDUY3RPg7BBPlRg3hcmSZWCAvKheRlLY1kFTOj3UoXN7mJ4hxlIBehAFpeBttrHu7lmsXKneDZKmTgOcj815AfEA9LOVEoM0ve7TorlN3VA8G0ne0weEC7IiqjdtLtcpwjSgIo2yQYF53nPZlIJxUH9r0hkvzlZrZGFRZY9wPnS2vioKkvZ0gvMtHDhkkxyPUltLvGEzA2smaiK4mqH3nA0X20XygDHAJZaICl0i92K7L2msurBTy7UXdfNupzwRMYXEB7hxdDftTHrWLZLxRrhV4MD66A4IvnfveJm8y8BmvGHceTX7dNfCuruNgsHJu2pbTqZGGsyGMxTKxIai7SfRega2hdIL1BAea9ENgCgtAo0iRwhgcQyV47qdwTa3g8MxZIYrn6HgFDipLN0bdhEtqx6CJ7EorxUq0bsWebH7PRiWM5K4QtT1wmplG0c17NJX0Y7AuIIRiedqOR1JUow2akwXwfnEibMfYb9dm6Id6WtKUzOg7Ogbv0ZS5SH",
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/Saa85c095e45f46aa9628c2866feb7376O.jpg"
+  },
+  {
+   "num": 200,
+   "id": "p1005007666458828",
+   "title": "FANAUE Motorcycle Mobile Phone Holder Extension Handlebar Hoop Ball Head Base Sports Camer",
+   "titles": {
+    "en": "FANAUE Motorcycle Mobile Phone Holder Extension Handlebar Hoop Ball",
+    "ro": "Suport FANAUE pentru telefon mobil pe motocicletă, cu extensie pentru ghidon, cu bilă",
+    "it": "FANAUE Supporto per cellulare da motocicletta con estensione per manubrio e sfera girevole",
+    "de": "FANAUE Motorrad-Handyhalterung Lenker-Verlängerung Kugelgelenk",
+    "fr": "FANAUE Support de téléphone portable pour moto Extension Guidon Anneau Rotule",
+    "es": "Soporte para teléfono móvil de motocicleta FANAUE con extensión para manillar y rótula"
+   },
+   "created": "2026-12-03",
+   "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4oBuwfGDUDoqiHAD4IQGCPcKszbNmvAQzJL7QKmq8F3h7bG5OOiNQjImI6YrC9ugVnY6LzYkALl19OSV17LqULsrIvYdRRVCJ9fK2mOxKvBwh38pgnXEnUkWwdqsbTcilDlG9oRUt0DQguo9wEN1XDYaehAPIdQ7OppHOT2lXrhg5UzfN4OCAgf9N9iVHMih25lHkfiyxgw7RuO4Vzp4vVCNhxUBBBPEmkSo1XjAlbQ4d0HbXZWsrV38iyDB2b6f31eHvTMy3OmZQhFefP5J65Y0wwkXW7jPQzxbePRslXLjpwsSBQyPVBmYaZ30sngwDqryTFCILXFpT0ak8NeGhuJpAL0DAvwEGYIF3lD28m3l77ktk3ELcY3j4b0ks4qfNcSrpnYRQSN4dKZ3V2xlVEe4ycRhuPR9Qn7R10YFIkm09en5Nz62UqmoZRzowhEoe79wgcWuJN6t8AumNjPmSdTlxDwJzddaRp4NjEw3vN5Cx59E1AFdR4UJqiG516lcilHCgyIp66Y6pPgu8iRReC6sJb4f03v16UF3PkVwJQRhHtfuOfhzTok1a404B4DNXVADOKbJc76CXLyx4RwS25XVrpjzhmXlzXSAU5kn3m7BAuuAn80rColRBx7Y4O49EurO3WwVBlqiwxmqFn0bnUKMHs56ayLHCcgh8XB29cZJlb8S9cGlMZFV0Vp3ildvq7A4EDWfNtFdFI",
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sea70536e95d24ae9b9d57bc156e3174dA.jpg"
+  },
+  {
+   "num": 199,
+   "id": "p1005011692827388",
+   "title": "750W Handheld Carpet Cleaner 15KPa Portable Spot Cleaner for Car Sofa Pet Hair Spray Sucti",
+   "titles": {
+    "en": "750W Handheld Carpet Cleaner 15KPa Portable Spot Cleaner for Car Sofa",
+    "ro": "Aparat portabil de curățat covoare 750 W 15 kPa Aparat portabil de curățat pete pentru mașină, canapea",
+    "it": "Pulitrice portatile per tappeti da 750 W 15 KPa Pulitrice portatile per macchie per auto e divani",
+    "de": "750 W Hand-Teppichreiniger 15 kPa Tragbarer Fleckenreiniger für Auto und Sofa",
+    "fr": "Nettoyeur de tapis portatif 750 W 15 kPa Nettoyeur de taches portatif pour voiture et canapé",
+    "es": "Limpiadora de alfombras portátil de 750 W y 15 kPa para manchas en coches y sofás"
+   },
+   "created": "2026-12-02",
+   "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4otDfsR2agcd7GIQScwwewb8f2JhW26rlIBq8Cd6FyOaT5rFf6tOqmSdtvp8GIPgY0aepU1rdHtjkKjYbP8d8CF4jELRfXcaXJ4FAdckxtSyVpgjTcHExZTpmsDXbgPgecpa5xdt8oSaImU2oEtqfCfxmba8nLGRCmV1GfJosnG7mvVYINcSWs8h9zhZvpJc9naU2nbCEkl45w14Yc3X62P1qHzqhDEEW2WaNGdJZW30qWGz4K2q20bSO9J7Y4dRfrb2WgP9M4qNYc0HrvFoHMFk1X5b87k9dDNShO6sQqhWYx85Be89x98Bru9I3cLXLCPnOeJCAhqvaNfOoj2ceeCYh4PcOjeozkPdMQxPqBIaNuLS1obf96G5fYxmwyByhbLc7QuZaBxgehR8Vmw5a86vGEOQpH4iWUvLp4Mxbx9adfIPasiEAocDPILGdp1Bm4egovdEs7bAHcBAFaZRnThSqys9XmGLlzlj4xTShRKJeHYiAelMnZYp6D2PWhp25v7FV5MyKZusOwMtR7M8j9UTgmK30YWEM8GEAKZ86hokJ1SCdQgPLdL1tEMP7E3BTr9eAMlkHyNP2OVzMbHFdHNgxUgXsbVVmqrr6EuueKmc3Tzg03sGICeqST2BeXWwAQ0FkCoSZr7rhaLV5v0s8cVoPsJkJGlHeLZCzeZhiDAeMQkvAaGaWZ5YGj544VxaFlnjyRvVLayuTW",
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sf5aa6d98b34148dc9d51cda967142349M.jpg"
+  },
+  {
+   "num": 198,
+   "id": "p1005012536263548",
+   "title": "Window Cleaning Robot ABIR WD8, Dual Water Spray,Laser Sensor,High Vacuum Suction,Smart Ho",
+   "titles": {
+    "en": "Window Cleaning Robot ABIR WD8",
+    "ro": "Robot de curățare a ferestrelor ABIR WD8",
+    "it": "Robot lava-vetri ABIR WD8",
+    "de": "Fensterreinigungsroboter ABIR WD8",
+    "fr": "Robot nettoyeur de vitres ABIR WD8",
+    "es": "Robot limpiacristales ABIR WD8"
+   },
+   "created": "2026-12-02",
+   "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4okDVDphBGWBJthyysHSjXCkxsUnanRTSTtmbX2kw64bznhQPy3X2AOSjZLOPc1gkYWV2TyhYOOatK3DqsemHTwjZW3i2hSHJY6aFCpZ7VnUdhp8u3X4epp2DOkhHuHqJkhdFyP2IpkJd3THG2ywOK3BPhMXwMc2iohWtmbmyFDK87MSRnFalLfv8hxg9CHXrMgv6bWRkUD0sMRKRUnvJC359dw2VwdzPouAe4M31KdYxEvB5eAVoibAlTkrjwcaDQ97pqxfTaChPLbEoQrfGaXfBJX5Go4NPmfrDCIjAG13KR1smBmLyrYWrsNSNtHI2cMVbipaQr2nJh4m2hjgqdtSnzhROXnyFHWQ64UtUpmACY2iYz8dbHisZNPWjiVuycjsPySW47Z4hl4DfyF1yYZazHCqHJPbJ4aN2dVBm1OWW5aK5Jk2NdzxW2xEo2vvlinko6LR0fC0WVpkDjmydZLvoFFB2FC050OFL3YrvlabSm4rqFRYcmhlpQ3tECkpV4mLtdu7wo6Ki6z4Tq7yARTbbD40NI8Cn0pn9wL8RnC2QPAHMf62s2ITLXYw9NtHLlmVVNR9SkL9REVLQzavu71nvd0lpIGCRwMgYpu3S0UxLU6VA7PdPE7fTGBngrWG7Td0THCNErnBpg13hcW3GepoVki0L5xH29JhixTueYjwf4fpNW8RuH0Oly8AxhLFinn1c4uIJY1zHQ",
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/S2edcdf6111e0496f975c519e2097f7f41.jpg"
+  },
+  {
+   "num": 197,
+   "id": "p1005012692919177",
+   "title": "450W High Power Wet Vacuum Cleaner with 15000Pa Strong Suction, Dry-Wet Mop Vacuum, 1.2L C",
+   "titles": {
+    "en": "450W High Power Wet Vacuum Cleaner with 15000Pa Strong Suction",
+    "ro": "Aspirator de mare putere pentru murdărie umedă, 450 W, cu putere mare de aspirare de 15.000 Pa",
+    "it": "Aspirapolvere per liquidi ad alta potenza da 450 W con forte aspirazione da 15.000 Pa",
+    "de": "450 W Hochleistungs-Nassstaubsauger mit 15.000 Pa starker Saugleistung",
+    "fr": "Aspirateur eau et poussière haute puissance 450 W avec une forte aspiration de 15 000 Pa",
+    "es": "Aspiradora para líquidos de alta potencia (450 W) con gran capacidad de succión (15 000 Pa)"
+   },
+   "created": "2026-11-30",
+   "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4E9iKjnUVX7CJHRH1dKEaYFBNufl4QSTkNxzpKvnuOt95FhdIrfLA6VrJd9eo3Yx0cUftuGapnXjTW299NelFT42jVvzv3UjG6HgplqE0ijL2lvcsj8U5pRVHN381rCRVlPfsM91AXOQeXHAslgaEUza3Pz4fdL6pRBrR9pvAtkSfVqG9ZJQBEbl2XQ2m8QVLdWTJvJ4hMksiD31yVLaFaTPwtMq2uI4DifqwonBKr6Q1IqmvKrCNvHFZ0HoPl1IBlpUKorBi2iehS6UiRx75Az1HVF4MVJ626HKkT6jaeeKLKd2bWoAMRPJClOzmx3qSL9hUJf2xl32ANyvuosKrn2oFZuQJV9QpMdi7CqTTIC8RlKpTMuDtBZheQ71FPsO3WQZ06fdVSnLMMdqHoJZcMYGSoDOVI7Lve3gmuGY7VyosoCweLXMtIaeh6Iek7WpzrSIccpTzn8gvrvGAbrMXF0GKf2dkWL8gp8B3sEnhfLUoGhK1eZg8QpCL6kYIVGMBkD8pR214CpkDbyfxbjWMbdISDOWhXx5j1cX4trKb9kMzkwc5YxJFlCkdGurrqCUSq0SzXO8VtWMpFprFMpwVWXy3YzPf7oZgvlEUguStA00YbsRbg6wyE3NskK24qFV2EcyxrKkl6GKeHQ34LqPCcc3DXkwCLUR7r8oVcXq86CwmDPztVbYudXp7DCDNccRUgMtKXF5Ibo3NO",
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/Aa69ada2448b54baa98ce1e6445d10186T.jpg"
+  },
+  {
+   "num": 196,
+   "id": "p1005012689416364",
+   "title": "M9/Y9 NEW 80KPA 850W 80000PA Ultra-Strong Cordless Vacuum Cleaner 90 Min Long Runtime Remo",
+   "titles": {
+    "en": "M9/Y9 NEW 80KPA 850W 80000PA Ultra-Strong Cordless Vacuum Cleaner 90",
+    "ro": "M9/Y9 NOU 80KPA 850W 80000PA Aspirator fără fir ultra-puternic 90",
+    "it": "M9/Y9 NUOVO Aspirapolvere senza fili ultra potente 80KPA 850W 80000PA 90",
+    "de": "M9/Y9 NEU 80 KPA 850 W 80.000 PA Ultra-starker kabelloser Staubsauger 90",
+    "fr": "M9/Y9 NOUVEAU Aspirateur sans fil ultra-puissant 80 KPA 850 W 80 000 PA 90",
+    "es": "M9/Y9 NUEVO Aspirador inalámbrico ultrasilencioso de 80 kPa y 850 W 80 000 PA 90"
+   },
+   "created": "2026-11-30",
+   "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4k9o8EHmf3p6B4ZN5dMP7zhvT3Q9hNJSgQq5CMnxPdKrDaCYJE2oJc6LcSn1LRfZrYqzMDYwDZncIr5e4xnro4Qa0j6nuHfcJO6YzZMynVAtyxTjmF1pJ1JzimFqRvG1XfqkW2VDXmUwI03TqCYxS3WYBHGqo3fEE5XtNFViBGvNZ2qod7c2nXuK4qZGP64dgHQ74zaKZLsQhisNOBf0Xof8FWPeT9Qll3Tms5Yg2wHKdU9qptrls8btLk2QUNQXjgngOmuDa6ZIWG3e0VWjmmajDflaIbIYcYcrRkDVCdezBqXx9YwGMnOPt5k00jCe4I2BQprhBS8fQvZpVKpsrrDvOYsB0pNHHYpYqRaVvl43Z5ARIRMGHsKl4s3pyC5TfbRSFiWqkod6UIFCovjf5H0aaEtmgEB2p0DtXhcD8815qrFvA5qmuGjERxmLCgP1MEVufBq0kIPx0nYwVIJrrndy01HH9doohLlYMaDFpnkLDAaPnHpYprLMn1axiMMNkoe49WC1MiVwI1J1TgGffij3o3Rar5OWjCK1SyTFwu8BYcaS2es3RufrYmvIxZELZbSbqDKPYmFfq0N1SmJqF5WSoRUoFOFynrsBkWqhVv8GL3pYttSqmcn5E7u6hMq31SOzzmMfRYO8Mt2lMspQ6VSYvpLty43E92ukRFsZMbF80lJ1J9bPYBf2acahG8SZvBMKzznVeBMgg5",
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/S661cb1543bdd47d7a66b88caa62b2c464.jpg"
+  },
+  {
+   "num": 195,
+   "id": "p1005011812516252",
+   "title": "Podofo Handheld Steam Cleaner 2500W Pressurized Steamer with 1.2L Water Tank 6 Adjustable ",
+   "titles": {
+    "en": "Podofo Handheld Steam Cleaner 2500W Pressurized Steamer with 1.2L",
+    "ro": "Aparat de curățat cu abur portabil Podofo 2500W Aparat cu abur sub presiune cu 1,2 l",
+    "it": "Pulitore a vapore portatile Podofo 2500W Vaporizzatore pressurizzato con 1,2L",
+    "de": "Podofo Handdampfreiniger 2500 W Druckdampfreiniger mit 1,2 l",
+    "fr": "Nettoyeur vapeur portatif Podofo 2 500 W Vapeur sous pression avec réservoir de 1,2 L",
+    "es": "Limpiador de vapor portátil Podofo de 2500 W con vapor a presión y 1,2 l"
+   },
+   "created": "2026-11-30",
+   "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4os20KTit1RHrvYC3G64donUjKVpnpVxETiAHEFCxrQ3938QH6uk1EY12osTn5wJZ6lBM1Ldopu6CGPhuEQsPQf8SQ9BTYik49mjhVNungmxjxK0pc6RoeUIDTbruebOpvwUzSQbe7W89npUw8YG517HhXiVF6ivtpx6ppxRTLMezTo8Pkq6O6QgmzKlSlu6ZHIcc3rs3Ljtlms6QlrOvDYPcQSCqANteGzd8n58eSyMfUnQiYkxD0O5gnq7f7pTvgiJ811OriDPMo46g041uW1THjSKZCRc47MFcA1rNSJvugjHY0K4GruDjGq19sSXG6CkyXaXJKEHGk02zFms9exVCJh6l0IIVEcCS6bOEGwUwNgszqVNJWIovag7eS0uQmG3GXeRuVYseiA8en6w9OTf5EoZ9pLWKHFN5LT4NEUWTUmiBzUcPiCD5nhDcsi3LpXJoLKQzNma86XyWc6aiFvvYIWvgip6n19O0k7rMDqgz9P5Ppl8wrCoUMtnPDa0UZCkb6byhK2ND3qObsSTI2w0gnxlKVsdYPz4HW4VYcG7lN2OCQxGpJyN61SNxriuEBpc9S1uNaQXytwsoIWSDW5XAkgtMAXUzJYTYlaoEnRBMPDd9lHTmIukIZg1q8v9VmczQT2jvH9AE9i7JSHFwE7mHOjkVCLa6EVyV6Bg2qD2WycQDRi7flOKiq6d3dTK1lSp24Gz6OSw6y",
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sd10d1f110cc0415b9f217df040a79698o.jpg"
+  },
+  {
+   "num": 194,
+   "id": "p1005011822647999",
+   "title": "Workwear Style Outdoor Work Commuting Fishing Kitchen Anti Slip Waterproof Men's Flat Bott",
+   "titles": {
+    "en": "Workwear Style Outdoor Work Commuting Fishing Kitchen Anti Slip",
+    "ro": "Îmbrăcăminte de lucru Stil de lucru în aer liber Naveta Pescuit Bucătărie Anti-alunecare",
+    "it": "Workwear Style Outdoor Work Commuting Pesca Cucina Antiscivolo",
+    "de": "Arbeitskleidung Stil Outdoor Arbeit Pendeln Angeln Küche Anti-Rutsch",
+    "fr": "Style de vêtement de travail Travail en plein air Trajet domicile-travail Cuisine de pêche Antidérapant",
+    "es": "Ropa de trabajo estilo trabajo al aire libre desplazamientos pesca cocina antideslizante"
+   },
+   "created": "2026-11-29",
+   "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4EyPC1tVd5MAlhZB8nyTmifLj0E56h3kJReYSXHCW7DCQyMXOgbTYSncMAogzvViOpE21ulF6N1CtKzGoKeV5leYNkq6aCqCNioe1OGcLMmc6YWm4CNhtJVRwsejzRmHj4lov1wFxRsDDw5jh0FrBPH22gvOfMD07TtoAlb5VEFaeStwgianhvls59nfDXfRdYskNyTMqKdswXmTpynGL6jNWtJJgBwP0lScWqfr537yuujUGwZoRnRzuIfID3gc0CflyoFgEIuulYbwakZXbV94yoNaTWC3g9EhhnCCpsSre0euzEkOmjjsp9aoArSkrkwUkjLKO95HfCpP6a2HBdsfLV2jrVzyy1nJYJu0EeDf1YPZbtCcIo30HwLD0MYqilQvAmc43Y5hcKMLY2iORgFEynrgusSAQ0JihGniaLUbt0gNYwb3kvLetaNtb0l1IWvGPfV0xJ7dx61pkhFTyeyloXU6VXBmDNkV5HjcXQlcaC1CmELiyl31MnbdZk6YrFywYyW5P6mkMOGt9FVh7OXBfCLDPNn5HnPqAgxvoTA31UqxUeP31giaWjQIOQ9gSg5Ewfgk1G0zL69AdwRkxAcACKFSTwrhKvn2ygpCVjh4L2af4rDQqfDNDrlVFtoHvS0n3Asfgmr0IGLBmlMhTHijyv2ETaSNHA8cxxO8MVCNJXYuChsxCS0ItoPswg5O1WCIKDWUajb2VI",
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sbf26a957288443be8527e52128c96431K.jpg"
+  },
+  {
+   "num": 193,
+   "id": "p1005013040558312",
+   "title": "3pc Silicone Food Freezer Tray with Lid Soup Cubes - Soup,Sauce, Eftovers,Homemade Meal Pr",
+   "titles": {
+    "en": "3pc Silicone Food Freezer Tray with Lid Soup Cubes - Soup",
+    "ro": "3 tăvi din silicon pentru congelator, cu capac, pentru cuburi de supă - Supă",
+    "it": "Set di 3 vaschette in silicone per congelatore con coperchio per cubetti di zuppa - Zuppa",
+    "de": "3-teiliges Silikon-Einfrierfach mit Deckel für Suppenwürfel – Suppe",
+    "fr": "Lot de 3 bacs de congélation en silicone avec couvercle pour cubes de soupe – Soupe",
+    "es": "Juego de 3 bandejas de silicona para congelar alimentos con tapa para cubitos de sopa - Sopa"
+   },
+   "created": "2026-11-29",
+   "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4EH4EKX9PWTzgzBuggBwO35gYb9njLIiQYscSPN7jH1ZzzHXrKaV5wJ7s0v3kK2cawlkJfIUe9tRqStLA5kxiccd9PRH94vyimY7lf35PHHkTGCaH5tBumrksK9705BjIDO9qu3O0p8Q2FT0BN5zcFP8k1RfNYucDe9jYADkTEX8r3I350TJccgKG6ogBHDLV2OWPFntc0FqXASyxOXKwTQ1qxp9Cwvi2Wf3E8HFGqJ0KxM8E3FZDZMDxwHsQ64VAmaFjelfIjq28tEQXIWocIblTOGHCAkXBYwNoI2tM0W0JBVXArvIKCVDntNiJ1juRMvZqA7QurcLEETg6YhdYUWp1eLaIaqPSh5nPkbpPxTgBWqbQYYjDnP97Wd3nbMzdQcvqb2ySCWbNJ3wsKnxaV73TaNqyk4BpaJf4HcBMYPlIzjcik7lefVMD26CXXKJdoDECfS30r26mY0Otn39z3auLX6HNus4gqgMO5GWUTvAL1Fu1962IPfY6j91NukKrVdw9G0QC3DEpeKG4KONLsy8rp9eOFqNRKzj4OYzPDWGQsGxxJdG7mBC6XSkBBjp2NOJ78lZTvDG5txiWSkobcGQICrqIz4bnyzbzaYMTpstHMt5zCwTbW0dMT6MLRggijlGp0LgJ5hefMgdq7Dfnnhl7OJCwwhyEGDGAkNsLaNkqsCQbztp7pFEz3KjATaayOgjck1P6tVMwy",
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/S04ce3243e94e4534be4ce5d78fcca752h.jpg"
+  },
+  {
+   "num": 192,
+   "id": "p1005011824902003",
+   "title": "Automatic Chicken Coop Door Chicken House Door Light Sensor Farm Chicken Opener Pets Duck ",
+   "titles": {
+    "en": "Automatic Chicken Coop Door Chicken House Door Light Sensor Farm",
+    "ro": "Ușă automată pentru coteț de găini Ușă pentru coteț de găini cu senzor de lumină Fermă",
+    "it": "Porta automatica per pollaio Porta per pollaio Sensore di luce Fattoria",
+    "de": "Automatische Hühnerstalltür Tür für Hühnerstall Lichtsensor Bauernhof",
+    "fr": "Porte automatique pour poulailler Porte pour poulailler Capteur de lumière Ferme",
+    "es": "Puerta automática para gallinero Puerta para gallinero con sensor de luz Granja"
+   },
+   "created": "2026-11-29",
+   "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4mUupowOINXgbXsymMUKQRXqXpdUNNOKBpbXFvaIH4Wc1LpxOpHOauOIjPh87w0f1MhpFntK3RCTxnGylrg7EDGrfy0Jxa8sBA7tlWo9PVmwpOMGYQtnfhiPNqn5j4o4UxPgGgecpn3c4ZAdp8uj8gKcHvl7jPhnFSm6n5jXND8yv3dQKxM8YXW7uQQ6NuPZ7nMAD6AlrtP2Smi8KA4bSSUlZ8Aqb3jpDhUqyM5mNFV62XeNfg2mdzkuFmesQXSIINIXRHIhBwUtqkXFKuZicRAlpFTljDcEoDSZDO9qUcRGum3IiDw1Sn7Yptk2JOjBFVHFWmCSVDXWaHi4pHJPmQmtpguRCjxLjBDvRF3lJyn4aYOQqShiqzZW8FwbQdwYFO7V4WbatRRnitLTahBYARMGeh59jO22iWGbshpqyx3BFLHusGwdOS5GKtBNQzqRpNmP3kB4YlHM7yHfPoCKsBzFNd5KcTKSJJZaAA6RkHAXwHrO085FOOFVZAyWMtTX4wABRHpKDlMsgCUUa0pFQh3wSWTLkK7FSZwv40s34cUqtOc8EfAz2as9HgzdjxG5nYlsOLYKfy0fTVEddONH6YsItH3jCbgGP0Sbhy3FwVpay4wJ2rymIDfRuMx7iv5v6NfYUnAIg7ljqEIvneqcuhmRKvZWv6Kma8XS1Azw93s1JZnifP5JvL6v4FUhvsAWJnmtyVCHK1sCvm",
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/S90c5ec54b447447996f1026823923c885.jpg"
+  },
+  {
+   "num": 191,
+   "id": "p1005010172124146",
+   "title": "Portable Carpet Cleaner 750W 15KPa Portable Spot Cleaner for Car Sofa Pet Hair, Spray Suct",
+   "titles": {
+    "en": "Portable Carpet Cleaner 750W 15KPa Portable Spot Cleaner for Car Sofa",
+    "ro": "Aparat portabil de curățat covoare 750 W 15 kPa Aparat portabil de curățat pete pentru mașină, canapea",
+    "it": "Pulitrice portatile per tappeti 750 W 15 KPa Pulitrice portatile per macchie per auto e divani",
+    "de": "Tragbarer Teppichreiniger 750 W 15 kPa Tragbarer Fleckenreiniger für Auto und Sofa",
+    "fr": "Nettoyeur de tapis portable 750 W 15 kPa Nettoyeur de taches portable pour voiture et canapé",
+    "es": "Limpiadora portátil de alfombras 750 W 15 kPa Limpiadora portátil de manchas para coche y sofá"
+   },
+   "created": "2026-11-26",
+   "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4EyGeKHgaCGkCwbf1V9GLNtHKS1MNkw3RsxR6t1s5xOPBQpBaGVsxdpOcVEeGmUqlmGPsO0s1vYWMyImFd1yxy4lTlyOkJTbJ7nn9WFnqYHNeuQV4VqfEStmk9KvR3NEfYc2DJyEBPquDfTkkTJ3Vw2YFO2djFtkya2PCLaJbGPnoIYfr6AOWCYhZA2KwQJdYQatY9mXx3ErBaLpg0Tz2xN5UJQuoBv9kjqnmGa9M4g47TrPON11i3reg1EJ7DXI8lTz7GT3WwvPrFwJZXs5NMKkVn0myIhGOjQGEyPuQBvbt427APqf5JCfrdq4oTOVlqLYtsW5G5AWmXpREeixFgTkXgoTbZm4nBZ4OwQPzseNpaO8sSoc80Pmn1VsvHWuGFqGfY9mWJSnW9DIJOnVBIEVcM1YrKV1ttGl8jbIwm1Fg49WNJ2ZkllZJZNP1z82oFQQnzHBslbTMl6gzvqJ1Kf4mQ7oR5gl1kXqdrdxYsA2meiXbOuCDLdSZoFzejnlu4Q18zXQgYedu1ALiABSAtfT5z8Phu4FZ8KMyCPT4mqVsUBh8l5t6W5BLfwo1eWnijfuWWrourPYz7LJRTcnBuV90DrVT1ZUSnva6LcL4k1J24KDC4oCtvVlDx185bWJEUcOg0pc2EkhMRvyC8qIN1ouAIaWWEcOxXcM3EedLMGc4BwFYD8kek037bS98HwUULE7GOseMHKPtq",
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/Ab332cc6164ba417ea7c4c3d305d8f04aA.jpg"
+  },
+  {
+   "num": 190,
+   "id": "p1005011810877265",
+   "title": "70mai M310 Plus 2K Dash Cam 1440P 143° FOV Night Vision Smart Voice Control 24H Parking Gu",
+   "titles": {
+    "en": "70mai M310 Plus 2K Dash Cam 1440P 143° FOV Night Vision Smart Voice",
+    "ro": "70mai M310 Plus Cameră de bord 2K 1440P 143° FOV Night Vision Smart Voice",
+    "it": "70mai M310 Plus 2K Dash Cam 1440P 143° FOV Visione Notturna Smart Voice",
+    "de": "70mai M310 Plus 2K Dashcam 1440P 143° Sichtfeld Nachtsicht Smart Voice",
+    "fr": "Caméra embarquée 70mai M310 Plus 2K : résolution 1440p, champ de vision de 143°, vision nocturne, commande vocale intelligente.",
+    "es": "70mai M310 Plus 2K Dash Cam 1440P 143° FOV Visión Nocturna Voz Inteligente"
+   },
+   "created": "2026-11-26",
+   "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4Fc2FAayvxJXJzfsw6NldqcBD4KMo4pSoL13u4B5T2PbK0il2QhmotsXx2bCptjvwnGpiW9qvXs1EoXeZTmXbGjxe2FljBCAjqSQmEqyktKNpEL7Dhj4biDxme1ZgFpNDczRAR5XYz2QBtiKLXF7qjygpn9rVMa4OQOK7HMplosFAZNCs6HkXQ3Zzms2rVoSzOAq0QNpbQZGZnHesgAHH0YrUQmTsEzANfekU0CqQeezVkYPCEnOKjIxcskNxGLfmG2jaJoZZTPShuzcbbWMj6nXbq1D8tkA1gkrwYSjiNHCgEx1Xay90Qm7wWZlJ2eEX7GO6ZFt0VVQd2LdgDtqPNtQV492NATv9yFNwZbXY8w24bA7ebn5X6flKyf27wFhGbaqdHPeUTcIK0hY2Y7klx0FleU0Jk7vEINCxWxVsfPT1wkvcEAG3QT5Wl4hCarRtHewxUyBBwf6YyAIc0zDl0KVo4bwMgdaVxeyzxmmwGZLKU0RGmbK8uDDpYzieMlIMdIhIlSXkFKUQQnswPwwKYpMAGBaB3qfQrnzVcplu8VKZ6eCB8WYQDKtksb53ew1uK12tcqzTZEo50PYQq4jYtk4AmYOGaJnpkdQFM9dl71Fdq27iMgdbVaNEpiWJ1O8kSmMFtDVUkshWqx3Xu39AZ2AjpjCni2A2oycL79KVLuxQkBDGkvPZjYLqOorThOkDgdLZ9Tv9TdTmC",
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/S96e799044fbb473db0b100c66d80f395O.jpg"
+  },
+  {
+   "num": 189,
+   "id": "p1005010763999410",
+   "title": "2026 Wireless CarPlay Adapter 2-in-1 Wired to Wireless Dongle for Apple & Android Phone Pl",
+   "titles": {
+    "en": "2026 Wireless CarPlay Adapter 2-in-1 Wired to Wireless Dongle for",
+    "ro": "Adaptor CarPlay wireless 2026 2-în-1 Dongle cu fir la wireless pentru",
+    "it": "2026 Adattatore CarPlay wireless 2 in 1 da cablato a wireless per",
+    "de": "2026 Kabelloser CarPlay-Adapter 2-in-1 Kabelgebundener zu kabelloser Dongle für",
+    "fr": "Adaptateur CarPlay sans fil 2026 2-en-1 Dongle filaire vers sans fil pour",
+    "es": "Adaptador CarPlay inalámbrico 2026 2 en 1 Dongle de cable a inalámbrico para"
+   },
+   "created": "2026-11-26",
+   "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4okwHDjjIRB5ikquIprazvZq2Re2tKiJh6pp0qafMLeZ1Bbxf9JCXZxq14SmPxJmKOMYNQNyzYBxrTkTifEyWVBEZE7ltFF9sBue0CUmQ9ERaewi3SwndriiMc96AxgSMGRgVjAJTjzgSLcWWhbTlNOHfJoB5sEPFcW4f9D9vkOa2T3wtodesW9JEAzhuKP5BknaTwkqEgvGkzGBKkPMADuPGKNfl2Thd0W3nnbgAp5eIlIkrG2xePPq4qs5kuH2IuV9d3IqQGwz4QSoCBvd6jyk8gnHIgdtPYYDKgnJoBBj5rWBEfnkC6MCzXpBbGLuXOhKKrmLhcbbddRNZLVG6DDAkDJXs7XsdgKF9xScQQFgx6FvX5lSBxbUuoQ2rqLBK2wW9FvPUxigSXlTDMiVZECFra7ZwDxTJG0EaOVmMAizCWJtg4djN7nhNarE1a1THlobQbF8FrBs2R92bzP6jUTbc5pNooc36a2zCsYMvuL2LV4Q9rFS85mpdOrUqcgLeZCIqWsZTfONwUt9SzfKSoGUkWPAWeYadsrLsnewZSt1x9Ip6gEQbNxoTZQkbomh3IkJi4F0S8PTGWqOkAENZ2s4uesq4OOammIxU0rB5bIQK5WYWfoVri1MLIxNerFkvqHBW2eYKelIn9zjL1UHTmFpnrrdhvslbcXbHM02DqvpUs5vHA9ObmzEk5VnVQeWXRajQUJpCTbnt6",
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/S195608e6909849968e6d93619fe9d106x.jpg"
+  },
+  {
+   "num": 188,
+   "id": "p1005012471340417",
+   "title": "5600PA Ultra Thin Window Cleaning Robot Remote Control Automatic Household Electric Glass ",
+   "titles": {
+    "en": "5600PA Ultra Thin Window Cleaning Robot Remote Control Automatic",
+    "ro": "Robot de curățare a ferestrelor ultra-subțire 5600 PA cu telecomandă automat",
+    "it": "Robot per la pulizia delle finestre ultra sottile 5600PA con telecomando automatico",
+    "de": "Ultraflacher Fensterreinigungsroboter mit 5600 Pa und Fernbedienung, automatisch",
+    "fr": "Robot nettoyeur de vitres ultra-mince 5 600 Pa avec télécommande automatique",
+    "es": "Robot limpiacristales ultrafino de 5600 Pa con control remoto automático"
+   },
+   "created": "2026-11-23",
+   "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4ExDg0yHcPS2ZArorORC2YunhwZC8Y6ys2BWvRa4auqfuCv0f8lyinQ9fGQf0mKeb8W7C7g5knYTH9C2ZgSADylW02LvwwkE6fr2gZzHWazsnKA4fha5VnWQpVn2M64V4dLzNRGLzmqB12XQwJd212uHLaQ4GMjsQvHNtS9PHUvfKmvJiA3IvocwTb2bwsQU9lKEyykRYWO67OVoDaTTDlWJ6rI5gopx3ajKOlRWcyXwVjHzvznsq8VeT9BiOal9L0LSMrBhQI4G3B0MoFADVjpwglsl9bOmhhKwRLxwjzx6UXEPhiR70wdDzhwvi9LkWJOvDPUmJBWTcUVPBNYmy0Wfc6MxajGQHMh4MsB4C577WZcjIvSukkKTfn10bhNW0GbBHuUnQYDx96Gxvv85xLwSU57BAyefInyWuFLyRE6ihoKJqCBth99s8AkwCWeQzwVJ0urvdr4UsKgSk8LZnUb7atVGCiAfnZ4p6n85zfHfEaeDg4ATsXry0lrILjeGql03ypdssiUhDogkC7VfzhUyBXnaOjcz42sv7h4vXdwYps3o0Cg69Y7EoPU1gYIwHfdH72BLtKRnb5gXHqebaPZDHRhKDWlfHc5tOxJFFF3ZYmVkVi0HqATrtEybIjDSypB1NxTaw7Za2Gc5dmwzzcUGqbXLbZQNOGxLVIgXYYTmpQ9CxrXM6Wot1D8MgMTqvSn3blaCgTgd6g",
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/S231526d065b84c5bb62d10a5a49d1343V.jpg"
+  },
+  {
+   "num": 187,
+   "id": "p1005012471408075",
+   "title": "Erabros EV2 450W Cordless Vacuum Cleaner, 55Kpa Powerful Suction Vertical Vacuum, LED Disp",
+   "titles": {
+    "en": "Erabros EV2 450W Cordless Vacuum Cleaner",
+    "ro": "Aspirator fără fir Erabros EV2 450 W",
+    "it": "Aspirapolvere senza fili Erabros EV2 450W",
+    "de": "Erabros EV2 450 W Akku-Staubsauger",
+    "fr": "Aspirateur sans fil Erabros EV2 450 W",
+    "es": "Aspiradora inalámbrica Erabros EV2 450 W"
+   },
+   "created": "2026-11-23",
+   "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4kWmySriULaDzmkjIHC76leehmuTcsLi0Q40njh8hSGKUHF6kIjdL2AoK3osM697xODwURKaXhZU4sTNRvOS0jpNV3ZQ5VvAaUlOcBZFB6FdqN8DWAcDwvuVAugS6PrZ9at6GWcHNrFJWmVnteojHkjUDJV2hfpNtCiEoUtaAiaXOQWiksiUnMe8T4ZyzVTJUDQoIwGRzWiCJnzy57fTXNMNIugQQmUUfFS4RIiM3f1ZNOGp76axAhIG4pifQWiqFiGM8SUQwyZfWswUZDi60eqkWRMKbfucE6FHhxfzskzWm5UYsWKYDX4r2n4dHnP4nh8WiNE5KCpDFbHYU9cyH4KcgsGgNPiPFHcikj5ir9JYirHd9v2c3SMrMzOD0WLeQQwAOVc5dK6VE0nRWaRoDEP6yikXIaBXhTWTQR1n7qyCOxoCmGZZ5hdOQDIxQBGlCNvQcUbstycmAJjzOK4uyF4y6lyBrz90p17aXJAhPribvF2KDDJ4wzA2P6bvCorlg4LcGQdnBDmzhKrf2pbX5JaJhvOKuUetDmJC6ljk7Q0vq4zAVmFfli8lFjh01ZZHfY4dVtH2BM7wxPB0caXAyPFvjnEWEXRC2Htiyt4TWLHwhVSK2kuGC3x2QMJ0fjgdpEF6Vd7kIeMw8bNSLAZLsmQ4nRWOJ2guJ50O3wwaNdvwdaxKb7iazul3y4nZ19095FtIs9M3ItPZog",
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/S7f2a50e14c5c4b3990058b7f250c36300.jpg"
+  },
+  {
+   "num": 186,
+   "id": "p1005011941464155",
+   "title": "4000W Power Converter Power Inverter DC 12V To AC 220V 230V Transformer With 4 USB EU Char",
+   "titles": {
+    "en": "4000W Power Converter Power Inverter DC 12V To AC 220V 230V",
+    "ro": "Convertor de putere 4000 W Invertor de putere CC 12 V la CA 220 V 230 V",
+    "it": "Convertitore di potenza da 4000 W Inverter di potenza da 12 V CC a 220 V CA 230 V",
+    "de": "4000 W Spannungswandler Wechselrichter DC 12 V auf AC 220 V/230 V",
+    "fr": "Convertisseur de puissance 4 000 W Onduleur CC 12 V vers CA 220 V 230 V",
+    "es": "Convertidor de corriente de 4000 W Inversor de corriente de 12 V CC a 220 V/230 V CA"
+   },
+   "created": "2026-11-23",
+   "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4kY2BI3vlZc7KRPBSpFSWKkm9sqO6Eb5tXPeHFyroUNCw67bwIoGDkplGfC0inwD1eDStrfStNGscaEl6S5f3yQaYLWM3EgCFLpTNXBqnhL1ojpKHuHxWArMJ5IipueHCtXZOmxRZvdPVbeE0H15VfF7tSQTNivYDfKVQHlkErhhi8aQWImxRD1HoyCU2DXuPzr9Z8NjfPASDF09zhja8ifHxWlw9jsA1MMbxQsDjAHUWNMQBbj0TSr0WUfCzhlX96kBY0Ge9TA6cP8p8LZcDgDwzhStKwhnYjZhvGgSf56SKNwzvssIkz7Guv3xEfLweqfAYajEnOSsD4h8bA9FZnlgTd2NDSiAlUj6IQe27vfpznhQaYpkPHBQqbbwXutaDeATxf1vvvQQjLhfqfK7UiQGt09dop3yQk2cAmAd9XTBlM5LqO5FUKcT4mt1FRYLCZqyWIJ85Wi6woIuxIbcQDAv8WFGTRm4OG3SOujIdVQ614Rf7a4RrtF3hp8C0FriLUOAk83U4hM0DAq5xHztZnYrInEu17H113T6Cit1iR9ZwbgJgCLtOCXtM8yAk5ir3DqTKtxxC3AuQ426fytqG5w5AmeIN671KuvDzoFgcoTLvHJ1dqaf2jxKhSh7RkJiY6AggZbUHdHZNuc3WwnZl2owsUCJVJgpmZaRQC2xzbtBqH6mm0Ro4tvh3arV6aUqVuMnZhM8qFCIfI",
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/A8290c1cd2b034f5099387e30566f82b6E.jpg"
+  },
+  {
+   "num": 185,
+   "id": "p1005006641990725",
+   "title": "New MIJIA Handheld Garment Steamer 2 Iron Home Electric Steam Cleaner Portable Foldable Mi",
+   "titles": {
+    "en": "New MIJIA Handheld Garment Steamer 2 Iron Home Electric Steam Cleaner",
+    "ro": "Noul aparat de călcat cu abur portabil MIJIA 2 Aparat de curățat electric cu abur pentru uz casnic",
+    "it": "Nuovo ferro da stiro a vapore portatile MIJIA 2 Pulitore a vapore elettrico per la casa",
+    "de": "Neuer MIJIA Hand-Kleidungsdämpfer 2 Bügeleisen Elektrischer Dampfreiniger für den Haushalt",
+    "fr": "Nouveau défroisseur vapeur portatif MIJIA 2 Fer à repasser Nettoyeur vapeur électrique domestique",
+    "es": "Nueva plancha vertical de mano MIJIA 2 Limpiadora eléctrica de vapor para el hogar"
+   },
+   "created": "2026-11-21",
+   "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4k7WuFhIe9lAcsyahv27l4BQ9A8geV7XRNZcGJ0GtdiLckubYsbKQFS6od8HgT0YLmBY3wK9YGXlZfDyGGIoG6lSvEL2qR6u16TolFXHbvuFc79GuxqVcaEsMGFgVt6Ff7vZoqkC2mUXGCACH5gZ1Qd4jVKAWf4rmY0Qd3SFpxsWkcGzeFqq1hA8YcUtYoeHepUpUMZuBWTogSGBBCfaJMeZD3o2lOWwktqWKE3qHWC4jChaXpen5ONHlHxhoJXG4N0OoMg8mO1t2aW7GyzfZqKmhj7BcBa7jNB7lF92HPFP75pZ98NfIWtU70HxVtR5Fc2vNa31rgVjwk0Ys4yK6Q4Gtai1lFDT7JbsC1WEXmMPETQlYHLGffyTl8m47oGA5aiVZfaUbBwPxUoPhJiX9tZ6zfEIy1yJm4mc35RAdppx6pweLxat6YZLbeZMhflYWpN9fyfUgU0aO2AqgeJHEoDBfZUoiHInznQXo4hHuUwKESB6BqlQRPSf9NBdnOOK5no7Yj8To6UY9wSFfGSTiA8MuojacVDJuWKMacsZrgjpigOP2H4YyGQ3l0ruh0Us503qlduoV1DPPNlZjxC3GRNHIpWzpPjQEnY1ziz0ee9RTYa6g4PD75aNMEjJGHa6sU06jsOu4K6XBvy6wkuFaFenqRl1W9gSMMPnCRmpixQylx1S3U6t7U3oT5BoOFvgQ7UT550sSkBoqZ",
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/Se6c5d9fd0ad14e888a47ffc6209e7135a.jpg"
+  },
+  {
+   "num": 184,
+   "id": "p1005007097042501",
+   "title": "Dash Cam W/ IR Night Vision Loop Recording & 2\" IPS Screen 1080P 3 Camera ， DVR recorder, ",
+   "titles": {
+    "en": "Dash Cam W/ IR Night Vision Loop Recording & 2\" IPS Screen 1080P 3",
+    "ro": "Cameră auto cu vedere pe timp de noapte cu infraroșu, înregistrare în buclă și ecran IPS de 2\" 1080P 3",
+    "it": "Dash Cam con visione notturna a infrarossi, registrazione in loop e schermo IPS da 2\" 1080P 3",
+    "de": "Dashcam mit IR-Nachtsicht, Loop-Aufnahme und 2-Zoll-IPS-Bildschirm, 1080p 3",
+    "fr": "Caméra embarquée avec vision nocturne infrarouge, enregistrement en boucle et écran IPS 2 po 1080P 3",
+    "es": "Cámara de salpicadero con visión nocturna por infrarrojos, grabación en bucle y pantalla IPS de 2 pulgadas 1080P 3"
+   },
+   "created": "2026-11-21",
+   "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4mqmFl0bLJasOljr9fjRcUvpB9ombTzHbfpxDyWoyyJBDplq5CLFRtlz62oKS5L9gWJ8RpQXtBP8EJX5xg0IonvawXEnowS2binkE6rKRdQfZgE5ZarPjilJAn2m6ghGhFq97pNqEvyhRPVyi91iTE3H1hPi7bet95KVjKptwZcHe9zr4AbFCr6BM0AD3ezsz4slVyIa9swNjMdyhjYIo9VHYXqRX1cIeitqrHBHcSXLt9R30ZFiO1gsAHJPHyo4b7G1Qs62f2pWgBGtjNtDE4AVTDD255B3tSDm7TPP01hNztDXxvB1jVKPxcffF1baeXvlQ939FmPMLsel21VX6cgVVXPdvShXO8NMl3IhM0VwWOgOBDhywl1WXoOmk15mbVWq7OCZ8tITT6kIhYfI3E1QKOo2DWThKGXEHTah2huHvexHtKuOH2ibsFLU8WR4SrxOFUgJWqwKz0VBNweD4b3dCvAl5mPTHg7QH1uK56lWCGacEGOrza5AWoLYUiGvNynEZjnlh9MULmSo7cogVoqR5KBHq3jxcGhGilEP4fy0A7Ovc5zdMLGyyYi1qf80ClX91bFunbtmTQDYn0ceYyqjACTlHDMF0ZuwV4AB1ZvYQmQVSofW19d6Qn27OsF2GNd2pZfgHlVGH2kpxnGf1gHHcI1fYVhErP8a5yIohMiVkgSggGw5nwiAofV1OMAe9wqUsxl80mC2oc",
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/S0e0009f3417048408a5dea6d7309f102T.jpg"
+  },
+  {
+   "num": 183,
+   "id": "p1005008563413122",
+   "title": "For Tesla Model Y Juniper Trunk Organizer Side Storage Box Boot Organizer Flocked TPE Mat ",
+   "titles": {
+    "en": "For Tesla Model Y Juniper Trunk Organizer Side Storage Box Boot",
+    "ro": "Pentru Tesla Model Y Juniper Organizator portbagaj Cutie de depozitare laterală Portbagaj",
+    "it": "Organizer per bagagliaio con vano portaoggetti laterale per Tesla Model Y Juniper",
+    "de": "Seitenablagefach für den Kofferraum des Tesla Model Y Juniper",
+    "fr": "Organisateur de coffre pour Tesla Model Y Juniper Boîte de rangement latérale Coffre",
+    "es": "Caja de almacenamiento lateral para el maletero del Tesla Model Y Juniper"
+   },
+   "created": "2026-11-20",
+   "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4EQvR8fiN64sgpliUacANt2t6FglLa58mzHFkCjExSZlpsjIUEFjE6hYXedFGoryO8EtiQ4rE0sUIyVbOTlV1xfk3veeN48EzuZX6jDha2cva7T0e2PSVfxGYBtyYMS4nkpNzayu1Mcn06Zic61k0v99ozwZW9ytNnhQlb5Fm1snfu7dXcg0EepH4uhtdVK5NpLb0liGKrvCuWkpFA7OdE5jecN8Dlw1SwkMoDuXs8do9ezZQ5HSzbptcgpOkh33F8orIpLFU4WO3rnkqOVta0iuwNX3SEXjb74p3NqXCboyvjoqHMC8qrTjfCdO744L0d3y1oP2jmCY8kb8KcHtuvZO3nVYoIHfuRqbHjkat73THOwkCYinGssPVWdE70O68wV8wH66lMwPe67f8bJqOGoKZ5fmPn52cxZewLmiEtYco0wAj2m3IEQAoEUt5hwMvuvdQmgBcHtDImWFKNe4CsvVGuHBeN3fxNku3TNYcDGjMLp7FGXhZoKIWyy6lvLZwJNm990YsT95P9dtV1acit4fnIafSPdOo1YJRiwacgQMTN4dFbrrnSe0IEMypQgCZTBL1hVhyr0g4Hrxj7Kvc9sqz5Xgf7u1ieUXwgtUoIm9INhEgGBtlqsYjpPCstGd7Z5FhKvmNwF427M7GKh3YLlqbOcq3I6qLfSwkXbRbS9Iy9L2symjbfeeFEwrC9jnQUNVZR84q15wXT",
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/S7147364ee2844813aa5540f86a2c0d63j.jpg"
+  },
+  {
+   "num": 182,
+   "id": "p1005005685261013",
+   "title": "HiBREW G5 48mm Conical Burr Electric Coffee Grinder Compact Portable Coffee Bean Mill Kitc",
+   "titles": {
+    "en": "HiBREW G5 48mm Conical Burr Electric Coffee Grinder Compact Portable",
+    "ro": "Râșniță electrică de cafea HiBREW G5 48 mm cu discuri conice, compactă, portabilă",
+    "it": "Macinacaffè elettrico compatto e portatile HiBREW G5 con macine coniche da 48 mm",
+    "de": "HiBREW G5 48 mm Kegelmahlwerk Elektrische Kaffeemühle Kompakt Tragbar",
+    "fr": "Moulin à café électrique compact et portable HiBREW G5 à meules coniques de 48 mm",
+    "es": "Molinillo de café eléctrico compacto y portátil HiBREW G5 con muelas cónicas de 48 mm"
+   },
+   "created": "2026-11-20",
+   "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4k0ZzYKBWM7AFeMEkME2WLqhXC8lj1iRBu0IePl292YpqaF5WmmpV6didXbY3piwolXltiLirxm8oBD0uX5hUeXNSjMBq1TBMFnuEFGh6ZdMdSgFVVlaR2sNGeiGuVIqOE7wUQ1C1orW83iXG9WOR899DDfIrjbHYrTqwdh8a7214s1R0q79QJ8cSlcbHCSNsLxc9RvlCBzrM8LQyyibu3DnrLuvbwOGC2TiViJqnwRN74hyOTyln73s23qAzWqFmyngmfyzBJIjRnL5zYD4SHlNKg9OIwzoTUu4eF9NXRgHma2NPFIFFWkVXNuvyKSWVU4E2QOIdbMQxe65vxmW3MVlmBSHjIQ8rpmJiXgXLiesjCEu6i9mszcTiHsfwP4Q6BCeSLLfK1RzqbBAMJEjcElJJcsbz2cgvPRWYfE9LfjaIVtTkPlzn1O3kAC4gPf9xMJE9K4kqCr7mUWS6QpwOIAGKIi5hHShXfvECv7vfXlWMq3TjPiZxr3t5fOpfxeV4ItYlrk4ZPtdHeONZolFjZD5o3rKXiGWj428tJ7GIfIBV59ZBZmw00XnsVjsWZiYHt3hyVA8RyZVuVyzg2Z5wbdRPkokwRdZZfTalRj41JEMeFD1CxrNPzKpYJzq1JqD8ynFjgdjkAwdBMtvhWvZ7DsrBw9qKtFTuEQR60bWk4eqAnR2GYAP6TwTvZzTlBteiJOLNVNPtVfVjh",
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/A107958c1fb794582bb78a6f04cb68399G.jpg"
+  },
+  {
+   "num": 181,
+   "id": "p1005011643938292",
+   "title": "2026 2in1 CarPlay/Android Auto Adapter Wired to Wireless Dongle for Apple & Android Plug a",
+   "titles": {
+    "en": "2026 2in1 CarPlay/Android Auto Adapter Wired to Wireless Dongle for",
+    "ro": "Adaptor CarPlay/Android Auto 2 în 1 2026 cu cablu la dongle wireless pentru",
+    "it": "Adattatore 2 in 1 CarPlay/Android Auto 2026 da cablato a wireless Dongle per",
+    "de": "2026 2-in-1-Adapter für CarPlay/Android Auto – Dongle für die Umwandlung von kabelgebundener auf kabellose Verbindung für",
+    "fr": "Adaptateur CarPlay/Android Auto 2-en-1 2026 Dongle filaire vers sans fil pour",
+    "es": "Adaptador 2 en 1 CarPlay/Android Auto con dongle de conexión por cable a inalámbrica para"
+   },
+   "created": "2026-11-20",
+   "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4otCw5mrPDtq5M3OMI5ec3815GUZ5ZgLuUmpuEBDgVltwSPHHBIqc06VN1AN6QfHstlXeM3EmCSmnu13Czgze82tmT4mqEFHN9iEkoT1G4Fy7wOKHYRQONXu1zzjaNrwMIvvaP50wwhHcKfVozPzHipSKVbu3QYcrZSxAxI0n9DrYTveSLjwfoXmeiCECZGS9JTeJiZgwHCxUUe6Vi8uIVjQDzPykx9N4K8adfvAQ80Ft52CI5J9KAB4d7x43jSnpFiwndxav5yuoQVNN2Q585mnJdywAgz10Po03l0DjUEzTpb2doLgyjSDnflw57MlyWeLE3Z41nJBsXA3ZlOjvb70Xq0MwXaEm1CCMpJ6ykxxyX4YHDf3BcmA439SRgtFj50wr1qneZ2jIDU5WDUnlqVerBmp1R4YmlhacCbb1CRHpkB4zwd3UwrxVTvzTgqspMSBHB8PMJBG6zGfKwQQnSyihDDrlmeQT3G24qi1p9W3zoWtfKTN1PUy2UesfgPepjLCPhxoSp38nt9RseHfJ6xnIBlyNSZA2oxJ275Zwh1Op94gzLwDXGp1L3Fz1O1vEdPNxNoUMAKimnAiJymXU5nIOq8cUYSZMQjwqz3Eg3sKw9NcoRUrSimn8YZqcU2UXQCRjJP9O2E2o33PKeXoXoorhuAbIg8Tovqp804rWloQmGAGZj7sTaONG5KxiRcw69rCrTdJFCW4rw",
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sda6e651bdfbc4819a2d35c85fce6b500q.jpg"
+  },
+  {
+   "num": 180,
+   "id": "p1005012914172329",
+   "title": "UWANT D500 Wet Dry Vacuum Cleaner 17000Pa Suction 180°Lay-Flat Cordless Mop AI Self-Cleani",
+   "titles": {
+    "en": "UWANT D500 Wet Dry Vacuum Cleaner 17000Pa Suction 180°Lay-Flat",
+    "ro": "Aspirator uscat-umed UWANT D500, putere de aspirare 17000 Pa, poziție de depozitare plată la 180°",
+    "it": "Aspirapolvere per solidi e liquidi UWANT D500 con aspirazione da 17.000 Pa e inclinazione a 180°",
+    "de": "UWANT D500 Nass-Trocken-Staubsauger 17.000 Pa Saugleistung 180°-Flachlage",
+    "fr": "Aspirateur eau et poussière UWANT D500, aspiration 17 000 Pa, position allongée à 180°",
+    "es": "Aspiradora en seco y húmedo UWANT D500 con succión de 17 000 Pa y posición plana de 180°"
+   },
+   "created": "2026-11-19",
+   "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4mnGNkRjrLxkkDiWBAKNUseAfhmLgSg1C8gqIVwZTkFocEfSGgL6ZPjltePdhk69w35a3tsftVDW5yUQvtPSbQ7s23QgGOFfCqMd8ronk9n77FoQgkFoxodDjeYwRpmXArC1te4MF0xFbG0d7CrL9ltRy8wZwmVphtkZ6VDxv7D03GjfQQlUNGHmIerkRqxDcc6Iov1wZecMIRXGMRFVUtN0zir1PwyrCDcV6bdlcnCpbMMXmLnrkoqYws7fgNdw34R78tqYSmoqza0YIuanaTEPkgv8SXIr5IFa6FOs1w7FUYbx66hdMQmFO1VdYWIObpyEYx86u8N9MMCqaprKD9rQ6mUp4W5jLZdGc789bzGM6Pucx2YH3Qoc9xCb9nzFzVuU3ZluSjdvKSMmwkPDT0FjQMWXejkUxZzYH1dxwoWM2EseBIrmwG8dAraJ6iYzq8UMCQHpQvnLt8biCL8x4xmSyOgjvhbqEqIHEHhkE6AtzwHpGVA2VPN3Pbsrleo4wXKbnGRjJeKRRUiOBIXjKVhBwrbuK4X4o80nDJ94zOn1673cbB3qQZPhdWeuwDeERPHIUAgUkmXZFm74zFYuK4vS8TqIETUv1nXfBpcu1DZ4Lg5gP9nDM3HzyR5PnKLfDJf9g9PdIAIG26TSoob8O2o9PE6f1Zi9YWUXPBWEcqrvnDWVx1PwRnmNfovFtlimqxHLVYYfCVHXid",
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/S7fad0a59b2924fe5a73639500986f65b4.png"
+  },
+  {
+   "num": 179,
+   "id": "p1005010171800902",
+   "title": "Cotiar 650W 60kPa Vertical Vacuum Cleaner Handheld Home Appliance Cordless Vacuum Cleaner ",
+   "titles": {
+    "en": "Cotiar 650W 60kPa Vertical Vacuum Cleaner Handheld Home Appliance",
+    "ro": "Aspirator vertical Cotiar 650 W 60 kPa Aparat electrocasnic portabil",
+    "it": "Aspirapolvere verticale portatile Cotiar 650W 60kPa Elettrodomestico per la casa",
+    "de": "Cotiar 650 W 60 kPa Vertikaler Staubsauger Handgerät Haushaltsgerät",
+    "fr": "Aspirateur vertical portatif Cotiar 650 W 60 kPa Appareil électroménager",
+    "es": "Aspiradora vertical de mano Cotiar 650 W 60 kPa Electrodoméstico para el hogar"
+   },
+   "created": "2026-11-19",
+   "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4kjTW0CUl7pSe8o2caBdRtCtavMoGdgmLDmvytvDvwsXp1ICNYAjvmtQyZAaX4eAgkNxR6p1f0GkK4X8so9BdG3p9vqNzIedD7ZssYsgt0p7r8I0cVxbHYLvCU2YNqsWEKnND6cW4EEkiVIcn2BPtHcm19U4L5uUPmIo2fhQIYVAPHr2zUfRM1BTkU0mwdPTBAA631biDaRLxIsFbP8vqRNmtpTmbk5shDqWuWMZUEdHh8tEU4Svc4K8JL9v0MHtKOipeDx2sb6JpfpCpCDixKaNyKpHTUHA5HTprC8gRhDdMFktWyx81PKiy668QIpJpizOqY0Igr6qccEHL2UdSCmtbOmdGo58ibauJSg6Cq5PXyIcqqG8atWEyi3OTAkiW6mQMOH82zqiz2QFOijkvBPIwTyQQKNqvqy32eQX11pDwK2hUunV8vreQqJ0StdGoj4gpq8AEgt3GYgGBMCwcEOvbt41IKJP1u01cDhvcigb0YLodX87JJZw2sgwdF0Gk3CwlY4AAhCg3PixfONZHg5iuZ4WmMnZ9eV3GsLA1E8IFbbSimYi9DEak0dkCseyTehUZsXXJZsUnQ0VA1BiMotBMteKtHhi3lXNiuVOvFYNkS6Mu2LtGHnCKcw4PCPLyszVVkSzejrtziRfWH8erKUKxZbVzI2bO7FaMPE6HGs0sFBEiXGwYuZSDOtbRXdHnstT7eeDHWffg1",
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sa06d612aae9b4904ab3c589539c528e2n.jpg"
+  },
+  {
+   "num": 178,
+   "id": "p1005007476907279",
+   "title": "ANCEL VD700 Professional OBD2 Scanner for VW for Audi for Seat for Skoda Oil EPB SAS TPMS ",
+   "titles": {
+    "en": "ANCEL VD700 Professional OBD2 Scanner for VW for Audi for Seat for",
+    "ro": "Scaner OBD2 profesional ANCEL VD700 pentru VW, pentru Audi, pentru Seat, pentru",
+    "it": "Scanner OBD2 professionale ANCEL VD700 per VW, Audi, Seat,",
+    "de": "ANCEL VD700 Professionelles OBD2-Diagnosegerät für VW, Audi, Seat,",
+    "fr": "Scanner OBD2 professionnel ANCEL VD700 pour VW, Audi, Seat",
+    "es": "Escáner OBD2 profesional ANCEL VD700 para VW, Audi y Seat para"
+   },
+   "created": "2026-11-18",
+   "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4okxgqciQHiRlAH9hKCnju0sn4xUj4fhrUqxMhl3YhibeDnykX7lSnJ4t0oQhppSOy7fB4tc1U5uggRAhKKgqKwvszDQ3bbgQ3YJX0CG1Pw8hH0fupQRevDOachM71GgsPHTWJp8bOo1XqApq12A9UmlAhtJL4BjjLmPQEr4TWKeYRaZiAbhJ2iKqeq25DqhonTpaIDszlz4aJvwdWGkrQaChz4cSonlO5WXZyL54fjLnuObxvlsUmhmdOZfqzCAV5WxYgZKIgfsWLYWEsf6aHhDiyUjRMDf3SrbXPB3xBrrAnJaPrwgkwPKa92ar0yE0Uup3beMHlSKZUSQDqDjlnFu8VPjJiWFtrcus14voPyUDMDPwdF6i2bnJdhLrcpRtllvgeM8yx1bXCsgV27rZ19JxhDCeT8eyjGhYffGGtYA2Z2OfLlkSLZEcjNfZGd09NCZpeeUasYTeY6mB5xnpyKMByTPYRy7HmnEfzYHFhuUvQgzOur8b0dMuGUiTIzU6eWrWSXKoNVKbt6sIbMtq6U0bnt6budWYkPsTmwFmzoS4z71lzcxTc1qP0CX5V3hZ1nF6MX8FdYJIpEEv9ef5JQrA8ZRUW8f5pFmdQ7ZDSzcsV0gQ7FR9TxaVz7J6Ru1CHlyGA7eWdKZGAz88A4JL2xMx7uCUpYUy6ildQTICbcq3C1uq5sgXk1SRIaQjX63rzwFtYEmI3iJFP",
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/S45def040096e435ebbe69c2140704bd19.png"
+  },
+  {
+   "num": 177,
+   "id": "p1005012743088445",
+   "title": "Window Cleaning Robot，Window Cleaning Robot, Ultra-Thin Cleaning Robot, Window Cleaning Ro",
+   "titles": {
+    "en": "Window Cleaning Robot，Window Cleaning Robot",
+    "ro": "Robot pentru curățarea geamurilor, Robot pentru curățarea geamurilor",
+    "it": "Robot lava-vetri, Robot lava-vetri",
+    "de": "Fensterreinigungsroboter, Fensterreinigungsroboter",
+    "fr": "Robot nettoyeur de vitres, robot nettoyeur de vitres",
+    "es": "Robot limpiacristales, robot limpiacristales"
+   },
+   "created": "2026-11-18",
+   "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4ocSEcnThtZFkaATP9fWCfsEOf2n9SoXSYWc4Xqq4n0C7Eqscs34AADR7t8iKDQ0qxoanYLhQXq8q4013wlMHPM1iRVeznKZu756oNDGexywLAC02xe91IeGT80wb5EQCDXmzshrvRt8v5Dtt7S5U6naDqst4xONkPTYtXmVLslZUr3ND9sSnHKbkAEAio0xp8ejwb2AB2Nwd5oUtQ5niPO1enJwBpnPIEFjiSr9sdfGGU71ABC3LrZSVOnzDmSwwZ7M8ytbZEEz42bh2CPma1QzHX6asCUyDgfeEhMQ9GU1TALGwGkY9qgGj01HnlfPSrLfTTJzOiczwzsDhKNpeQ4NiKfGaXqbwoTWEt7ErldXXPb6FectOnJBOvhuSZoWAQrkheSc2i6girswDLIgh1w4clXTNYNRpLEuPYJ4hokvlx5YuGazzrJoju4G7bVfLNd5I1vdBl16bVleBK18dCZnnOslj0T8Ljrst1tkAAK7j2c9d2UUxQHKjWNs9fP2UGG5pnK5eujnDN0Qhq58qwe5KKgvkN7afgqNUCJ20F8sJwlwVPMvGrLNnDDolkhUwZxktqR9DGxJN2joiQ8nz8iZO1mUuedBYapm6mtVoqXrrlskJ35yMKywsOz3QMIyCxsfn02caqr5e4L1EvweqAXKrNgT0ZVJcwCkGjIuENPOlQ8QQ0JT482Y87JjqEJtXvFJ2nI0S3bzxE",
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/S19c557a639294e14979375debcfef019j.jpg"
+  },
+  {
+   "num": 176,
+   "id": "p1005011812638007",
+   "title": "Fully Automatic Induction Smart Handheld Carpet Cleaner 750W 15KPa Portable Spot Cleaner f",
+   "titles": {
+    "en": "Fully Automatic Induction Smart Handheld Carpet Cleaner 750W 15KPa",
+    "ro": "Aspirator portabil inteligent complet automat cu inducție pentru covoare 750 W 15 KPa",
+    "it": "Pulitore per tappeti portatile intelligente a induzione completamente automatico 750 W 15 KPa",
+    "de": "Vollautomatischer, intelligenter Hand-Teppichreiniger mit Induktion 750 W 15 kPa",
+    "fr": "Nettoyeur de tapis portatif intelligent à induction entièrement automatique 750 W 15 kPa",
+    "es": "Limpiador de alfombras portátil inteligente de inducción totalmente automático 750 W 15 kPa"
+   },
+   "created": "2026-11-17",
+   "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4okQw3irI7ZUYGFo1jx0PQR1gfFB3HQ3ZR9D5cJXe3DyC9Yak2O6q9xylZnRGGo0VmCmDpy6EUE3NQ3pGGbnW7sx9Y43uplNSkR0qhtrhgRNKmLNwVjp6t75YTvwRTBEkamS1nru1kI6Ipwbwoj6vSXBoEB8VrHeydkBtz5nQWkD7l81u4X4W6kS0m9ng6bYvANdtvXxlDlogQIXbn5gWPI5RxBqQyUl3lQUFNiE28xyOrpfy9EjJ2CqwQDO7KUeMwuKevdVAwE1IifTSMlEN2v4mVdqW8mCIV8Kc4mwT9jeUqTtIzn6s3WCYF5dsG9vxnsGiJiXR7tDURnBRMjRJ5UQI8O61tqT69hRe7cuUtbKvceIUlPn8BkSEAaX86Wr16Ar553r8tEBYLCAOcM6tSaA6vBhIFtjkT9pCFweuO7UpNJ1RUzHmj1bosEzbbK4KKYGe7SbnREXBs5aRxfmOTHtmRDbX2EDuCtmvRI9MkwXt2u1iPbyg82Td8osjqStXqT6Zh0R3t0P9mOOSwvurniiabzT3aSI6OksVbIf46PnSf9oAds9olPQlqWnK6E66bNbNQPwQazg09Ebo1Tnv47mzeUZ6GCmCvJKaVYqlGa9mFR1raEt3DyiOyrMjEMNHVqzjv5Lf7M47AuWuXQB18A3iRTaRupu53tjSAMa30rsGMS8rTf6j4UPSfQyOhMZfYGymYh8Wwf4zB",
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/Ade9ddeaee92c4d2ab545a4a278fd8356b.jpg"
+  },
+  {
+   "num": 175,
+   "id": "p1005011941564020",
+   "title": "Podofo 2500W Portable Handheld Steam Cleaner 1.2L Water Tank 6 Adjustable Steam Gears 15S ",
+   "titles": {
+    "en": "Podofo 2500W Portable Handheld Steam Cleaner 1.2L Water Tank 6",
+    "ro": "Aparat de curățat cu abur portabil Podofo 2500 W, rezervor de apă de 1,2 l 6",
+    "it": "Pulitore a vapore portatile Podofo 2500W con serbatoio dell'acqua da 1,2 litri 6",
+    "de": "Podofo 2.500 W tragbarer Handdampfreiniger mit 1,2 l Wassertank 6",
+    "fr": "Nettoyeur vapeur portable Podofo 2 500 W avec réservoir d’eau de 1,2 L 6",
+    "es": "Limpiador de vapor portátil Podofo de 2500 W con depósito de agua de 1,2 l 6"
+   },
+   "created": "2026-11-17",
+   "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4mmY64lajqeRb3a56TPpUMDGmi4gLoHSJhZ0uqAq9XodQpoQtG8CJQdHO2AZIP2ZMX2IraRp3PJ5485SSzMrWcPhoXCbU2NH1NaZXlU94jThibWPw7lYhnBeDNJFkuRb6GJO1rsn667XnCgPP5BZe84KbkWrjwWNpJRer01tygVoaolXI9qNJ1PH174CZfWR6uFupNvFbhoCVE2Kr2pOBjrNgqVciLhSMGheWTIcF9EfUDL9lVXIr8leGonb9Tt31nkKk8OMR3WigvZZnFhsOTgUjx5BEvtFeZcwEhrGJKKv6n02LxXOHPztmmqevTZ04HtgHb3Rh9wmgs91tE4bHOb3EU0oLSPcqWhAoNIsUoRjAruh5NfT84g2xHe8y9TTThVMXVuxXJUmfzI0RzrweovlSJFJ8j3MxDpH3BT3T54RI9pXHxT3IZGFiT2FyBO10qB4I6kaD45n6Ygcf3wiBIJIg53Q6sblXMgUxcuBOvjyf8YQbcSOC18YP7og0bCKr80gOYK0Dlovtdyuqw9RECVKp3Z67D5OAjTMUJAiFuTtPd6mou3l9yzCjLrJ7H8EPz9infnX5pK2K27LJclZmoUx3I7aTG94x41WToTQBOrOlh9H9202nwiB2iBG4WNW0cBa4vMIOEsji4rPhV2l0Vg1SMyR8bRkhWbpQA46urU9JemQN62OFMHf9WPhR7540SgqjGbBd3egyu",
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/S6381db57af7f4f78b34013e3ede9b835o.jpg"
+  },
+  {
+   "num": 174,
+   "id": "p1005011559507555",
+   "title": "DDPAI N1 Dual Dash Cam 1296P UHD F1.8 Aperture WiFi NightVIS APP Control Parking Monitor C",
+   "titles": {
+    "en": "DDPAI N1 Dual Dash Cam 1296P UHD F1.8 Aperture WiFi NightVIS APP",
+    "ro": "Cameră auto duală DDPAI N1 1296P UHD Diafragmă F1.8 WiFi NightVIS APLICAȚIE",
+    "it": "Dash Cam DDPAI N1 Dual 1296P UHD Apertura F1.8 WiFi NightVIS APP",
+    "de": "DDPAI N1 Dual-Dashcam 1296P UHD F1.8 Blende WLAN Nachtsicht APP",
+    "fr": "Caméra embarquée double DDPAI N1 1296P UHD Ouverture F1.8 WiFi Vision nocturne APPLICATION",
+    "es": "Cámara de salpicadero doble DDPAI N1 1296P UHD Apertura F1.8 WiFi NightVIS APP"
+   },
+   "created": "2026-11-16",
+   "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4kv0H6qknFzglUSNZVn2fV8jrHFmPx7dapEmTuodqp8lV1Msv7xR8LNyuB4OTIaCXvZsAMOMMvA8lORlR6bl01HQvnADPIp8QOTccIBz5M3UYWYcJB7EMmpdHnGvFcNki3cQLbACTNGkSvFil9PoXftYUWRwKKYN04K64fhmvaEQvUtrZ8qgKxHhEQboqCfJY5r605Uj13wIdk7kJL4uD2RU9hT4ri6p7OCwVXm1XDVcrqXKLglp2S8qYEguCu5ZdaKsYm8aEDPbnCMvKj3I5nTaKY2yeQ4ZCzmReMRos6xFV9pxEP8QtCAWKHFooAKD4LeoJ6Pm17XvvIc8Fn5FdtoFWP5uarGyD0guaSSoT6fTloZtSwIUhH6Y7fvXe04hFTIiWVqwfT6DCaGVwjh0izMACJZmLDCrR16JTNKAExO7VxWPsZCqrlwTariHIFQfbathQHZOU7d57BViqfyRFvDKU8XGXIsquqkFGds7WpQtx18Ghfu9sTy5NANh26M3lKnvbJQUhFzV6g2gGEA4siQFVrDjs3CkwG52304uVkOPI560t33wpOpZRVoisbNhTEL9y5gVpxUD3sotHp9b0uInhShozU9HHIc3Bke2NaYAp6FHNYN7kYPN8eEPkTd5hhkgwnJ0FmqmlpsCsBlC1wmlLJfFJu7UXTBqs6TMg5lJc9f5NGmm2wHbP2A1GH7nP8VpEtkRpPhk0Y",
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/S44cd7ba113c94801b49e159f4c4cffb2D.jpg"
+  },
+  {
+   "num": 173,
+   "id": "p1005010157020393",
+   "title": "Mijia Car Vacuum Cleaner 21kPa Suction Type-C Charging 5-Stage Filtration 2400mAh Home Wir",
+   "titles": {
+    "en": "Mijia Car Vacuum Cleaner 21kPa Suction Type-C Charging 5-Stage",
+    "ro": "Aspirator auto Mijia cu putere de aspirare de 21 kPa, încărcare prin port Type-C, 5 trepte",
+    "it": "Aspirapolvere per auto Mijia 21 kPa Aspirazione Ricarica Type-C 5 fasi",
+    "de": "Mijia Staubsauger für das Auto mit 21 kPa Saugkraft, USB-C-Ladeanschluss und 5-stufiger Filterung",
+    "fr": "Aspirateur de voiture Mijia 21 kPa Aspiration Chargement Type-C 5 niveaux",
+    "es": "Aspiradora para coche Mijia con succión de 21 kPa, carga USB-C y 5 niveles"
+   },
+   "created": "2026-11-16",
+   "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4FlT6KLSoDAMpf2hTR1uvhfRKF0SiJ7i0wyQJDofByJfB91Tsf6o6N3kx7RZ66yJz9KhfxkHpSplJTOLugn5Wq5w6Kohkq4zLeA8iazaWTK3e6sVMwuTvBl0d5rLoUPooEGD3x7enklisaQoP9XyjHIO8ro9KcAPukO6XbtAnPnha4L3pzxeQZzOI9npCRQCvHV9mryMr0VVAs1TORNWJe6Y7obhRKMsHKIG1x9n3qXEbxUg4n98GDeOvodjHPyVuTx0wjZ7OOvniDPE6HV57iXABZriQpIzJkSKPilSzbm2J69XikMlKcUrybkSjMo4L2Hjr9Jrm6dXmg7xgbbRCZs3gWUyWbIhlcVnS4TV8U0Eb6x2UOaqo4qh84yLd9r9in6r69UfZXlaclqG6Qvf6tPCTqJl1549F1V4btX2MFkLI59HK7crbW6y3nt3ebEklMWZIIcqKC1oru1VouSDiaPa7u3gEPxnp6eGcjNTqM40ZMUchSmIsf3vIdoo0oDFyPFUpbGPl5jNaiYacpWkWKCX1zr0a35FrcKsqTFE2z7NLKSU56JMuBzUqkXPYlrj94hI8n3YbKVrJJ9ECeqBSe5i3yold9EoTQ7f4GEyfH1vQFCozmy0Xf5vJCTHn0O59CM3sauXi7JqCTWlVjfggj9tub553OBn4liw34Bzqb8h19dXzyP2CbeVlYhin0YuvhpvR3SZMnWoA1",
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/Se77e6daaf43149008f715b6817c69944l.jpg"
+  },
+  {
+   "num": 172,
+   "id": "p1005012028579406",
+   "title": "ILIFE V30 Robot Vacuum Cleaner, Laser Navigation, 10000Pa Suction, Up to 150min Runtime, A",
+   "titles": {
+    "en": "ILIFE V30 Robot Vacuum Cleaner",
+    "ro": "Aspirator robot ILIFE V30",
+    "it": "Aspirapolvere Robot ILIFE V30",
+    "de": "ILIFE V30 Saugroboter",
+    "fr": "Robot aspirateur ILife V30",
+    "es": "Aspiradora robot ILIFE V30"
+   },
+   "created": "2026-11-15",
+   "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4kjEEaHVPL3yS4511FlbqRuJCJvbGqVhUkFQDs1KZluWLM68rucv4CYEruOEigPt3MRijgwuJC4dc5VzZZISrhYIcmP7hkpUSFbjhtrOJyyCXtPiBSEbPSLHSn7BGmMWryJV6z2NSb8qM1WmTq9LuKL1Or36z9C09wxXYvXMqKZrlX4yViG1EDW7WIqS679rGw2ofQR7Ytg18uwSZ79cbkcwjNJ1TLeuSYQSFMNR5mOmsBqW3IeCHWKEJFvLhwpPczASkhCVP6PXT4mpZtiQDZk1c9aIO5knCfwJ6BPXTuz06Lv8mCxChr66gjmxW25hZlSS2A0bWxUaaM6aH6PUvUgFvJAFKmyxZ22rOgEX5C8uegXbdapUNsPtlZ0wOX65qNQnF1zsXi5sktZDUeA52d3OiFgTiaw4YNciY5gwtew3lSqcMC0UbsIHP5fFOl7pcgcU9KRD47TH9KGlYYhna6yutmBXybKBDVzZz8sik91S0FFmHMYdJwbfdEj8NCT6IGdztWXsZAxc2EciMVFyQxSQSd2Utar3TGLc2tUKNiTXGFPM6M012HnPlSOSAOK34Zy2l9BvFaecpqm5Xenld7cMrWSQRHp0ESFnCeXOGIDDNqPSpljKXZWVoBMVuB6sPlRva6iU99cKa5fo7dz69nNgAc0nh1xKSl09SqsBLSwsaaz2LstI8innXLLKxfB3cGDvcRHjnRdhCZ",
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sb2a1d8a812c54dfab1ccc51b0a3c657f4.jpg"
+  },
+  {
+   "num": 171,
+   "id": "p1005009040909817",
+   "title": "BUTURE VC90 600W 65KPA Suction Power Cordless Vacuum Cleaner Handheld smart Home Appliance",
+   "titles": {
+    "en": "BUTURE VC90 600W 65KPA Suction Power Cordless Vacuum Cleaner Handheld",
+    "ro": "Aspirator fără fir portabil BUTURE VC90 600 W, putere de aspirare 65 KPA",
+    "it": "BUTURE VC90 600W 65KPA Aspirapolvere portatile senza fili con potenza di aspirazione",
+    "de": "BUTURE VC90 600 W 65 KPA Saugleistung Akku-Staubsauger Handstaubsauger",
+    "fr": "Aspirateur balai sans fil BUTURE VC90 600 W 65 kPa",
+    "es": "Aspiradora de mano inalámbrica BUTURE VC90 600 W 65 kPa de potencia de succión"
+   },
+   "created": "2026-11-15",
+   "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4kI0bZKeZoke2Vu1E1XBtf07IpIHN8j43b95rkn3nikGQvgLtwQ2v7NkMc7ChonOYgPvlSBz6MPoXZ37MaU0wHFxg1T1M8pk2OLPmKsMFATllAQ1Di3fFxrU0URDhIp5bvgtx1pNVka3T9NoJ5jd7tsaFc6RG8QQpQDl3e5Ad3lGvXNQEUz8VqR1L7ReLwfKDWKxoR4EEHn51EEFqv37bMycwGCSSx3lOSCbFB9xeyOJWamLLY68CDwHzUZTvsozAfX0qfokxIoZhSeyiUWrGlbkoqNINJMdkPEtu6XzbZXymKZkveuSRK2moycYFGEPfZevMzKfkRzwxDYrA27XjUWKSKh6czZ49FZscEIGtCBnuoa2SaOCUkowDfiHtPV3eFkn5jLklf7IFgh2eOqr8MrTBHKtPUzGE69ybHQgl9tXKuovFGeEj1V8KvbiqyydqM3mz4IaUHofZ7cvUz5GlV0AjiAN6lNV9s9FRVVPQftFSLgDzzl5RpAkzW65gpxpuXFJjdvTNjKvebKusIr9RkOGLcWgi1IcHckxiTk9WbM5pZ2LXAXxdK7U8oDZqpdZfA3G39aiKy3bHb8efx1sKwAiWiuSLc1SRivyupcwXr8kCNv5Mn79OV0HfGaDJ1pIGJlZlQlQ6SYWlizrZiW4V97MTah9vQeLWBb0FdsTFPlgU8waw4gRITZFl9vJZeFlCZkJXAm6PJweFb",
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/S06adcd926c1f495296a9b613375f046eQ.jpg"
+  },
+  {
+   "num": 170,
+   "id": "p1005007476831436",
+   "title": "K2 Pro 11.3\" Car DVR 4K Camera Wireless Carplay Android auto Ai Screen Dash Cam Dual Len V",
+   "titles": {
+    "en": "K2 Pro 11.3\" Car DVR 4K Camera Wireless Carplay Android auto Ai",
+    "ro": "DVR auto K2 Pro 11,3\" Cameră 4K CarPlay wireless Android Auto IA",
+    "it": "K2 Pro Dashcam per auto da 11,3\" con fotocamera 4K, Carplay wireless, Android Auto e IA",
+    "de": "K2 Pro 11,3 Zoll Auto-DVR 4K-Kamera Wireless CarPlay Android Auto AI",
+    "fr": "DVR de voiture K2 Pro 11,3 po Caméra 4K CarPlay sans fil Android Auto IA",
+    "es": "DVR para coche K2 Pro de 11,3\" con cámara 4K, CarPlay inalámbrico y Android Auto con IA"
+   },
+   "created": "2026-11-14",
+   "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4mlGUs7YMLIOIjeJyTx9Wa5fiK6WeE3b816RKSG6PLjeLFYP56FfvmC4MydssVcrtuRWMaaBPHVGsknzCUnmjCxjn4fk36dJeu56UdHs7UzxCA09VWcgVeQntCO1oy3IUretU1MpYeEo6GQlY1xVUgSfbb0ToWO4PMKGJcFbWO5oJmKcnc9yQPsLKPXAlWPU3xO7s7spnu53zbBS1T2x1o4HCVSBzatfqHnfF12KG1MCMreyZgWWMuhsUdFXPRH4i0z5br8vUVqF7L6syQbtUqvgl1LmZCPQRcB2gkSXpHcSbG3VYPk0PPdh0OVTiKRyvSQIVUIdMRE6xYxp8XQd0E3ToaSjMVaBa0BuR9UKtWOGePWm1hsCrCYrpf233K1UoHeXWVIWR63reEV0tKlEztn5pcp143VUcDzLOsVIAqbJfux1Zekl1YCv6HSl5pxA0vv691O7J2tURKZe1UNZ8553F1foLgipCnMzYRJoH84kMiEzI8PWDFBghyGniBhG5O0UEFFMYMaFqyHMty6viWvpOAhQMomP4t0ymN7IJdHPp5bUwYY16qWXZRcxYYS06UjzQEAlRNIdEfY7hK5AdkQFdjBs2PpCgOOzAo0b9hHRJY0eSoKBfYAD9jdYaFIPPQILiV3RJHijgibebTGZGmMRr8hl4g1shTxzqXYeS5nuwFiUL3XFyM0Xocqu6HJykRUC0XNOs144Ih",
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sf246247c4b854278abe2d3be6987ef440.jpg"
+  },
+  {
+   "num": 169,
+   "id": "p1005012540940895",
+   "title": "5600PaUltra Thin Smart Automatic Window Cleaner Robot  Powerful Adsorption Electric Glass ",
+   "titles": {
+    "en": "5600PaUltra Thin Smart Automatic Window Cleaner Robot Powerful",
+    "ro": "Robot inteligent automat de curățare a geamurilor, ultra-subțire, puternic, 5600 Pa",
+    "it": "Robot lavavetri automatico intelligente ultra sottile da 5600 Pa Potente",
+    "de": "5600 Pa – Ultradünner, intelligenter, automatischer Fensterreinigungsroboter mit hoher Leistung",
+    "fr": "Robot nettoyeur de vitres automatique intelligent ultra-mince puissant 5 600 Pa",
+    "es": "Robot limpiacristales inteligente automático ultrafino de 5600 Pa de gran potencia"
+   },
+   "created": "2026-11-14",
+   "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4k6sYxw8E9y8W0FBYPwL0lYUzvxtXUaXhGo8yy4kg6x4zP39Vam2tqRYRITzDPoEAlpB3OkPTIcIwPIFWJElwWDynIZ6FNSombrbaB5VN2E6nwGeMAcwPIWsXw1Dh0AEz2ZDPRhmuUs8p5XhewfdORtgL6PyV87Av2yVp7L3h6d1kygjMPE8P95wNeJDku91YPMxz4ddOplfoBl6ZaLG1aoMYTtaatKkQJ4XWsspMEuLiNfirqxrCOpAvNFvXSFZU1MrlwKmpQqKFD98pOfUCtSorq8nuU9NWrNFhp22C91Ho00Os4qXYNQn4tYaPAchfoRjYpRUH9LG3yEjBiCpHcQHkZp9UiN793ZigBH0oUbe6vI7EUS56FmRPcgMyJFnfFC6BN0dJ1afDDrx6Is4uphgPSfLRrgM2GnQ2vcQ87kxMpcq77XOUI3kpuF1lKNgPsbshfhmvzuY7HIM7sLchbDm85f56RcmzONja4zonoXQLKPoQ9CbWnmoeWkLjbAEL3HFwTVoO5GPKukm5oa2r5G9gx7SsL7ScvfZCcHplqJxPAzgPSOkuyBuASHB8kW3AJjworiIyd3BZKM3Wt5ulGugOQzZVdIYXJcvHb4BV1HGjVR59b8MhLhATRbixYvB3lDAy60Z1S0nr4nbMPpYOXLhHYcU2ix0IefgTZtJyhbRmIGYyXIfyaQzrfivIkDqNoxLwyy4XFvnM4",
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/Ad48369dc35fc4c868f3c5241949e9b74U.png"
+  },
+  {
+   "num": 168,
+   "id": "p1005011740118452",
+   "title": "Gisam Electric Vacuum Cleaner 12Kpa Cordless Multi-function Cleaner Handheld Cleaning Snow",
+   "titles": {
+    "en": "Gisam Electric Vacuum Cleaner 12Kpa Cordless Multi-function Cleaner",
+    "ro": "Aspirator electric Gisam 12Kpa Aspirator multifuncțional fără fir",
+    "it": "Aspirapolvere elettrico Gisam 12Kpa Aspirapolvere multifunzione senza fili",
+    "de": "Gisam Elektro-Staubsauger 12 kPa Akku-Multifunktionsreiniger",
+    "fr": "Aspirateur électrique Gisam 12 kPa Aspirateur multifonction sans fil",
+    "es": "Aspiradora eléctrica Gisam 12 kPa Aspiradora multifunción sin cable"
+   },
+   "created": "2026-11-13",
+   "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4mUcc2zwIXSfAgbYOplqiu7euQg69b0WaUQZQaG3DZAvo0VdgnwDA3fwKUPe8fDqj0yLohIuwCtrW0GVLYsTxvLwmySwIHEudsfO0I8DDvLq00NRBUXOwXUYN80YnKzfsmw8cw5adp5KhlDCa4nAiEwvfwmbn0j1lhi4gVLAPSGuhylKmXAslfvyKxDjDtvP51Rur2HjZrRy9TQrQghSfsjj1VIp6dER2cOU39P8wsuVCLN8bCcadkAw6YQmEQFq1kinsGIkWayLDcE7CehguxG9VSM0mvIVmdLGtet4Q6334BwaHVYF3G2PbgAEpBtc9khD53VglGD9nbGFecVK3M0MHPXWVgcUUMU4jTMl3ZqHzvHzhGgN0isEjotnSAc5MhoIuha4QNYd20ltCzdUFtrjX0YAs02rbjR45d8dYah1W88DONw62ECxHfgftttU5dZO9qx76DR3pCIRpHvt7aWUYlAFHlpfRddN0e2g2XUQpCS5uWgLirXWBpI2xIZXPByrYYaBI2EFItUGNmz44TX2STdzd0dybtdYiUKGGb1ogresnjLLuRW8x7fACUBZHtTRPkogvRBJoCm2fq86xzX7tkMbyKzoGW2lh1dC3dIDty4qi0c3fheiDExGUMTd1O7cZEfSprIOfrQ3Lg5iB2qLmAWQiHtQAx6TrxyCNP8AqC0gqsJV9958Di4tewaDIUqBTGUmQ3Qi7K",
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sdc7ecf4d46d748b6b71c13407c652946L.jpg"
+  },
+  {
+   "num": 167,
+   "id": "p1005013336230450",
+   "title": "Lubluelu V1 16kPa Portable Carpet Upholstery Spot Cleaner Vacuum Powerful Carpet Cleaning ",
+   "titles": {
+    "en": "Lubluelu V1 16kPa Portable Carpet Upholstery Spot Cleaner Vacuum",
+    "ro": "Aspirator portabil pentru pete de pe covoare și tapițerie Lubluelu V1 16 kPa",
+    "it": "Lubluelu V1 16kPa Aspirapolvere portatile per tappeti e tappezzeria",
+    "de": "Lubluelu V1 16 kPa Tragbarer Fleckenreiniger für Teppiche und Polster",
+    "fr": "Aspirateur portable Lubluelu V1 16 kPa pour tapis, meubles et taches",
+    "es": "Aspiradora portátil Lubluelu V1 de 16 kPa para manchas en alfombras y tapicerías"
+   },
+   "created": "2026-11-13",
+   "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4oBHIgPlsCwCGjK0HwRCwXUNnEAXlYyuMCqcG0yZRAkMkz1dfB4dKv3jmrGPq7sfb2C3VxTQ8JwaH51HjjjglS6ffiHav1hcgBOWkgkqiaT22ZAmKE9VuK2Ue2EtsUpfhWB9L1MKerRQXY3jtkhh2VJuvCWv7ftBjF6lUbHLw6kzhqNs9SF74Bri3zov8nQGcr1MRHqK9iUKrHFyOQfxYK8cVjn2eR87Ls7LrIJq9fC4zE7GQ3aWcinJZzQJrEdxJ136hCAndpRSfKwtQz8nhMIJfqtLkgHy1vXaDzLZRcqRcvjT71Iynyn9BUJEBBsjtGBk5rRnsLqugJhUQ5KKjEkowUCV8id8c4XVH5z00s1cmCC34FkdWMTtLOpBxY9V4JK2EvEeVTB0I3CdeglHGZypueoXXVh6E6CF1sBw6BwDvbpIadSlvjW6xESiffi8Ckpk0YjiSCVm4WI7mY73MC04nUfMaZbUCAqdsWqAufDWt2VL5pbHIsVogepYCwGSDJFACyEAkeUVyNFu3pkxzB88djJMofGw4h4Zl8r6RADsqjKShRtu7lykRONe4QOqFbNo0lldWrljefqsvToaJrFWSoXeoENjoAeFoeS8Xx1yvfaYlEEawsSi61sr1EeWYpnqCHOf18rRgCE3HzMS62GkRLfzTPJSsgS9iouGBSFILRcq5ISqRQbalUYe406NFPlKQVAhSeW7JO",
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/S26d4a4c148284317b8854a24c6f7710bk.jpg"
+  },
+  {
+   "num": 166,
+   "id": "p1005010217812985",
+   "title": "2500W High Pressure Steam Cleaner High Temperature Washing Machine for Home Air Conditione",
+   "titles": {
+    "en": "2500W High Pressure Steam Cleaner High Temperature Washing Machine",
+    "ro": "Aparat de curățat cu abur de înaltă presiune de 2500 W Mașină de spălat cu temperatură ridicată",
+    "it": "Lavatrice a vapore ad alta pressione da 2500 W",
+    "de": "2500 W Hochdruck-Dampfreiniger Hochtemperatur-Waschmaschine",
+    "fr": "Nettoyeur vapeur haute pression 2 500 W Machine à laver haute température",
+    "es": "2500 W Limpiador a vapor de alta presión Lavadora de alta temperatura"
+   },
+   "created": "2026-11-12",
+   "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4EhTScH4tyXqCmfimbfV7BcAVqM0BwQTR4yZh4uNiis8s89xzc0cH0751i9qNvGRIZ73zcrPh0GC4U7vlovvH5cVGb9hvTyp4OtD4MOU2AzRyGMIMTaygQPW927Z3i5xvJaKBaRs9ZGfNLpZnxNYEiYa0nf2JMceQuzErkU5uVK2QF4W5a48NqZP4yYGs3ztEHwj92jLccNhWSbBAs5lU0Edctz6ep46z2o1ydDiUMXrgFr3rtdBMXYystMQSUjJ4gYD4unt3RCAagP3gzuCII6WqQYAhM2YQyEXYFzaGjzq2DW1RJ63h9JvxuRIMAc8j8mdH6PD7dnay4wV3KGJ3t9u5olC0PahJMSqteokJmvwcGljwNNaeYYxyhMEItFvqz2FerrVLVnlke3EECZd7jzaQJEgRWBO0rm5uSbpk3lKGfkbrweXnpIOv0rfZd0HWixvPlB4AhfsMWytnhxm0yGatygkMnfhwFjudm81jXOxACaKAu1VvtZd9C38CYaQzHoLpn8JniqjvyVjodxUOun55voPy8BOSYGCiktJVH4vrdPswITg03F3hzWdCeimv534P9DVGPi77gk7Gv8ouq3g8UYZDgOMwRVBcRzvOZL3f2XUkjfk3WNh2xxfW21b1TpM6B3c5bu6fCj6qANYNKzO40eeiT3RLOfQMXvOpmTgPXUZwzFuSWORELxXDwE1cRMBuhAPRHmZr6",
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/A54c7749786e14858907ee36b113cf19b8.jpg"
+  },
+  {
+   "num": 165,
+   "id": "p1005007010437525",
+   "title": "Dash Cam 4K UHD Recording Car Camera DVR Night Vision Video Recorder Built-In Wi-Fi Suppor",
+   "titles": {
+    "en": "Dash Cam 4K UHD Recording Car Camera DVR Night Vision Video Recorder",
+    "ro": "Cameră auto 4K UHD Cameră auto DVR cu vedere pe timp de noapte Cameră video",
+    "it": "Dash Cam 4K UHD Registrazione Telecamera per auto DVR Visione notturna Videoregistratore",
+    "de": "Dashcam 4K-UHD-Aufnahme Autokamera DVR Nachtsicht Videorecorder",
+    "fr": "Caméra embarquée 4K UHD Enregistrement Caméra de voiture DVR Enregistreur vidéo Vision nocturne",
+    "es": "Cámara de salpicadero con grabación 4K UHD, cámara para coche, DVR, grabadora de vídeo con visión nocturna"
+   },
+   "created": "2026-11-12",
+   "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4oBNyxsPoxVwE1nmfZOwjcqeuhujLwQBcYEHSBoGI72tsJp4UEMTcpWlSjmjZyUuJEWlhtmZ4yY0YjmAdropcrwev9yU4SaCQJxfZqiKflDJqtPwcCPWDwDJGphLj7Eei7QKeYeLcvTWU4YGpOSA6KtTYKFq7RVCmpEe2QvKM2QMCh2JongN11Q2w6VWnLYjOGMOzaP3x2uRKDQqAA2kqu7Rufp7Tr48l5ix1BKyqgsppTdpnQ9lY05jRhRFcBVoz3DdWmI8HqSoTj7S8rNgYxBottlNi9HXJvw9ye32GCMPPke8IG1nR74zRqvgIojW11tI5QLOC1WaWJKnA5PbbAnmnxqiVmPTtOoFGzarQZTje4sroxzTgnFPpRdQAKgKapjWibLAoShV5ATyTbVuzqRPHjXePO9z33dD1R4XORxhkPlY5yOyFAkJQISX1rKfyg5iQcyct1WpLZu8U3KNHMwRE8acG1Wnez4QoWKcSLIor7ULsj4sCV7flkn2C9jZWizxNpF1sotXABoW4olW8WjsQPHFyDXu9QcPbt5pAdQGttLrhXqYuWMzTQ6sL4XPDEoCX6WZ0ahh8DkdMZ27P7VsmxwvjAZON0OW7rG0JVwJYbE2C8kFn1EUfbXXA3HMcOp5ULpPWarKhAFa2b45vom2WsI3pidpEHiAtJvGmXbEgyJaWMb9VgnKXtutGoMmY5rgkasD9t7ozv",
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sf474f5895edf44db9d2034bb31e3ea92I.jpg"
+  },
+  {
+   "num": 164,
+   "id": "p1005009042870574",
+   "title": "XTOOL D5S Car Diagnostic Tools ABS SRS Engine Transmission Systems OBD2 Scanner 16+ Servic",
+   "titles": {
+    "en": "XTOOL D5S Car Diagnostic Tools ABS SRS Engine Transmission Systems",
+    "ro": "Instrumente de diagnosticare auto XTOOL D5S Sisteme de transmisie a motorului ABS SRS",
+    "it": "Strumenti diagnostici per auto XTOOL D5S Sistemi di trasmissione motore ABS SRS",
+    "de": "XTOOL D5S Auto-Diagnose-Tools Abs SRS Motor-Getriebesysteme",
+    "fr": "Outils de diagnostic de voiture XTOOL D5S Systèmes de transmission de moteur ABS SRS",
+    "es": "Herramientas de diagnóstico para automóviles XTOOL D5S Sistemas de transmisión del motor ABS SRS"
+   },
+   "created": "2026-11-11",
+   "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4oLoTAiw6c9fMiO670utU2NQW1f335qKKDjXESeDJfJxXrgrwTBu0uHm76kg1abQILVkRUlXpO4MjTo00t32s2t9xrWsgjAH52BTGNjPpPUme9onjewM5JKzkWVLoKObe56raOENEDg1ZOFNaaNanN8ldGGCgBR0aA73RCSFe0LbttxnnKVMHI87vYnsL6XggtZUnpSjUTY6s1Hf2wYNvnt7NQffbPxsHpTpvMX71uRJapYiR0L8o4CzjEAmrAa4Lbp2kpZEjj0Rdg2McRkyi57uqiBH5oF43WRyjSzQw6gd9RHJTDxC0jV4oOezC6dCsklMNVgicOLbpLddFqbKXyfddirQPxALYZdNV3KtEFQm5TerA6HT7dzTMyYx4K2JXkCO4QEI90lVhUI7OzlN85F3MleJ9cHkv5aCsnf6oFhsBGPPJsHUQlO4TGvlXTCcoYY4ki8QxqmTRfwNzBe8qbK3gA2ah6eSJNkr44902wGh52KBUSF6uLXMZzy3pWmt483BeLzjIqDxsgdfyoHyTNMLuO8KUB7eg9h10VqUkpCd7822n2udRz3rwjL7cw0qrMGYARYa0jYYJjfAtfp2t5TeJOdjjl68MnUWj0yZFJKn81Um68FkLGXFKZfFTyh6rlmmC473EVk8MCZxezRQ96iDYn3qGIykhGRPT9qeECzEGbn77zmLHXiLu59XpyuwI3YVAj0Wj356n3",
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sfe9f084b65624443aefc46023771524dF.jpg"
+  },
+  {
+   "num": 163,
+   "id": "p1005012204172603",
+   "title": "Erabros EV5 550W Cordless Vacuum Cleaner, 70kPa Powerful Suction, 80Mins Runtime, Removabl",
+   "titles": {
+    "en": "Erabros EV5 550W Cordless Vacuum Cleaner",
+    "ro": "Aspirator fără fir Erabros EV5 550W",
+    "it": "Erabros EV5 Aspirapolvere a Batteria 550W",
+    "de": "Erabros EV5 550W Akku-Staubsauger",
+    "fr": "Aspirateur sans fil Erabros EV5 550 W",
+    "es": "Aspiradora inalámbrica Erabros EV5 550W"
+   },
+   "created": "2026-11-11",
+   "link": "https://s.click.aliexpress.com/s/pyFri10M6ltAv61YZY9TfrxiDaaFXRreuZWJMeLtD8jig1wPxn51K2eq59ds8iT5Wl5L3w5KJyrl7SjOO3B0oJ0Xjwnc7n8AQA7gf5qnT4sCyU05LNms9JvyWQNFHNKtzBcoBpSguMg3UBR1FOODkmGTloXosMhqhnKgzzuJPYPxewVvzupiAiKSJA5SK0iQRxmaQ7UPG0AP2HC7uLitVpvXIfjMl7RnsnN7B8FrGfP9TWP7emQeaXV90Bp9fLEiLeKHsRf9R2jgKD32Axm5na4bRJdkhGVyv3GcDgMjmYrrZWinWctR9gnPwA4EJbg7eYjfHVK3qHrLuE259eKHHhVJPJ7BFqPLMWWU8k4Fj6LuFwQXzHHefsgorgisz4G7ziHJx0PRHFSDCjXbNzk6yDwzE7G5nfMh1Wb6eRXSCe1AQDbtGwJg4MNHUXOsmwMkOhXQXKagywJGaioKsQWqYWUljgeZ8UpU6v8VsFNDx0mazgK6XOR6OvGoq04gsWGmMDEHh8anjjYDmTzzPG8a6c1kADBsAntfCr99JFLpHO6rwOyjQF9QQpufdYsZ1VHENn5l3fgPE0uFlrx9iBkdgrOQTU4jZUtv3PAtMKq7a0bniHVCL8CcOcJpRw6pRLsYt5jLezChdjyOlq3GNNUGwBazQMc8RVrldJppjv0cUUIObFs5Lq7tZEAcpvJKMDZJJthui72pMnAmk3gNDhBIbNmTKv8IsR5siL6JSgFylehUw3dyYwWvpeyGTxvAnpnZ0HThSL4hzXAevH9wUkPttlw3lGuGLW4vMB1NzVz69WrHCMjSjQIYACxLMtUlKAdtLR3DP00Xa75LXjTXch6B5Bltxud17ovwKPJ3CG8AgBniK8eZu5eIzMfJsItuwnCsiwK7RoTBpq2RpixBMNyF2MIxKssJ9Vjv0aZLucYzt2aIdqKZzRPY5AmDvMBh4ieXTMjQuO24CVmaeGM35pVDLrpU1Qij1vJN3o4ZvVjGojRGc90GTMd86VX8bwBztDjXdyPYkDIl",
+   "image": "https://ae-pic-a1.aliexpress-media.com/kf/S0a38bd577a03480b84021de94661467ej.jpg"
+  }
+ ],
+ "log": [
+  "[info] curs BCE: 1 EUR = 5.3491 RON",
+  "[info] comenzi (Payment Completed): nicio comanda in ultimele 30 zile",
+  "[info] comenzi (Buyer Confirmed Receipt): nicio comanda in ultimele 30 zile",
+  "[info] 'beauty tools' via product: 50 produse primite",
+  "[info] 'pet supplies' via product: 50 produse primite",
+  "[info] 'carpet cleaner' via product: 49 produse primite",
+  "[info] 'carpet cleaner' via product: 49 produse primite",
+  "[info] 'cordless vacuum cleaner' via product: 49 produse primite",
+  "[info] 'cordless vacuum cleaner' via product: 49 produse primite",
+  "[info] 'window cleaning robot' via product: 50 produse primite",
+  "[info] 'window cleaning robot' via product: 50 produse primite",
+  "[info] 'window cleaning robot' via product: 50 produse primite",
+  "[info] 'steam cleaner' via product: 50 produse primite",
+  "[info] 'steam cleaner' via product: 50 produse primite",
+  "[info] 'steam cleaner' via product: 49 produse primite",
+  "[info] 'wet dry vacuum cleaner mop' via product: 50 produse primite",
+  "[info] 'wet dry vacuum cleaner mop' via product: 50 produse primite",
+  "[info] 'wet dry vacuum cleaner mop' via product: 49 produse primite",
+  "[info] 'robot vacuum cleaner mop' via product: 50 produse primite",
+  "[info] 'robot vacuum cleaner mop' via product: 50 produse primite",
+  "[info] 'robot vacuum cleaner mop' via product: 50 produse primite",
+  "[info] 'professional slingshot' via product: 46 produse primite",
+  "[info] 'professional slingshot' via product: 46 produse primite",
+  "[info] 'motorcycle bike phone holder' via product: 50 produse primite",
+  "[info] 'motorcycle bike phone holder' via product: 50 produse primite",
+  "[info] 'motorcycle bike phone holder' via product: 50 produse primite",
+  "[info] 'dash cam' via product: 49 produse primite",
+  "[info] 'dash cam' via product: 50 produse primite",
+  "[info] 'dash cam' via product: 50 produse primite",
+  "[info] 'electric pizza oven' via product: 49 produse primite",
+  "[info] 'electric pizza oven' via product: 50 produse primite",
+  "[info] 'electric pizza oven' via product: 50 produse primite",
+  "[info] 'professional OBD2 scanner' via product: 49 produse primite",
+  "[info] 'professional OBD2 scanner' via product: 50 produse primite",
+  "[info] 'professional OBD2 scanner' via product: 50 produse primite",
+  "[info] 'wall chaser slotting machine' via product: 50 produse primite",
+  "[info] '4000W power inverter' via product: 50 produse primite",
+  "[info] 'high pressure steam cleaner 2500W' via product: 50 produse primite",
+  "[info] 'high pressure steam cleaner 2500W' via product: 50 produse primite",
+  "[info] 'high pressure steam cleaner 2500W' via product: 50 produse primite",
+  "[info] 'home gadget' via product: 50 produse primite",
+  "[info] 'cleaning' via product: 50 produse primite",
+  "[info] 'kitchen' via product: 50 produse primite",
+  "[info] 'phone accessories' via product: 49 produse primite",
+  "[info] 'car accessories' via product: 50 produse primite",
+  "[info] 'fiber optic christmas tree' via product: 48 produse primite",
+  "[info] 'pre lit flocked christmas tree' via product: 46 produse primite",
+  "[info] '210cm pre lit artificial christmas tree' via product: 23 produse primite",
+  "[warn] 'luxury full PE christmas tree with lights' (aliexpress.affiliate.product.query): 405 The result is empty",
+  "[info] 'christmas curtain lights led outdoor' via product: 49 produse primite",
+  "[info] 'outdoor christmas lights waterproof led string' via product: 50 produse primite",
+  "[info] 'outdoor christmas lights waterproof led string' via product: 50 produse primite",
+  "[info] 'outdoor christmas lights waterproof led string' via product: 49 produse primite",
+  "[info] 'light up reindeer christmas decoration' via product: 50 produse primite",
+  "[info] 'light up reindeer christmas decoration' via product: 50 produse primite",
+  "[info] 'light up reindeer christmas decoration' via product: 49 produse primite",
+  "[info] Craciun: 464 anunturi verificate, 28 cu filmare, 0 produse premium cu filmare retinute",
+  "[info] trend: +6600 comenzi/saptamana (+138.1%) Laresar V7 500W 50000Pa Suction Power Cordless Vac",
+  "[info] trend: +3900 comenzi/saptamana (+6.3%) Thicken Microfiber Cleaning Cloths Lint Free Micro",
+  "[info] trend: +1747 comenzi/saptamana (+14.6%) Cute Cat Phone Stand Lazy Tablet Support Stand Hom",
+  "[info] trend: +1660 comenzi/saptamana (+46.1%) 2500W Handheld Steam Cleaner High Pressure and Tem",
+  "[info] trend: +1315 comenzi/saptamana (+16.9%) Laresar V7 500W 50KPA Suction Power Cordless Vacuu",
+  "[info] consola: 0 produse ascunse, 5 sterse",
+  "[warn] produsul fix #5 nu mai apare in AliExpress (posibil indisponibil)",
+  "[info] preturi produse fixe actualizate: 8/9 (#1 RON 386.51 -> EUR 72.69; #2 RON 395.86 -> EUR 105.99; #3 RON 615.21 -> EUR 119.28; #4 RON 44.47 -> EUR 8.79; #6 RON 32.77 -> EUR 6.41; #7 RON 26.28 -> EUR 5.52; #8 RON 46.95 -> EUR 11.99; #95 EUR 72.39 -> EUR 96.99)",
+  "[info] traduceri: 10 noi, 40 din memorie",
+  "[info] premium (>= 150 lei): 9 din 154 produse raman",
+  "[info] HD: 6 produse de peste 300 lei sarite (fara filmare)",
+  "[info] Craciun: 0 clipuri azi din 0 produse premium cu filmare",
+  "[info] clipuri: 699 produse verificate, 30 cu filmare, 284 peste pragul de interes (5)",
+  "[info] scor 15.3: 5600Pa Hurricane Suction Automatic Window Cleani (robot+4, automatic+3, smart+2, electric+2, comenzi+1.3)",
+  "[info] scor 15.1: Laresar V7 500W 50000Pa Suction Power Cordless V (smart+2, vacuum+2, cordless+2, comenzi+2.1, rating+1)",
+  "[info] scor 14.0: Laresar V7 500W 50KPA Suction Power Cordless Vac (smart+2, vacuum+2, cordless+2, comenzi+2.0, rating+1)",
+  "[info] scor 13.6: Motion Sensor Light Wireless LED Night Light Typ (rechargeable+2, wireless+2, led+2, light+1, filmare+3)",
+  "[info] scor 13.1: 5600PA Window Automatic Water Spray Cleaning Rob (robot+4, automatic+3, electric+2, vacuum+2, spray+1)",
+  "[info] clip #217 gata in 20s, 15.1s, cu filmarea vanzatorului, fara voce, muzica Airport Lounge",
+  "[info] caruseluri: 195 produse premium (>= 150 lei) cu poze, 2 alese",
+  "[info] carusel #218: Robot inteligent automat de curățare a ferestrelor cu aspira (307 lei)",
+  "[info] carusel #219: Cameră auto DDPAI N4T Pro N4Q cu 3/4 canale, HDR dublu, 4K+1 (705 lei)",
+  "[info] adrese scurte /go/<nr>: 219 produse"
+ ]
+}
