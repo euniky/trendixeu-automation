@@ -1,0 +1,45 @@
+{
+ "checked": "2026-12-19T13:49:09+02:00",
+ "ok": true,
+ "scheduled": [
+  {
+   "num": 234,
+   "when": "2026-12-19T19:00:00+02:00",
+   "title": "Robot inteligent de curățare a ferestrelor PuRuiKai 361 Complet automat pentru ferestre",
+   "type": "carusel"
+  },
+  {
+   "num": 235,
+   "when": "2026-12-19T21:00:00+02:00",
+   "title": "2026 KONNWEI KW330 Scaner de erori OBD2 pentru mașină Testare baterie motor Eroare",
+   "type": "carusel"
+  }
+ ],
+ "log": [
+  "Conturi Instagram conectate: niciunul",
+  "Conturi Pinterest conectate: nkmgrandetrade",
+  "Conturi TikTok conectate: @trendixeu",
+  "Melodii in trend disponibile: Take Me (To The Moon) (Ian Asher & D A N N Y), Flutter (かずち), AKON'S BEAUTIFUL DAY (Akon), All Yours - Instrumental (Tyler Herwig), Double Apple (David Cutter Music), Late Spring (BCD Studio)",
+  "Carusel #234 (6 poze) programat pe TikTok pentru 19.12 19:00, cu melodia In the Urban Shadows",
+  "Carusel #235 (6 poze) programat pe TikTok pentru 19.12 21:00, cu melodia Flutter",
+  "Pinterest 19.12 19:00: #234 (collage) -> board Curățenie inteligentă",
+  "Pinterest 19.12 20:30: #235 (collage) -> board Auto & Moto"
+ ],
+ "accounts": [
+  {
+   "id": "6abf38c791fc8bcbb436a883",
+   "username": "trendixeu"
+  }
+ ],
+ "extra_accounts": {
+  "instagram": [],
+  "pinterest": [
+   {
+    "id": "6ad1b1934c4e8fa98187612f",
+    "username": "nkmgrandetrade"
+   }
+  ]
+ },
+ "drafts": [],
+ "pinterest_pins": 2
+}
