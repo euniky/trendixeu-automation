@@ -1,0 +1,45 @@
+{
+ "checked": "2026-12-26T14:47:12+02:00",
+ "ok": true,
+ "scheduled": [
+  {
+   "num": 248,
+   "when": "2026-12-26T19:00:00+02:00",
+   "title": "Stație de andocare hub USB YZ pentru Tesla Model 3 Highland Y Juniper YL",
+   "type": "carusel"
+  },
+  {
+   "num": 249,
+   "when": "2026-12-26T21:00:00+02:00",
+   "title": "Suport pentru telefon pentru motocicletă Joyroom Suport pentru telefon antivibrații pentru",
+   "type": "carusel"
+  }
+ ],
+ "log": [
+  "Conturi Instagram conectate: niciunul",
+  "Conturi Pinterest conectate: nkmgrandetrade",
+  "Conturi TikTok conectate: @trendixeu",
+  "Melodii in trend disponibile: SHADOWS FALL (DJ Daniel Havij), Take Me (To The Moon) (Ian Asher & D A N N Y), Double Apple (David Cutter Music), All Yours - Instrumental (Tyler Herwig), Tokyo Midnight (ChilliZone), Red Room (Hiatus Kaiyote)",
+  "Carusel #248 (6 poze) programat pe TikTok pentru 26.12 19:00, cu melodia In the Urban Shadows",
+  "Carusel #249 (6 poze) programat pe TikTok pentru 26.12 21:00, cu melodia SHADOWS FALL",
+  "Pinterest 26.12 19:00: #248 (collage) -> board Auto & Moto",
+  "Pinterest 26.12 20:30: #249 (collage) -> board Auto & Moto"
+ ],
+ "accounts": [
+  {
+   "id": "6abf38c791fc8bcbb436a883",
+   "username": "trendixeu"
+  }
+ ],
+ "extra_accounts": {
+  "instagram": [],
+  "pinterest": [
+   {
+    "id": "6ad1b1934c4e8fa98187612f",
+    "username": "nkmgrandetrade"
+   }
+  ]
+ },
+ "drafts": [],
+ "pinterest_pins": 2
+}
