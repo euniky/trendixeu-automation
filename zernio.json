@@ -1,0 +1,45 @@
+{
+ "checked": "2027-01-02T15:31:30+02:00",
+ "ok": true,
+ "scheduled": [
+  {
+   "num": 272,
+   "when": "2027-01-02T19:00:00+02:00",
+   "title": "Aspirator robot ILIFE V20",
+   "type": "carusel"
+  },
+  {
+   "num": 273,
+   "when": "2027-01-02T21:00:00+02:00",
+   "title": "Invertor Eafc cu undă sinusoidală pură 4000 W/3000 W/2000 W CC 12 V la CA 220 V",
+   "type": "carusel"
+  }
+ ],
+ "log": [
+  "Conturi Instagram conectate: niciunul",
+  "Conturi Pinterest conectate: nkmgrandetrade",
+  "Conturi TikTok conectate: @trendixeu",
+  "Melodii in trend disponibile: Take Me (To The Moon) (Ian Asher & D A N N Y), SHADOWS FALL (DJ Daniel Havij), Big H (Gib), Ermitanyo (Andthought x Arkey G) (LDRN MUSIC), G's & Loc's (805 Clicka), A N T I-H E R O (Kyng Cole)",
+  "Carusel #272 (6 poze) programat pe TikTok pentru 02.01 19:00, cu melodia Red Room",
+  "Carusel #273 (6 poze) programat pe TikTok pentru 02.01 21:00, cu melodia W-H-Y",
+  "Pinterest 02.01 19:00: #272 (collage) -> board Curățenie inteligentă",
+  "Pinterest 02.01 20:30: #273 (collage) -> board AliExpress Deals"
+ ],
+ "accounts": [
+  {
+   "id": "6abf38c791fc8bcbb436a883",
+   "username": "trendixeu"
+  }
+ ],
+ "extra_accounts": {
+  "instagram": [],
+  "pinterest": [
+   {
+    "id": "6ad1b1934c4e8fa98187612f",
+    "username": "nkmgrandetrade"
+   }
+  ]
+ },
+ "drafts": [],
+ "pinterest_pins": 2
+}
